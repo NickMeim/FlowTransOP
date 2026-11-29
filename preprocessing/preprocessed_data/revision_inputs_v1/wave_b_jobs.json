@@ -1,0 +1,5762 @@
+[
+  {
+    "task_id": "A375_fold0_overlap_repeat1",
+    "cell": "A375",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 967,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold0_overlap_repeat2",
+    "cell": "A375",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 967,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold0_overlap_repeat3",
+    "cell": "A375",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 967,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold0_overlap_repeat4",
+    "cell": "A375",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 967,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold0_existing_random_iter1",
+    "cell": "A375",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 967,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold0_existing_random_iter2",
+    "cell": "A375",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 967,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold0_existing_random_iter3",
+    "cell": "A375",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 967,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold0_existing_random_iter4",
+    "cell": "A375",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 967,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold1_overlap_repeat1",
+    "cell": "A375",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 928,
+    "n_validation": 261,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold1_overlap_repeat2",
+    "cell": "A375",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 928,
+    "n_validation": 261,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold1_overlap_repeat3",
+    "cell": "A375",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 928,
+    "n_validation": 261,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold1_overlap_repeat4",
+    "cell": "A375",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 928,
+    "n_validation": 261,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold1_existing_random_iter1",
+    "cell": "A375",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 928,
+    "n_validation": 261,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold1_existing_random_iter2",
+    "cell": "A375",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 928,
+    "n_validation": 261,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold1_existing_random_iter3",
+    "cell": "A375",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 928,
+    "n_validation": 261,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold1_existing_random_iter4",
+    "cell": "A375",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 928,
+    "n_validation": 261,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold2_overlap_repeat1",
+    "cell": "A375",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 950,
+    "n_validation": 239,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold2_overlap_repeat2",
+    "cell": "A375",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 950,
+    "n_validation": 239,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold2_overlap_repeat3",
+    "cell": "A375",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 950,
+    "n_validation": 239,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold2_overlap_repeat4",
+    "cell": "A375",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 950,
+    "n_validation": 239,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold2_existing_random_iter1",
+    "cell": "A375",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 950,
+    "n_validation": 239,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold2_existing_random_iter2",
+    "cell": "A375",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 950,
+    "n_validation": 239,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold2_existing_random_iter3",
+    "cell": "A375",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 950,
+    "n_validation": 239,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold2_existing_random_iter4",
+    "cell": "A375",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 950,
+    "n_validation": 239,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold3_overlap_repeat1",
+    "cell": "A375",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 954,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold3_overlap_repeat2",
+    "cell": "A375",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 954,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold3_overlap_repeat3",
+    "cell": "A375",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 954,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold3_overlap_repeat4",
+    "cell": "A375",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 954,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold3_existing_random_iter1",
+    "cell": "A375",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 954,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold3_existing_random_iter2",
+    "cell": "A375",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 954,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold3_existing_random_iter3",
+    "cell": "A375",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 954,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold3_existing_random_iter4",
+    "cell": "A375",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 954,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold4_overlap_repeat1",
+    "cell": "A375",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 957,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold4_overlap_repeat2",
+    "cell": "A375",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 957,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold4_overlap_repeat3",
+    "cell": "A375",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 957,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold4_overlap_repeat4",
+    "cell": "A375",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 957,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold4_existing_random_iter1",
+    "cell": "A375",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 957,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold4_existing_random_iter2",
+    "cell": "A375",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 957,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold4_existing_random_iter3",
+    "cell": "A375",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 957,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "A375_fold4_existing_random_iter4",
+    "cell": "A375",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 957,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold0_overlap_repeat1",
+    "cell": "A549",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 652,
+    "n_validation": 170,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold0_overlap_repeat2",
+    "cell": "A549",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 652,
+    "n_validation": 170,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold0_overlap_repeat3",
+    "cell": "A549",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 652,
+    "n_validation": 170,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold0_overlap_repeat4",
+    "cell": "A549",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 652,
+    "n_validation": 170,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold0_existing_random_iter1",
+    "cell": "A549",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 652,
+    "n_validation": 170,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold0_existing_random_iter2",
+    "cell": "A549",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 652,
+    "n_validation": 170,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold0_existing_random_iter3",
+    "cell": "A549",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 652,
+    "n_validation": 170,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold0_existing_random_iter4",
+    "cell": "A549",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 652,
+    "n_validation": 170,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold1_overlap_repeat1",
+    "cell": "A549",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 643,
+    "n_validation": 179,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold1_overlap_repeat2",
+    "cell": "A549",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 643,
+    "n_validation": 179,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold1_overlap_repeat3",
+    "cell": "A549",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 643,
+    "n_validation": 179,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold1_overlap_repeat4",
+    "cell": "A549",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 643,
+    "n_validation": 179,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold1_existing_random_iter1",
+    "cell": "A549",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 643,
+    "n_validation": 179,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold1_existing_random_iter2",
+    "cell": "A549",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 643,
+    "n_validation": 179,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold1_existing_random_iter3",
+    "cell": "A549",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 643,
+    "n_validation": 179,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold1_existing_random_iter4",
+    "cell": "A549",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 643,
+    "n_validation": 179,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold2_overlap_repeat1",
+    "cell": "A549",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 687,
+    "n_validation": 135,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold2_overlap_repeat2",
+    "cell": "A549",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 687,
+    "n_validation": 135,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold2_overlap_repeat3",
+    "cell": "A549",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 687,
+    "n_validation": 135,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold2_overlap_repeat4",
+    "cell": "A549",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 687,
+    "n_validation": 135,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold2_existing_random_iter1",
+    "cell": "A549",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 687,
+    "n_validation": 135,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold2_existing_random_iter2",
+    "cell": "A549",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 687,
+    "n_validation": 135,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold2_existing_random_iter3",
+    "cell": "A549",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 687,
+    "n_validation": 135,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold2_existing_random_iter4",
+    "cell": "A549",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 687,
+    "n_validation": 135,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold3_overlap_repeat1",
+    "cell": "A549",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 650,
+    "n_validation": 172,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold3_overlap_repeat2",
+    "cell": "A549",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 650,
+    "n_validation": 172,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold3_overlap_repeat3",
+    "cell": "A549",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 650,
+    "n_validation": 172,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold3_overlap_repeat4",
+    "cell": "A549",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 650,
+    "n_validation": 172,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold3_existing_random_iter1",
+    "cell": "A549",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 650,
+    "n_validation": 172,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold3_existing_random_iter2",
+    "cell": "A549",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 650,
+    "n_validation": 172,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold3_existing_random_iter3",
+    "cell": "A549",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 650,
+    "n_validation": 172,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold3_existing_random_iter4",
+    "cell": "A549",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 650,
+    "n_validation": 172,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold4_overlap_repeat1",
+    "cell": "A549",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 656,
+    "n_validation": 166,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold4_overlap_repeat2",
+    "cell": "A549",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 656,
+    "n_validation": 166,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold4_overlap_repeat3",
+    "cell": "A549",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 656,
+    "n_validation": 166,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold4_overlap_repeat4",
+    "cell": "A549",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 656,
+    "n_validation": 166,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold4_existing_random_iter1",
+    "cell": "A549",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 656,
+    "n_validation": 166,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold4_existing_random_iter2",
+    "cell": "A549",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 656,
+    "n_validation": 166,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold4_existing_random_iter3",
+    "cell": "A549",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 656,
+    "n_validation": 166,
+    "permutations": 0
+  },
+  {
+    "task_id": "A549_fold4_existing_random_iter4",
+    "cell": "A549",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 656,
+    "n_validation": 166,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold0_overlap_repeat1",
+    "cell": "ASC",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 159,
+    "n_validation": 40,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold0_overlap_repeat2",
+    "cell": "ASC",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 159,
+    "n_validation": 40,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold0_overlap_repeat3",
+    "cell": "ASC",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 159,
+    "n_validation": 40,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold0_overlap_repeat4",
+    "cell": "ASC",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 159,
+    "n_validation": 40,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold0_existing_random_iter1",
+    "cell": "ASC",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 159,
+    "n_validation": 40,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold0_existing_random_iter2",
+    "cell": "ASC",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 159,
+    "n_validation": 40,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold0_existing_random_iter3",
+    "cell": "ASC",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 159,
+    "n_validation": 40,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold0_existing_random_iter4",
+    "cell": "ASC",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 159,
+    "n_validation": 40,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold1_overlap_repeat1",
+    "cell": "ASC",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 162,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold1_overlap_repeat2",
+    "cell": "ASC",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 162,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold1_overlap_repeat3",
+    "cell": "ASC",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 162,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold1_overlap_repeat4",
+    "cell": "ASC",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 162,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold1_existing_random_iter1",
+    "cell": "ASC",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 162,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold1_existing_random_iter2",
+    "cell": "ASC",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 162,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold1_existing_random_iter3",
+    "cell": "ASC",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 162,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold1_existing_random_iter4",
+    "cell": "ASC",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 162,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold2_overlap_repeat1",
+    "cell": "ASC",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 166,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold2_overlap_repeat2",
+    "cell": "ASC",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 166,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold2_overlap_repeat3",
+    "cell": "ASC",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 166,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold2_overlap_repeat4",
+    "cell": "ASC",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 166,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold2_existing_random_iter1",
+    "cell": "ASC",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 166,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold2_existing_random_iter2",
+    "cell": "ASC",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 166,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold2_existing_random_iter3",
+    "cell": "ASC",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 166,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold2_existing_random_iter4",
+    "cell": "ASC",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 166,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold3_overlap_repeat1",
+    "cell": "ASC",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 152,
+    "n_validation": 47,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold3_overlap_repeat2",
+    "cell": "ASC",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 152,
+    "n_validation": 47,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold3_overlap_repeat3",
+    "cell": "ASC",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 152,
+    "n_validation": 47,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold3_overlap_repeat4",
+    "cell": "ASC",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 152,
+    "n_validation": 47,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold3_existing_random_iter1",
+    "cell": "ASC",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 152,
+    "n_validation": 47,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold3_existing_random_iter2",
+    "cell": "ASC",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 152,
+    "n_validation": 47,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold3_existing_random_iter3",
+    "cell": "ASC",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 152,
+    "n_validation": 47,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold3_existing_random_iter4",
+    "cell": "ASC",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 152,
+    "n_validation": 47,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold4_overlap_repeat1",
+    "cell": "ASC",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 157,
+    "n_validation": 42,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold4_overlap_repeat2",
+    "cell": "ASC",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 157,
+    "n_validation": 42,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold4_overlap_repeat3",
+    "cell": "ASC",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 157,
+    "n_validation": 42,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold4_overlap_repeat4",
+    "cell": "ASC",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 157,
+    "n_validation": 42,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold4_existing_random_iter1",
+    "cell": "ASC",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 157,
+    "n_validation": 42,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold4_existing_random_iter2",
+    "cell": "ASC",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 157,
+    "n_validation": 42,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold4_existing_random_iter3",
+    "cell": "ASC",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 157,
+    "n_validation": 42,
+    "permutations": 0
+  },
+  {
+    "task_id": "ASC_fold4_existing_random_iter4",
+    "cell": "ASC",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 157,
+    "n_validation": 42,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold0_overlap_repeat1",
+    "cell": "HA1E",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 799,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold0_overlap_repeat2",
+    "cell": "HA1E",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 799,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold0_overlap_repeat3",
+    "cell": "HA1E",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 799,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold0_overlap_repeat4",
+    "cell": "HA1E",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 799,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold0_existing_random_iter1",
+    "cell": "HA1E",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 799,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold0_existing_random_iter2",
+    "cell": "HA1E",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 799,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold0_existing_random_iter3",
+    "cell": "HA1E",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 799,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold0_existing_random_iter4",
+    "cell": "HA1E",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 799,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold1_overlap_repeat1",
+    "cell": "HA1E",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 827,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold1_overlap_repeat2",
+    "cell": "HA1E",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 827,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold1_overlap_repeat3",
+    "cell": "HA1E",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 827,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold1_overlap_repeat4",
+    "cell": "HA1E",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 827,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold1_existing_random_iter1",
+    "cell": "HA1E",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 827,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold1_existing_random_iter2",
+    "cell": "HA1E",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 827,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold1_existing_random_iter3",
+    "cell": "HA1E",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 827,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold1_existing_random_iter4",
+    "cell": "HA1E",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 827,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold2_overlap_repeat1",
+    "cell": "HA1E",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 835,
+    "n_validation": 194,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold2_overlap_repeat2",
+    "cell": "HA1E",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 835,
+    "n_validation": 194,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold2_overlap_repeat3",
+    "cell": "HA1E",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 835,
+    "n_validation": 194,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold2_overlap_repeat4",
+    "cell": "HA1E",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 835,
+    "n_validation": 194,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold2_existing_random_iter1",
+    "cell": "HA1E",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 835,
+    "n_validation": 194,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold2_existing_random_iter2",
+    "cell": "HA1E",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 835,
+    "n_validation": 194,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold2_existing_random_iter3",
+    "cell": "HA1E",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 835,
+    "n_validation": 194,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold2_existing_random_iter4",
+    "cell": "HA1E",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 835,
+    "n_validation": 194,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold3_overlap_repeat1",
+    "cell": "HA1E",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 794,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold3_overlap_repeat2",
+    "cell": "HA1E",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 794,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold3_overlap_repeat3",
+    "cell": "HA1E",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 794,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold3_overlap_repeat4",
+    "cell": "HA1E",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 794,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold3_existing_random_iter1",
+    "cell": "HA1E",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 794,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold3_existing_random_iter2",
+    "cell": "HA1E",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 794,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold3_existing_random_iter3",
+    "cell": "HA1E",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 794,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold3_existing_random_iter4",
+    "cell": "HA1E",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 794,
+    "n_validation": 235,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold4_overlap_repeat1",
+    "cell": "HA1E",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 861,
+    "n_validation": 168,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold4_overlap_repeat2",
+    "cell": "HA1E",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 861,
+    "n_validation": 168,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold4_overlap_repeat3",
+    "cell": "HA1E",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 861,
+    "n_validation": 168,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold4_overlap_repeat4",
+    "cell": "HA1E",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 861,
+    "n_validation": 168,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold4_existing_random_iter1",
+    "cell": "HA1E",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 861,
+    "n_validation": 168,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold4_existing_random_iter2",
+    "cell": "HA1E",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 861,
+    "n_validation": 168,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold4_existing_random_iter3",
+    "cell": "HA1E",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 861,
+    "n_validation": 168,
+    "permutations": 0
+  },
+  {
+    "task_id": "HA1E_fold4_existing_random_iter4",
+    "cell": "HA1E",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 861,
+    "n_validation": 168,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold0_overlap_repeat1",
+    "cell": "HCC515",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 757,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold0_overlap_repeat2",
+    "cell": "HCC515",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 757,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold0_overlap_repeat3",
+    "cell": "HCC515",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 757,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold0_overlap_repeat4",
+    "cell": "HCC515",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 757,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold0_existing_random_iter1",
+    "cell": "HCC515",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 757,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold0_existing_random_iter2",
+    "cell": "HCC515",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 757,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold0_existing_random_iter3",
+    "cell": "HCC515",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 757,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold0_existing_random_iter4",
+    "cell": "HCC515",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 757,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold1_overlap_repeat1",
+    "cell": "HCC515",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 759,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold1_overlap_repeat2",
+    "cell": "HCC515",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 759,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold1_overlap_repeat3",
+    "cell": "HCC515",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 759,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold1_overlap_repeat4",
+    "cell": "HCC515",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 759,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold1_existing_random_iter1",
+    "cell": "HCC515",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 759,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold1_existing_random_iter2",
+    "cell": "HCC515",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 759,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold1_existing_random_iter3",
+    "cell": "HCC515",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 759,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold1_existing_random_iter4",
+    "cell": "HCC515",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 759,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold2_overlap_repeat1",
+    "cell": "HCC515",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 731,
+    "n_validation": 197,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold2_overlap_repeat2",
+    "cell": "HCC515",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 731,
+    "n_validation": 197,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold2_overlap_repeat3",
+    "cell": "HCC515",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 731,
+    "n_validation": 197,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold2_overlap_repeat4",
+    "cell": "HCC515",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 731,
+    "n_validation": 197,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold2_existing_random_iter1",
+    "cell": "HCC515",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 731,
+    "n_validation": 197,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold2_existing_random_iter2",
+    "cell": "HCC515",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 731,
+    "n_validation": 197,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold2_existing_random_iter3",
+    "cell": "HCC515",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 731,
+    "n_validation": 197,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold2_existing_random_iter4",
+    "cell": "HCC515",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 731,
+    "n_validation": 197,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold3_overlap_repeat1",
+    "cell": "HCC515",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 721,
+    "n_validation": 207,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold3_overlap_repeat2",
+    "cell": "HCC515",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 721,
+    "n_validation": 207,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold3_overlap_repeat3",
+    "cell": "HCC515",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 721,
+    "n_validation": 207,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold3_overlap_repeat4",
+    "cell": "HCC515",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 721,
+    "n_validation": 207,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold3_existing_random_iter1",
+    "cell": "HCC515",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 721,
+    "n_validation": 207,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold3_existing_random_iter2",
+    "cell": "HCC515",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 721,
+    "n_validation": 207,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold3_existing_random_iter3",
+    "cell": "HCC515",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 721,
+    "n_validation": 207,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold3_existing_random_iter4",
+    "cell": "HCC515",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 721,
+    "n_validation": 207,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold4_overlap_repeat1",
+    "cell": "HCC515",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 744,
+    "n_validation": 184,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold4_overlap_repeat2",
+    "cell": "HCC515",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 744,
+    "n_validation": 184,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold4_overlap_repeat3",
+    "cell": "HCC515",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 744,
+    "n_validation": 184,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold4_overlap_repeat4",
+    "cell": "HCC515",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 744,
+    "n_validation": 184,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold4_existing_random_iter1",
+    "cell": "HCC515",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 744,
+    "n_validation": 184,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold4_existing_random_iter2",
+    "cell": "HCC515",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 744,
+    "n_validation": 184,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold4_existing_random_iter3",
+    "cell": "HCC515",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 744,
+    "n_validation": 184,
+    "permutations": 0
+  },
+  {
+    "task_id": "HCC515_fold4_existing_random_iter4",
+    "cell": "HCC515",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 744,
+    "n_validation": 184,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold0_overlap_repeat1",
+    "cell": "HELA",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 197,
+    "n_validation": 45,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold0_overlap_repeat2",
+    "cell": "HELA",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 197,
+    "n_validation": 45,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold0_overlap_repeat3",
+    "cell": "HELA",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 197,
+    "n_validation": 45,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold0_overlap_repeat4",
+    "cell": "HELA",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 197,
+    "n_validation": 45,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold0_existing_random_iter1",
+    "cell": "HELA",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 197,
+    "n_validation": 45,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold0_existing_random_iter2",
+    "cell": "HELA",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 197,
+    "n_validation": 45,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold0_existing_random_iter3",
+    "cell": "HELA",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 197,
+    "n_validation": 45,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold0_existing_random_iter4",
+    "cell": "HELA",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 197,
+    "n_validation": 45,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold1_overlap_repeat1",
+    "cell": "HELA",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 198,
+    "n_validation": 44,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold1_overlap_repeat2",
+    "cell": "HELA",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 198,
+    "n_validation": 44,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold1_overlap_repeat3",
+    "cell": "HELA",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 198,
+    "n_validation": 44,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold1_overlap_repeat4",
+    "cell": "HELA",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 198,
+    "n_validation": 44,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold1_existing_random_iter1",
+    "cell": "HELA",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 198,
+    "n_validation": 44,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold1_existing_random_iter2",
+    "cell": "HELA",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 198,
+    "n_validation": 44,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold1_existing_random_iter3",
+    "cell": "HELA",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 198,
+    "n_validation": 44,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold1_existing_random_iter4",
+    "cell": "HELA",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 198,
+    "n_validation": 44,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold2_overlap_repeat1",
+    "cell": "HELA",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 189,
+    "n_validation": 53,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold2_overlap_repeat2",
+    "cell": "HELA",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 189,
+    "n_validation": 53,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold2_overlap_repeat3",
+    "cell": "HELA",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 189,
+    "n_validation": 53,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold2_overlap_repeat4",
+    "cell": "HELA",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 189,
+    "n_validation": 53,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold2_existing_random_iter1",
+    "cell": "HELA",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 189,
+    "n_validation": 53,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold2_existing_random_iter2",
+    "cell": "HELA",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 189,
+    "n_validation": 53,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold2_existing_random_iter3",
+    "cell": "HELA",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 189,
+    "n_validation": 53,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold2_existing_random_iter4",
+    "cell": "HELA",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 189,
+    "n_validation": 53,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold3_overlap_repeat1",
+    "cell": "HELA",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 196,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold3_overlap_repeat2",
+    "cell": "HELA",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 196,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold3_overlap_repeat3",
+    "cell": "HELA",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 196,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold3_overlap_repeat4",
+    "cell": "HELA",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 196,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold3_existing_random_iter1",
+    "cell": "HELA",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 196,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold3_existing_random_iter2",
+    "cell": "HELA",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 196,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold3_existing_random_iter3",
+    "cell": "HELA",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 196,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold3_existing_random_iter4",
+    "cell": "HELA",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 196,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold4_overlap_repeat1",
+    "cell": "HELA",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 188,
+    "n_validation": 54,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold4_overlap_repeat2",
+    "cell": "HELA",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 188,
+    "n_validation": 54,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold4_overlap_repeat3",
+    "cell": "HELA",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 188,
+    "n_validation": 54,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold4_overlap_repeat4",
+    "cell": "HELA",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 188,
+    "n_validation": 54,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold4_existing_random_iter1",
+    "cell": "HELA",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 188,
+    "n_validation": 54,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold4_existing_random_iter2",
+    "cell": "HELA",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 188,
+    "n_validation": 54,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold4_existing_random_iter3",
+    "cell": "HELA",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 188,
+    "n_validation": 54,
+    "permutations": 0
+  },
+  {
+    "task_id": "HELA_fold4_existing_random_iter4",
+    "cell": "HELA",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 188,
+    "n_validation": 54,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold0_overlap_repeat1",
+    "cell": "HEPG2",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 679,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold0_overlap_repeat2",
+    "cell": "HEPG2",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 679,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold0_overlap_repeat3",
+    "cell": "HEPG2",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 679,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold0_overlap_repeat4",
+    "cell": "HEPG2",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 679,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold0_existing_random_iter1",
+    "cell": "HEPG2",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 679,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold0_existing_random_iter2",
+    "cell": "HEPG2",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 679,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold0_existing_random_iter3",
+    "cell": "HEPG2",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 679,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold0_existing_random_iter4",
+    "cell": "HEPG2",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 679,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold1_overlap_repeat1",
+    "cell": "HEPG2",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 695,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold1_overlap_repeat2",
+    "cell": "HEPG2",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 695,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold1_overlap_repeat3",
+    "cell": "HEPG2",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 695,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold1_overlap_repeat4",
+    "cell": "HEPG2",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 695,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold1_existing_random_iter1",
+    "cell": "HEPG2",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 695,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold1_existing_random_iter2",
+    "cell": "HEPG2",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 695,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold1_existing_random_iter3",
+    "cell": "HEPG2",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 695,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold1_existing_random_iter4",
+    "cell": "HEPG2",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 695,
+    "n_validation": 171,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold2_overlap_repeat1",
+    "cell": "HEPG2",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 688,
+    "n_validation": 178,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold2_overlap_repeat2",
+    "cell": "HEPG2",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 688,
+    "n_validation": 178,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold2_overlap_repeat3",
+    "cell": "HEPG2",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 688,
+    "n_validation": 178,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold2_overlap_repeat4",
+    "cell": "HEPG2",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 688,
+    "n_validation": 178,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold2_existing_random_iter1",
+    "cell": "HEPG2",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 688,
+    "n_validation": 178,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold2_existing_random_iter2",
+    "cell": "HEPG2",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 688,
+    "n_validation": 178,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold2_existing_random_iter3",
+    "cell": "HEPG2",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 688,
+    "n_validation": 178,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold2_existing_random_iter4",
+    "cell": "HEPG2",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 688,
+    "n_validation": 178,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold3_overlap_repeat1",
+    "cell": "HEPG2",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 705,
+    "n_validation": 161,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold3_overlap_repeat2",
+    "cell": "HEPG2",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 705,
+    "n_validation": 161,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold3_overlap_repeat3",
+    "cell": "HEPG2",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 705,
+    "n_validation": 161,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold3_overlap_repeat4",
+    "cell": "HEPG2",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 705,
+    "n_validation": 161,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold3_existing_random_iter1",
+    "cell": "HEPG2",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 705,
+    "n_validation": 161,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold3_existing_random_iter2",
+    "cell": "HEPG2",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 705,
+    "n_validation": 161,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold3_existing_random_iter3",
+    "cell": "HEPG2",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 705,
+    "n_validation": 161,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold3_existing_random_iter4",
+    "cell": "HEPG2",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 705,
+    "n_validation": 161,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold4_overlap_repeat1",
+    "cell": "HEPG2",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 697,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold4_overlap_repeat2",
+    "cell": "HEPG2",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 697,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold4_overlap_repeat3",
+    "cell": "HEPG2",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 697,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold4_overlap_repeat4",
+    "cell": "HEPG2",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 697,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold4_existing_random_iter1",
+    "cell": "HEPG2",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 697,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold4_existing_random_iter2",
+    "cell": "HEPG2",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 697,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold4_existing_random_iter3",
+    "cell": "HEPG2",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 697,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HEPG2_fold4_existing_random_iter4",
+    "cell": "HEPG2",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 697,
+    "n_validation": 169,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold0_overlap_repeat1",
+    "cell": "HT29",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 865,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold0_overlap_repeat2",
+    "cell": "HT29",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 865,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold0_overlap_repeat3",
+    "cell": "HT29",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 865,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold0_overlap_repeat4",
+    "cell": "HT29",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 865,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold0_existing_random_iter1",
+    "cell": "HT29",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 865,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold0_existing_random_iter2",
+    "cell": "HT29",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 865,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold0_existing_random_iter3",
+    "cell": "HT29",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 865,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold0_existing_random_iter4",
+    "cell": "HT29",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 865,
+    "n_validation": 222,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold1_overlap_repeat1",
+    "cell": "HT29",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 857,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold1_overlap_repeat2",
+    "cell": "HT29",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 857,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold1_overlap_repeat3",
+    "cell": "HT29",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 857,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold1_overlap_repeat4",
+    "cell": "HT29",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 857,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold1_existing_random_iter1",
+    "cell": "HT29",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 857,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold1_existing_random_iter2",
+    "cell": "HT29",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 857,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold1_existing_random_iter3",
+    "cell": "HT29",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 857,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold1_existing_random_iter4",
+    "cell": "HT29",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 857,
+    "n_validation": 230,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold2_overlap_repeat1",
+    "cell": "HT29",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 886,
+    "n_validation": 201,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold2_overlap_repeat2",
+    "cell": "HT29",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 886,
+    "n_validation": 201,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold2_overlap_repeat3",
+    "cell": "HT29",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 886,
+    "n_validation": 201,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold2_overlap_repeat4",
+    "cell": "HT29",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 886,
+    "n_validation": 201,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold2_existing_random_iter1",
+    "cell": "HT29",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 886,
+    "n_validation": 201,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold2_existing_random_iter2",
+    "cell": "HT29",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 886,
+    "n_validation": 201,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold2_existing_random_iter3",
+    "cell": "HT29",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 886,
+    "n_validation": 201,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold2_existing_random_iter4",
+    "cell": "HT29",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 886,
+    "n_validation": 201,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold3_overlap_repeat1",
+    "cell": "HT29",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 855,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold3_overlap_repeat2",
+    "cell": "HT29",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 855,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold3_overlap_repeat3",
+    "cell": "HT29",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 855,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold3_overlap_repeat4",
+    "cell": "HT29",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 855,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold3_existing_random_iter1",
+    "cell": "HT29",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 855,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold3_existing_random_iter2",
+    "cell": "HT29",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 855,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold3_existing_random_iter3",
+    "cell": "HT29",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 855,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold3_existing_random_iter4",
+    "cell": "HT29",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 855,
+    "n_validation": 232,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold4_overlap_repeat1",
+    "cell": "HT29",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 885,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold4_overlap_repeat2",
+    "cell": "HT29",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 885,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold4_overlap_repeat3",
+    "cell": "HT29",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 885,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold4_overlap_repeat4",
+    "cell": "HT29",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 885,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold4_existing_random_iter1",
+    "cell": "HT29",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 885,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold4_existing_random_iter2",
+    "cell": "HT29",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 885,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold4_existing_random_iter3",
+    "cell": "HT29",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 885,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HT29_fold4_existing_random_iter4",
+    "cell": "HT29",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 885,
+    "n_validation": 202,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold0_overlap_repeat1",
+    "cell": "HUVEC",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 85,
+    "n_validation": 17,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold0_overlap_repeat2",
+    "cell": "HUVEC",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 85,
+    "n_validation": 17,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold0_overlap_repeat3",
+    "cell": "HUVEC",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 85,
+    "n_validation": 17,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold0_overlap_repeat4",
+    "cell": "HUVEC",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 85,
+    "n_validation": 17,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold0_existing_random_iter1",
+    "cell": "HUVEC",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 85,
+    "n_validation": 17,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold0_existing_random_iter2",
+    "cell": "HUVEC",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 85,
+    "n_validation": 17,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold0_existing_random_iter3",
+    "cell": "HUVEC",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 85,
+    "n_validation": 17,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold0_existing_random_iter4",
+    "cell": "HUVEC",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 85,
+    "n_validation": 17,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold1_overlap_repeat1",
+    "cell": "HUVEC",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 82,
+    "n_validation": 20,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold1_overlap_repeat2",
+    "cell": "HUVEC",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 82,
+    "n_validation": 20,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold1_overlap_repeat3",
+    "cell": "HUVEC",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 82,
+    "n_validation": 20,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold1_overlap_repeat4",
+    "cell": "HUVEC",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 82,
+    "n_validation": 20,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold1_existing_random_iter1",
+    "cell": "HUVEC",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 82,
+    "n_validation": 20,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold1_existing_random_iter2",
+    "cell": "HUVEC",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 82,
+    "n_validation": 20,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold1_existing_random_iter3",
+    "cell": "HUVEC",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 82,
+    "n_validation": 20,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold1_existing_random_iter4",
+    "cell": "HUVEC",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 82,
+    "n_validation": 20,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold2_overlap_repeat1",
+    "cell": "HUVEC",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 76,
+    "n_validation": 26,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold2_overlap_repeat2",
+    "cell": "HUVEC",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 76,
+    "n_validation": 26,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold2_overlap_repeat3",
+    "cell": "HUVEC",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 76,
+    "n_validation": 26,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold2_overlap_repeat4",
+    "cell": "HUVEC",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 76,
+    "n_validation": 26,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold2_existing_random_iter1",
+    "cell": "HUVEC",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 76,
+    "n_validation": 26,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold2_existing_random_iter2",
+    "cell": "HUVEC",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 76,
+    "n_validation": 26,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold2_existing_random_iter3",
+    "cell": "HUVEC",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 76,
+    "n_validation": 26,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold2_existing_random_iter4",
+    "cell": "HUVEC",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 76,
+    "n_validation": 26,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold3_overlap_repeat1",
+    "cell": "HUVEC",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 79,
+    "n_validation": 23,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold3_overlap_repeat2",
+    "cell": "HUVEC",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 79,
+    "n_validation": 23,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold3_overlap_repeat3",
+    "cell": "HUVEC",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 79,
+    "n_validation": 23,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold3_overlap_repeat4",
+    "cell": "HUVEC",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 79,
+    "n_validation": 23,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold3_existing_random_iter1",
+    "cell": "HUVEC",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 79,
+    "n_validation": 23,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold3_existing_random_iter2",
+    "cell": "HUVEC",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 79,
+    "n_validation": 23,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold3_existing_random_iter3",
+    "cell": "HUVEC",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 79,
+    "n_validation": 23,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold3_existing_random_iter4",
+    "cell": "HUVEC",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 79,
+    "n_validation": 23,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold4_overlap_repeat1",
+    "cell": "HUVEC",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 86,
+    "n_validation": 16,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold4_overlap_repeat2",
+    "cell": "HUVEC",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 86,
+    "n_validation": 16,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold4_overlap_repeat3",
+    "cell": "HUVEC",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 86,
+    "n_validation": 16,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold4_overlap_repeat4",
+    "cell": "HUVEC",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 86,
+    "n_validation": 16,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold4_existing_random_iter1",
+    "cell": "HUVEC",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 86,
+    "n_validation": 16,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold4_existing_random_iter2",
+    "cell": "HUVEC",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 86,
+    "n_validation": 16,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold4_existing_random_iter3",
+    "cell": "HUVEC",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 86,
+    "n_validation": 16,
+    "permutations": 0
+  },
+  {
+    "task_id": "HUVEC_fold4_existing_random_iter4",
+    "cell": "HUVEC",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 86,
+    "n_validation": 16,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold0_overlap_repeat1",
+    "cell": "MCF10A",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 141,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold0_overlap_repeat2",
+    "cell": "MCF10A",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 141,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold0_overlap_repeat3",
+    "cell": "MCF10A",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 141,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold0_overlap_repeat4",
+    "cell": "MCF10A",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 141,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold0_existing_random_iter1",
+    "cell": "MCF10A",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 141,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold0_existing_random_iter2",
+    "cell": "MCF10A",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 141,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold0_existing_random_iter3",
+    "cell": "MCF10A",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 141,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold0_existing_random_iter4",
+    "cell": "MCF10A",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 141,
+    "n_validation": 37,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold1_overlap_repeat1",
+    "cell": "MCF10A",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 145,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold1_overlap_repeat2",
+    "cell": "MCF10A",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 145,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold1_overlap_repeat3",
+    "cell": "MCF10A",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 145,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold1_overlap_repeat4",
+    "cell": "MCF10A",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 145,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold1_existing_random_iter1",
+    "cell": "MCF10A",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 145,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold1_existing_random_iter2",
+    "cell": "MCF10A",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 145,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold1_existing_random_iter3",
+    "cell": "MCF10A",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 145,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold1_existing_random_iter4",
+    "cell": "MCF10A",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 145,
+    "n_validation": 33,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold2_overlap_repeat1",
+    "cell": "MCF10A",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 140,
+    "n_validation": 38,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold2_overlap_repeat2",
+    "cell": "MCF10A",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 140,
+    "n_validation": 38,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold2_overlap_repeat3",
+    "cell": "MCF10A",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 140,
+    "n_validation": 38,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold2_overlap_repeat4",
+    "cell": "MCF10A",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 140,
+    "n_validation": 38,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold2_existing_random_iter1",
+    "cell": "MCF10A",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 140,
+    "n_validation": 38,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold2_existing_random_iter2",
+    "cell": "MCF10A",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 140,
+    "n_validation": 38,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold2_existing_random_iter3",
+    "cell": "MCF10A",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 140,
+    "n_validation": 38,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold2_existing_random_iter4",
+    "cell": "MCF10A",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 140,
+    "n_validation": 38,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold3_overlap_repeat1",
+    "cell": "MCF10A",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 149,
+    "n_validation": 29,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold3_overlap_repeat2",
+    "cell": "MCF10A",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 149,
+    "n_validation": 29,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold3_overlap_repeat3",
+    "cell": "MCF10A",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 149,
+    "n_validation": 29,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold3_overlap_repeat4",
+    "cell": "MCF10A",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 149,
+    "n_validation": 29,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold3_existing_random_iter1",
+    "cell": "MCF10A",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 149,
+    "n_validation": 29,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold3_existing_random_iter2",
+    "cell": "MCF10A",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 149,
+    "n_validation": 29,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold3_existing_random_iter3",
+    "cell": "MCF10A",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 149,
+    "n_validation": 29,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold3_existing_random_iter4",
+    "cell": "MCF10A",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 149,
+    "n_validation": 29,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold4_overlap_repeat1",
+    "cell": "MCF10A",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 137,
+    "n_validation": 41,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold4_overlap_repeat2",
+    "cell": "MCF10A",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 137,
+    "n_validation": 41,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold4_overlap_repeat3",
+    "cell": "MCF10A",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 137,
+    "n_validation": 41,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold4_overlap_repeat4",
+    "cell": "MCF10A",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 137,
+    "n_validation": 41,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold4_existing_random_iter1",
+    "cell": "MCF10A",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 137,
+    "n_validation": 41,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold4_existing_random_iter2",
+    "cell": "MCF10A",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 137,
+    "n_validation": 41,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold4_existing_random_iter3",
+    "cell": "MCF10A",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 137,
+    "n_validation": 41,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF10A_fold4_existing_random_iter4",
+    "cell": "MCF10A",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 137,
+    "n_validation": 41,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold0_overlap_repeat1",
+    "cell": "MCF7",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 1139,
+    "n_validation": 270,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold0_overlap_repeat2",
+    "cell": "MCF7",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 1139,
+    "n_validation": 270,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold0_overlap_repeat3",
+    "cell": "MCF7",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 1139,
+    "n_validation": 270,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold0_overlap_repeat4",
+    "cell": "MCF7",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 1139,
+    "n_validation": 270,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold0_existing_random_iter1",
+    "cell": "MCF7",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 1139,
+    "n_validation": 270,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold0_existing_random_iter2",
+    "cell": "MCF7",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 1139,
+    "n_validation": 270,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold0_existing_random_iter3",
+    "cell": "MCF7",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 1139,
+    "n_validation": 270,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold0_existing_random_iter4",
+    "cell": "MCF7",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 1139,
+    "n_validation": 270,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold1_overlap_repeat1",
+    "cell": "MCF7",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 1097,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold1_overlap_repeat2",
+    "cell": "MCF7",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 1097,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold1_overlap_repeat3",
+    "cell": "MCF7",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 1097,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold1_overlap_repeat4",
+    "cell": "MCF7",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 1097,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold1_existing_random_iter1",
+    "cell": "MCF7",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 1097,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold1_existing_random_iter2",
+    "cell": "MCF7",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 1097,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold1_existing_random_iter3",
+    "cell": "MCF7",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 1097,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold1_existing_random_iter4",
+    "cell": "MCF7",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 1097,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold2_overlap_repeat1",
+    "cell": "MCF7",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold2_overlap_repeat2",
+    "cell": "MCF7",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold2_overlap_repeat3",
+    "cell": "MCF7",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold2_overlap_repeat4",
+    "cell": "MCF7",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold2_existing_random_iter1",
+    "cell": "MCF7",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold2_existing_random_iter2",
+    "cell": "MCF7",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold2_existing_random_iter3",
+    "cell": "MCF7",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold2_existing_random_iter4",
+    "cell": "MCF7",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold3_overlap_repeat1",
+    "cell": "MCF7",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold3_overlap_repeat2",
+    "cell": "MCF7",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold3_overlap_repeat3",
+    "cell": "MCF7",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold3_overlap_repeat4",
+    "cell": "MCF7",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold3_existing_random_iter1",
+    "cell": "MCF7",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold3_existing_random_iter2",
+    "cell": "MCF7",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold3_existing_random_iter3",
+    "cell": "MCF7",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold3_existing_random_iter4",
+    "cell": "MCF7",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 1132,
+    "n_validation": 277,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold4_overlap_repeat1",
+    "cell": "MCF7",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 1136,
+    "n_validation": 273,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold4_overlap_repeat2",
+    "cell": "MCF7",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 1136,
+    "n_validation": 273,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold4_overlap_repeat3",
+    "cell": "MCF7",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 1136,
+    "n_validation": 273,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold4_overlap_repeat4",
+    "cell": "MCF7",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 1136,
+    "n_validation": 273,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold4_existing_random_iter1",
+    "cell": "MCF7",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 1136,
+    "n_validation": 273,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold4_existing_random_iter2",
+    "cell": "MCF7",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 1136,
+    "n_validation": 273,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold4_existing_random_iter3",
+    "cell": "MCF7",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 1136,
+    "n_validation": 273,
+    "permutations": 0
+  },
+  {
+    "task_id": "MCF7_fold4_existing_random_iter4",
+    "cell": "MCF7",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 1136,
+    "n_validation": 273,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold0_overlap_repeat1",
+    "cell": "NPC",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 217,
+    "n_validation": 58,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold0_overlap_repeat2",
+    "cell": "NPC",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 217,
+    "n_validation": 58,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold0_overlap_repeat3",
+    "cell": "NPC",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 217,
+    "n_validation": 58,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold0_overlap_repeat4",
+    "cell": "NPC",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 217,
+    "n_validation": 58,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold0_existing_random_iter1",
+    "cell": "NPC",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 217,
+    "n_validation": 58,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold0_existing_random_iter2",
+    "cell": "NPC",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 217,
+    "n_validation": 58,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold0_existing_random_iter3",
+    "cell": "NPC",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 217,
+    "n_validation": 58,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold0_existing_random_iter4",
+    "cell": "NPC",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 217,
+    "n_validation": 58,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold1_overlap_repeat1",
+    "cell": "NPC",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold1_overlap_repeat2",
+    "cell": "NPC",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold1_overlap_repeat3",
+    "cell": "NPC",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold1_overlap_repeat4",
+    "cell": "NPC",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold1_existing_random_iter1",
+    "cell": "NPC",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold1_existing_random_iter2",
+    "cell": "NPC",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold1_existing_random_iter3",
+    "cell": "NPC",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold1_existing_random_iter4",
+    "cell": "NPC",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold2_overlap_repeat1",
+    "cell": "NPC",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold2_overlap_repeat2",
+    "cell": "NPC",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold2_overlap_repeat3",
+    "cell": "NPC",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold2_overlap_repeat4",
+    "cell": "NPC",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold2_existing_random_iter1",
+    "cell": "NPC",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold2_existing_random_iter2",
+    "cell": "NPC",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold2_existing_random_iter3",
+    "cell": "NPC",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold2_existing_random_iter4",
+    "cell": "NPC",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 224,
+    "n_validation": 51,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold3_overlap_repeat1",
+    "cell": "NPC",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 220,
+    "n_validation": 55,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold3_overlap_repeat2",
+    "cell": "NPC",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 220,
+    "n_validation": 55,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold3_overlap_repeat3",
+    "cell": "NPC",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 220,
+    "n_validation": 55,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold3_overlap_repeat4",
+    "cell": "NPC",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 220,
+    "n_validation": 55,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold3_existing_random_iter1",
+    "cell": "NPC",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 220,
+    "n_validation": 55,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold3_existing_random_iter2",
+    "cell": "NPC",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 220,
+    "n_validation": 55,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold3_existing_random_iter3",
+    "cell": "NPC",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 220,
+    "n_validation": 55,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold3_existing_random_iter4",
+    "cell": "NPC",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 220,
+    "n_validation": 55,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold4_overlap_repeat1",
+    "cell": "NPC",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 215,
+    "n_validation": 60,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold4_overlap_repeat2",
+    "cell": "NPC",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 215,
+    "n_validation": 60,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold4_overlap_repeat3",
+    "cell": "NPC",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 215,
+    "n_validation": 60,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold4_overlap_repeat4",
+    "cell": "NPC",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 215,
+    "n_validation": 60,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold4_existing_random_iter1",
+    "cell": "NPC",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 215,
+    "n_validation": 60,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold4_existing_random_iter2",
+    "cell": "NPC",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 215,
+    "n_validation": 60,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold4_existing_random_iter3",
+    "cell": "NPC",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 215,
+    "n_validation": 60,
+    "permutations": 0
+  },
+  {
+    "task_id": "NPC_fold4_existing_random_iter4",
+    "cell": "NPC",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 215,
+    "n_validation": 60,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold0_overlap_repeat1",
+    "cell": "PC3",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 1174,
+    "n_validation": 286,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold0_overlap_repeat2",
+    "cell": "PC3",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 1174,
+    "n_validation": 286,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold0_overlap_repeat3",
+    "cell": "PC3",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 1174,
+    "n_validation": 286,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold0_overlap_repeat4",
+    "cell": "PC3",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 1174,
+    "n_validation": 286,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold0_existing_random_iter1",
+    "cell": "PC3",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 1174,
+    "n_validation": 286,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold0_existing_random_iter2",
+    "cell": "PC3",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 1174,
+    "n_validation": 286,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold0_existing_random_iter3",
+    "cell": "PC3",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 1174,
+    "n_validation": 286,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold0_existing_random_iter4",
+    "cell": "PC3",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 1174,
+    "n_validation": 286,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold1_overlap_repeat1",
+    "cell": "PC3",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 1186,
+    "n_validation": 274,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold1_overlap_repeat2",
+    "cell": "PC3",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 1186,
+    "n_validation": 274,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold1_overlap_repeat3",
+    "cell": "PC3",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 1186,
+    "n_validation": 274,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold1_overlap_repeat4",
+    "cell": "PC3",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 1186,
+    "n_validation": 274,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold1_existing_random_iter1",
+    "cell": "PC3",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 1186,
+    "n_validation": 274,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold1_existing_random_iter2",
+    "cell": "PC3",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 1186,
+    "n_validation": 274,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold1_existing_random_iter3",
+    "cell": "PC3",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 1186,
+    "n_validation": 274,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold1_existing_random_iter4",
+    "cell": "PC3",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 1186,
+    "n_validation": 274,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold2_overlap_repeat1",
+    "cell": "PC3",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 1162,
+    "n_validation": 298,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold2_overlap_repeat2",
+    "cell": "PC3",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 1162,
+    "n_validation": 298,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold2_overlap_repeat3",
+    "cell": "PC3",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 1162,
+    "n_validation": 298,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold2_overlap_repeat4",
+    "cell": "PC3",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 1162,
+    "n_validation": 298,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold2_existing_random_iter1",
+    "cell": "PC3",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 1162,
+    "n_validation": 298,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold2_existing_random_iter2",
+    "cell": "PC3",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 1162,
+    "n_validation": 298,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold2_existing_random_iter3",
+    "cell": "PC3",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 1162,
+    "n_validation": 298,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold2_existing_random_iter4",
+    "cell": "PC3",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 1162,
+    "n_validation": 298,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold3_overlap_repeat1",
+    "cell": "PC3",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 1145,
+    "n_validation": 315,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold3_overlap_repeat2",
+    "cell": "PC3",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 1145,
+    "n_validation": 315,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold3_overlap_repeat3",
+    "cell": "PC3",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 1145,
+    "n_validation": 315,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold3_overlap_repeat4",
+    "cell": "PC3",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 1145,
+    "n_validation": 315,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold3_existing_random_iter1",
+    "cell": "PC3",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 1145,
+    "n_validation": 315,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold3_existing_random_iter2",
+    "cell": "PC3",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 1145,
+    "n_validation": 315,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold3_existing_random_iter3",
+    "cell": "PC3",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 1145,
+    "n_validation": 315,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold3_existing_random_iter4",
+    "cell": "PC3",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 1145,
+    "n_validation": 315,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold4_overlap_repeat1",
+    "cell": "PC3",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 1173,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold4_overlap_repeat2",
+    "cell": "PC3",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 1173,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold4_overlap_repeat3",
+    "cell": "PC3",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 1173,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold4_overlap_repeat4",
+    "cell": "PC3",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 1173,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold4_existing_random_iter1",
+    "cell": "PC3",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 1173,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold4_existing_random_iter2",
+    "cell": "PC3",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 1173,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold4_existing_random_iter3",
+    "cell": "PC3",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 1173,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "PC3_fold4_existing_random_iter4",
+    "cell": "PC3",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 1173,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold0_overlap_repeat1",
+    "cell": "U2OS",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 789,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold0_overlap_repeat2",
+    "cell": "U2OS",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 789,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold0_overlap_repeat3",
+    "cell": "U2OS",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 789,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold0_overlap_repeat4",
+    "cell": "U2OS",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 789,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold0_existing_random_iter1",
+    "cell": "U2OS",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 789,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold0_existing_random_iter2",
+    "cell": "U2OS",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 789,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold0_existing_random_iter3",
+    "cell": "U2OS",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 789,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold0_existing_random_iter4",
+    "cell": "U2OS",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 789,
+    "n_validation": 187,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold1_overlap_repeat1",
+    "cell": "U2OS",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 763,
+    "n_validation": 213,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold1_overlap_repeat2",
+    "cell": "U2OS",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 763,
+    "n_validation": 213,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold1_overlap_repeat3",
+    "cell": "U2OS",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 763,
+    "n_validation": 213,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold1_overlap_repeat4",
+    "cell": "U2OS",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 763,
+    "n_validation": 213,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold1_existing_random_iter1",
+    "cell": "U2OS",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 763,
+    "n_validation": 213,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold1_existing_random_iter2",
+    "cell": "U2OS",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 763,
+    "n_validation": 213,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold1_existing_random_iter3",
+    "cell": "U2OS",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 763,
+    "n_validation": 213,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold1_existing_random_iter4",
+    "cell": "U2OS",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 763,
+    "n_validation": 213,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold2_overlap_repeat1",
+    "cell": "U2OS",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold2_overlap_repeat2",
+    "cell": "U2OS",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold2_overlap_repeat3",
+    "cell": "U2OS",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold2_overlap_repeat4",
+    "cell": "U2OS",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold2_existing_random_iter1",
+    "cell": "U2OS",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold2_existing_random_iter2",
+    "cell": "U2OS",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold2_existing_random_iter3",
+    "cell": "U2OS",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold2_existing_random_iter4",
+    "cell": "U2OS",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold3_overlap_repeat1",
+    "cell": "U2OS",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 780,
+    "n_validation": 196,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold3_overlap_repeat2",
+    "cell": "U2OS",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 780,
+    "n_validation": 196,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold3_overlap_repeat3",
+    "cell": "U2OS",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 780,
+    "n_validation": 196,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold3_overlap_repeat4",
+    "cell": "U2OS",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 780,
+    "n_validation": 196,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold3_existing_random_iter1",
+    "cell": "U2OS",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 780,
+    "n_validation": 196,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold3_existing_random_iter2",
+    "cell": "U2OS",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 780,
+    "n_validation": 196,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold3_existing_random_iter3",
+    "cell": "U2OS",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 780,
+    "n_validation": 196,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold3_existing_random_iter4",
+    "cell": "U2OS",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 780,
+    "n_validation": 196,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold4_overlap_repeat1",
+    "cell": "U2OS",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold4_overlap_repeat2",
+    "cell": "U2OS",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold4_overlap_repeat3",
+    "cell": "U2OS",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold4_overlap_repeat4",
+    "cell": "U2OS",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold4_existing_random_iter1",
+    "cell": "U2OS",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold4_existing_random_iter2",
+    "cell": "U2OS",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold4_existing_random_iter3",
+    "cell": "U2OS",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "U2OS_fold4_existing_random_iter4",
+    "cell": "U2OS",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 786,
+    "n_validation": 190,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold0_overlap_repeat1",
+    "cell": "VCAP",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 1171,
+    "n_validation": 271,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold0_overlap_repeat2",
+    "cell": "VCAP",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 1171,
+    "n_validation": 271,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold0_overlap_repeat3",
+    "cell": "VCAP",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 1171,
+    "n_validation": 271,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold0_overlap_repeat4",
+    "cell": "VCAP",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 1171,
+    "n_validation": 271,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold0_existing_random_iter1",
+    "cell": "VCAP",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 1171,
+    "n_validation": 271,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold0_existing_random_iter2",
+    "cell": "VCAP",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 1171,
+    "n_validation": 271,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold0_existing_random_iter3",
+    "cell": "VCAP",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 1171,
+    "n_validation": 271,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold0_existing_random_iter4",
+    "cell": "VCAP",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 1171,
+    "n_validation": 271,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold1_overlap_repeat1",
+    "cell": "VCAP",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 1153,
+    "n_validation": 289,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold1_overlap_repeat2",
+    "cell": "VCAP",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 1153,
+    "n_validation": 289,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold1_overlap_repeat3",
+    "cell": "VCAP",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 1153,
+    "n_validation": 289,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold1_overlap_repeat4",
+    "cell": "VCAP",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 1153,
+    "n_validation": 289,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold1_existing_random_iter1",
+    "cell": "VCAP",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 1153,
+    "n_validation": 289,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold1_existing_random_iter2",
+    "cell": "VCAP",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 1153,
+    "n_validation": 289,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold1_existing_random_iter3",
+    "cell": "VCAP",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 1153,
+    "n_validation": 289,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold1_existing_random_iter4",
+    "cell": "VCAP",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 1153,
+    "n_validation": 289,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold2_overlap_repeat1",
+    "cell": "VCAP",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 1159,
+    "n_validation": 283,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold2_overlap_repeat2",
+    "cell": "VCAP",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 1159,
+    "n_validation": 283,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold2_overlap_repeat3",
+    "cell": "VCAP",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 1159,
+    "n_validation": 283,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold2_overlap_repeat4",
+    "cell": "VCAP",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 1159,
+    "n_validation": 283,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold2_existing_random_iter1",
+    "cell": "VCAP",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 1159,
+    "n_validation": 283,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold2_existing_random_iter2",
+    "cell": "VCAP",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 1159,
+    "n_validation": 283,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold2_existing_random_iter3",
+    "cell": "VCAP",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 1159,
+    "n_validation": 283,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold2_existing_random_iter4",
+    "cell": "VCAP",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 1159,
+    "n_validation": 283,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold3_overlap_repeat1",
+    "cell": "VCAP",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 1130,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold3_overlap_repeat2",
+    "cell": "VCAP",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 1130,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold3_overlap_repeat3",
+    "cell": "VCAP",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 1130,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold3_overlap_repeat4",
+    "cell": "VCAP",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 1130,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold3_existing_random_iter1",
+    "cell": "VCAP",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 1130,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold3_existing_random_iter2",
+    "cell": "VCAP",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 1130,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold3_existing_random_iter3",
+    "cell": "VCAP",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 1130,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold3_existing_random_iter4",
+    "cell": "VCAP",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 1130,
+    "n_validation": 312,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold4_overlap_repeat1",
+    "cell": "VCAP",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 1155,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold4_overlap_repeat2",
+    "cell": "VCAP",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 1155,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold4_overlap_repeat3",
+    "cell": "VCAP",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 1155,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold4_overlap_repeat4",
+    "cell": "VCAP",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 1155,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold4_existing_random_iter1",
+    "cell": "VCAP",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 1155,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold4_existing_random_iter2",
+    "cell": "VCAP",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 1155,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold4_existing_random_iter3",
+    "cell": "VCAP",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 1155,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "VCAP_fold4_existing_random_iter4",
+    "cell": "VCAP",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 1155,
+    "n_validation": 287,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold0_overlap_repeat1",
+    "cell": "YAPC",
+    "fold": 0,
+    "partition": "overlap_repeat1",
+    "n_train": 131,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold0_overlap_repeat2",
+    "cell": "YAPC",
+    "fold": 0,
+    "partition": "overlap_repeat2",
+    "n_train": 131,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold0_overlap_repeat3",
+    "cell": "YAPC",
+    "fold": 0,
+    "partition": "overlap_repeat3",
+    "n_train": 131,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold0_overlap_repeat4",
+    "cell": "YAPC",
+    "fold": 0,
+    "partition": "overlap_repeat4",
+    "n_train": 131,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold0_existing_random_iter1",
+    "cell": "YAPC",
+    "fold": 0,
+    "partition": "existing_random_iter1",
+    "n_train": 131,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold0_existing_random_iter2",
+    "cell": "YAPC",
+    "fold": 0,
+    "partition": "existing_random_iter2",
+    "n_train": 131,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold0_existing_random_iter3",
+    "cell": "YAPC",
+    "fold": 0,
+    "partition": "existing_random_iter3",
+    "n_train": 131,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold0_existing_random_iter4",
+    "cell": "YAPC",
+    "fold": 0,
+    "partition": "existing_random_iter4",
+    "n_train": 131,
+    "n_validation": 46,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold1_overlap_repeat1",
+    "cell": "YAPC",
+    "fold": 1,
+    "partition": "overlap_repeat1",
+    "n_train": 141,
+    "n_validation": 36,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold1_overlap_repeat2",
+    "cell": "YAPC",
+    "fold": 1,
+    "partition": "overlap_repeat2",
+    "n_train": 141,
+    "n_validation": 36,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold1_overlap_repeat3",
+    "cell": "YAPC",
+    "fold": 1,
+    "partition": "overlap_repeat3",
+    "n_train": 141,
+    "n_validation": 36,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold1_overlap_repeat4",
+    "cell": "YAPC",
+    "fold": 1,
+    "partition": "overlap_repeat4",
+    "n_train": 141,
+    "n_validation": 36,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold1_existing_random_iter1",
+    "cell": "YAPC",
+    "fold": 1,
+    "partition": "existing_random_iter1",
+    "n_train": 141,
+    "n_validation": 36,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold1_existing_random_iter2",
+    "cell": "YAPC",
+    "fold": 1,
+    "partition": "existing_random_iter2",
+    "n_train": 141,
+    "n_validation": 36,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold1_existing_random_iter3",
+    "cell": "YAPC",
+    "fold": 1,
+    "partition": "existing_random_iter3",
+    "n_train": 141,
+    "n_validation": 36,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold1_existing_random_iter4",
+    "cell": "YAPC",
+    "fold": 1,
+    "partition": "existing_random_iter4",
+    "n_train": 141,
+    "n_validation": 36,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold2_overlap_repeat1",
+    "cell": "YAPC",
+    "fold": 2,
+    "partition": "overlap_repeat1",
+    "n_train": 142,
+    "n_validation": 35,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold2_overlap_repeat2",
+    "cell": "YAPC",
+    "fold": 2,
+    "partition": "overlap_repeat2",
+    "n_train": 142,
+    "n_validation": 35,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold2_overlap_repeat3",
+    "cell": "YAPC",
+    "fold": 2,
+    "partition": "overlap_repeat3",
+    "n_train": 142,
+    "n_validation": 35,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold2_overlap_repeat4",
+    "cell": "YAPC",
+    "fold": 2,
+    "partition": "overlap_repeat4",
+    "n_train": 142,
+    "n_validation": 35,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold2_existing_random_iter1",
+    "cell": "YAPC",
+    "fold": 2,
+    "partition": "existing_random_iter1",
+    "n_train": 142,
+    "n_validation": 35,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold2_existing_random_iter2",
+    "cell": "YAPC",
+    "fold": 2,
+    "partition": "existing_random_iter2",
+    "n_train": 142,
+    "n_validation": 35,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold2_existing_random_iter3",
+    "cell": "YAPC",
+    "fold": 2,
+    "partition": "existing_random_iter3",
+    "n_train": 142,
+    "n_validation": 35,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold2_existing_random_iter4",
+    "cell": "YAPC",
+    "fold": 2,
+    "partition": "existing_random_iter4",
+    "n_train": 142,
+    "n_validation": 35,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold3_overlap_repeat1",
+    "cell": "YAPC",
+    "fold": 3,
+    "partition": "overlap_repeat1",
+    "n_train": 156,
+    "n_validation": 21,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold3_overlap_repeat2",
+    "cell": "YAPC",
+    "fold": 3,
+    "partition": "overlap_repeat2",
+    "n_train": 156,
+    "n_validation": 21,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold3_overlap_repeat3",
+    "cell": "YAPC",
+    "fold": 3,
+    "partition": "overlap_repeat3",
+    "n_train": 156,
+    "n_validation": 21,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold3_overlap_repeat4",
+    "cell": "YAPC",
+    "fold": 3,
+    "partition": "overlap_repeat4",
+    "n_train": 156,
+    "n_validation": 21,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold3_existing_random_iter1",
+    "cell": "YAPC",
+    "fold": 3,
+    "partition": "existing_random_iter1",
+    "n_train": 156,
+    "n_validation": 21,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold3_existing_random_iter2",
+    "cell": "YAPC",
+    "fold": 3,
+    "partition": "existing_random_iter2",
+    "n_train": 156,
+    "n_validation": 21,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold3_existing_random_iter3",
+    "cell": "YAPC",
+    "fold": 3,
+    "partition": "existing_random_iter3",
+    "n_train": 156,
+    "n_validation": 21,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold3_existing_random_iter4",
+    "cell": "YAPC",
+    "fold": 3,
+    "partition": "existing_random_iter4",
+    "n_train": 156,
+    "n_validation": 21,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold4_overlap_repeat1",
+    "cell": "YAPC",
+    "fold": 4,
+    "partition": "overlap_repeat1",
+    "n_train": 138,
+    "n_validation": 39,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold4_overlap_repeat2",
+    "cell": "YAPC",
+    "fold": 4,
+    "partition": "overlap_repeat2",
+    "n_train": 138,
+    "n_validation": 39,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold4_overlap_repeat3",
+    "cell": "YAPC",
+    "fold": 4,
+    "partition": "overlap_repeat3",
+    "n_train": 138,
+    "n_validation": 39,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold4_overlap_repeat4",
+    "cell": "YAPC",
+    "fold": 4,
+    "partition": "overlap_repeat4",
+    "n_train": 138,
+    "n_validation": 39,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold4_existing_random_iter1",
+    "cell": "YAPC",
+    "fold": 4,
+    "partition": "existing_random_iter1",
+    "n_train": 138,
+    "n_validation": 39,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold4_existing_random_iter2",
+    "cell": "YAPC",
+    "fold": 4,
+    "partition": "existing_random_iter2",
+    "n_train": 138,
+    "n_validation": 39,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold4_existing_random_iter3",
+    "cell": "YAPC",
+    "fold": 4,
+    "partition": "existing_random_iter3",
+    "n_train": 138,
+    "n_validation": 39,
+    "permutations": 0
+  },
+  {
+    "task_id": "YAPC_fold4_existing_random_iter4",
+    "cell": "YAPC",
+    "fold": 4,
+    "partition": "existing_random_iter4",
+    "n_train": 138,
+    "n_validation": 39,
+    "permutations": 0
+  }
+]

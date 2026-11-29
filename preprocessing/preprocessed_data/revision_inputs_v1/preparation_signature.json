@@ -1,0 +1,10 @@
+{
+  "expression_sha256": "a51654626783bcb7e03fd6108a833fa0e052e6a892f0b1184f2775f74084799a",
+  "parent_sha256": "7a975e18cdf0f5f1262f3db641cbfd448c926c8f8e5e56b6be5dd5808cb16276",
+  "trials": 1000,
+  "seed": 42,
+  "genes_per_domain": 489,
+  "overlap_repeats": 5,
+  "builder_sha256": "274e6a6a2b9f6e718f2ac8e8b4278b33ab3a21953fcd844d0a0a768ecbd47f51",
+  "preparer_sha256": "b9aa618bce3cb160c5a3c6e9eea61f69bef9db6481452f6bb4fd9f974bb2fb0c"
+}

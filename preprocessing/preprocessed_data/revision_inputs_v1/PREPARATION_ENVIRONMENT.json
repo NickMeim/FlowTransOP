@@ -1,0 +1,8 @@
+{
+  "python": "3.12.7 | packaged by conda-forge | (main, Oct  4 2024, 15:47:54) [MSC v.1941 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "numeric_parser": "pandas.read_csv explicit float64 dtype per gene; pandas default float_precision",
+  "pilot_checkpoint_reuse": false,
+  "provenance": "preparation_signature.json records the source hashes actually used for this completed preparation"
+}

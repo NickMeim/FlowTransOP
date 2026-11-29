@@ -1,0 +1,7 @@
+bracket,method,pooled_r,centered_pooled_r
+easy,FlowTransOP,0.7022732070303584,0.6992032952184972
+easy,Permuted guidance,0.6834335149424124,0.6794919478773743
+easy,TRANSACT weighted,0.7307283754233767,0.7274159228241563
+easy,Expression by position,0.6040735579605846,0.6000042883057773
+easy,Target mean,0.10162617917528825,NA
+easy,Expression by identity,NA,NA

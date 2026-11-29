@@ -1,3 +1,12 @@
+revisions/__pycache__
+revisions/backups
+revisions/cluster_upload
+revisions/data
+revisions/runs
+revisions/*.md
+learning/TRANSACTrandomBaselineScript_README.md
+learning/__pycache__
+learning/reviewer_response_audit.md
 *.pdf
 *.pptx
 *.ai

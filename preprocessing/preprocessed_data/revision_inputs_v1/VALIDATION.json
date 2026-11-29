@@ -1,0 +1,14 @@
+{
+  "cells": 16,
+  "folds": 80,
+  "total_feature_tasks": 1120,
+  "wave_a_tasks": 480,
+  "wave_b_tasks": 640,
+  "wave_a_directional_flows": 2184,
+  "all_directional_flows": 4744,
+  "genes_per_domain": 489,
+  "expression_sha256": "a51654626783bcb7e03fd6108a833fa0e052e6a892f0b1184f2775f74084799a",
+  "expression_bytes": 1483183105,
+  "heldout_values_used_in_construction": false,
+  "training_started": false
+}

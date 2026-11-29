@@ -1,0 +1,29 @@
+{
+  "task_id": "PC3_fold0_disjoint_rank1",
+  "direction": "2to1",
+  "input_files": {
+    "FlowTransOP reference": {
+      "path": "C:\\Users\\nmeim\\Documents\\FlowTransOP\\revisions\\runs\\paper_launcher_pc3_v1\\reference\\epoch_1000\\test_predictions.npz",
+      "sha256": "14279e458eaf5b70618465daf9ee4419568f424c978eb68e26e75d1080d6fda6"
+    },
+    "Permuted guidance": {
+      "path": "C:\\Users\\nmeim\\Documents\\FlowTransOP\\revisions\\runs\\paper_launcher_pc3_v1\\transact_only\\epoch_1000\\test_predictions.npz",
+      "sha256": "9a6a94fa85f0476530c635e62a1ab696d0e351ae42c5599268ae37d1ec94547c"
+    },
+    "Weighted baseline": {
+      "path": "C:\\Users\\nmeim\\Documents\\FlowTransOP\\revisions\\runs\\scientific_pilot_pc3_v1\\baselines\\PC3_fold0_disjoint_rank1\\2to1_training_reference_weighted_predictions.npz",
+      "sha256": "57a4b54f0a5f34119ff4d76cf651d574dfdfa547df10af08c79efd89d882e692"
+    },
+    "Mean baseline": {
+      "path": "C:\\Users\\nmeim\\Documents\\FlowTransOP\\revisions\\runs\\scientific_pilot_pc3_v1\\baselines\\PC3_fold0_disjoint_rank1\\2to1_target_training_mean_predictions.npz",
+      "sha256": "eb5c0daee08b3510e80c22f26cbe6b2fde47fa66275481cdb48be565b95cccdd"
+    }
+  },
+  "unit": "validation sample, Pearson across 489 genes",
+  "n_samples": 286,
+  "centering": "subtract the target training per-gene mean from prediction and observation",
+  "mean_predictor_centered_r": "undefined; zero prediction variance",
+  "random_baseline": "omitted at author request",
+  "p_values": "not computed",
+  "source_sha256": "a34beab4107e5d4072ce327b29460eedad5f6e86478a47fa538acdc09d2f4e28"
+}

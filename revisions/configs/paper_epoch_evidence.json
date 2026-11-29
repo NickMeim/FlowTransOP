@@ -1,0 +1,32 @@
+{
+  "autoencoder_epochs": 1000,
+  "flow_epochs": 1000,
+  "evidence": {
+    "manuscript": {
+      "path": "C:\\Users\\nmeim\\Documents\\PLOS_COMP_BIO_SUBMISSION\\main manuscript.docx",
+      "paragraph_index_zero_based": 77,
+      "statement": "Autoencoders are pre-trained for 1000 epochs; different-input benchmark batch size 512; manuscript structural coefficient 0.001.",
+      "sha256": "58e5d44b3a68e52e50be3c65899b54c74bc873f2be9ee7b3d197844dac77ef7f"
+    },
+    "launcher": {
+      "path": "C:\\Users\\nmeim\\Documents\\FlowTransOP\\learning\\OneCell_differentInputs_benchmark.sh",
+      "line": 22,
+      "arguments": "--epochs 1000 --conditional_flow_lambda 1e-2",
+      "sha256": "ccf1605d652f1e8c2f112e36657df1d56a20d24ca9cc9dbc4bcb614598d7af28"
+    },
+    "training_script": {
+      "path": "C:\\Users\\nmeim\\Documents\\FlowTransOP\\learning\\AutoTransOP_Pretrain_FlowMatch_differentInputs_bracketed.py",
+      "statement": "The same model_params[epochs] is passed to both train_AE_fold calls and both train_flowMatch_fold calls.",
+      "sha256": "70bbef425ea40104a837713ae7730695551597f429a71771022ed01953fcecb1"
+    }
+  },
+  "discrepancy": "Manuscript structural coefficient 0.001; provided bracket launcher 0.01. Historical executed settings are not established solely by the launcher.",
+  "prior_pilot": {
+    "ae_epochs": 100,
+    "flow_epochs_initial": 100,
+    "flow_epochs_selected_continuation": 300,
+    "batch_size": 256,
+    "structural_coefficient": 0.001
+  },
+  "scope": "One PC3 fold-0 disjoint-rank1 task, 2to1 direction, matched reference/permutation pair."
+}

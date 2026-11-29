@@ -1,0 +1,25 @@
+bracket,method,pooled_r,centered_pooled_r
+easy,FlowTransOP,0.7022732070303584,0.6992032952184972
+easy,Permuted guidance,0.6834335149424124,0.6794919478773743
+easy,TRANSACT weighted,0.7307283754233767,0.7274159228241563
+easy,Expression by position,0.6040735579605846,0.6000042883057773
+easy,Target mean,0.10162617917528825,NA
+easy,Expression by identity,NA,NA
+medium,FlowTransOP,0.5145087675711181,0.49911177893312286
+medium,Permuted guidance,0.5566832303591415,0.5420564107331405
+medium,TRANSACT weighted,0.5659113836472646,0.5536493430914833
+medium,Expression by position,0.4893204297635216,0.47733049147587897
+medium,Target mean,0.14326017480201533,NA
+medium,Expression by identity,NA,NA
+second_hardest,FlowTransOP,0.35178718043015716,0.2827884071801372
+second_hardest,Permuted guidance,0.3283626129918886,0.2557506782721927
+second_hardest,TRANSACT weighted,0.42902987282342475,0.3791032025606331
+second_hardest,Expression by position,0.393235855514212,0.334843636474712
+second_hardest,Target mean,0.2170861663590642,NA
+second_hardest,Expression by identity,NA,NA
+hardest,FlowTransOP,0.3084599605974904,0.004759184158032907
+hardest,Permuted guidance,0.28988140804554774,-0.021064060879570953
+hardest,TRANSACT weighted,0.38012622847612476,0.15203303060148893
+hardest,Expression by position,0.3126793463051653,-0.004877326712035688
+hardest,Target mean,0.3575509173519433,NA
+hardest,Expression by identity,NA,NA
