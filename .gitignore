@@ -1,3 +1,7 @@
+archs4/models
+archs4/models/*
+archs4/splits/*
+archs4/splits
 revisions/__pycache__
 revisions/backups
 revisions/cluster_upload

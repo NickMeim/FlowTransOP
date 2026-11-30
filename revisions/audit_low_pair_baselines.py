@@ -1,4 +1,4 @@
-"""Reproduce direct-copy scores on the evaluation folds plotted in Figure 3d."""
+"""Reproduce the matched and full-cohort direct-copy scores for Figure 3d."""
 from pathlib import Path
 
 import numpy as np
@@ -62,6 +62,7 @@ def analyze():
     DEST.mkdir(exist_ok=True)
     direct.to_csv(DEST/"figure3d_fold_provenance.csv",index=False)
     methods.to_csv(DEST/"figure3d_direct_and_archived.csv",index=False)
+    pd.DataFrame([full_pair_reference(full,expr)]).to_csv(DEST/"figure3d_direct_reference.csv",index=False)
     print(direct.groupby("budget").agg(raw_r=("r","mean"),min_test_pairs=("n_validation_pairs","min"),
                                      max_test_pairs=("n_validation_pairs","max")).round(3))
 
@@ -72,6 +73,16 @@ def describe(folder, fold, budget, expr):
     return dict(budget=budget,fold=fold,r=correlation(*y),n_validation_pairs=len(held[0]),
                 dataset=folder.name,validation_sha256=key_hash(held),
                 source_train_sha256=key_hash(original[0]),target_train_sha256=key_hash(original[1]))
+
+
+def full_pair_reference(folder, expr):
+    cols=["sig_id.x","sig_id.y"]
+    pairs=pd.concat(
+        [pd.read_csv(folder/f"{split}_paired_{fold}.csv",usecols=cols)
+         for split in ("train","val") for fold in range(1,6)],
+        ignore_index=True).drop_duplicates(subset=cols)
+    r=correlation(*(expr.loc[pairs[col]].to_numpy(float) for col in cols))
+    return dict(cohort=folder.name,n_unique_pairs=len(pairs),pooled_r=r)
 
 
 if __name__=="__main__":

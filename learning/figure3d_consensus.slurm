@@ -14,7 +14,11 @@ cd "${SLURM_SUBMIT_DIR}"
 module load miniforge/24.3.0-0
 mamba activate nikos
 set -u
-: "${LANDMARKS_CSV:?Set LANDMARKS_CSV to the existing 978-gene drug_landmarks.csv}"
+LANDMARKS_CSV="${LANDMARKS_CSV:-../preprocessing/preprocessed_data/CellPairs/drug_landmarks.csv}"
+if [[ ! -r "$LANDMARKS_CSV" ]]; then
+  echo "Cannot read the 978-gene expression file: $LANDMARKS_CSV" >&2
+  exit 2
+fi
 export OMP_NUM_THREADS="$SLURM_CPUS_PER_TASK"
 exec python3 -u ../revisions/run_low_pair_consensus.py --index "$SLURM_ARRAY_TASK_ID" \
   --expression "$LANDMARKS_CSV" --ratios-root ../preprocessing/figure3d_ratio_folds

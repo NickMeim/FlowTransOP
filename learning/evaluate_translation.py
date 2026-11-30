@@ -49,7 +49,6 @@ DATA_DIR    = Path("../archs4")
 PREPROC_DIR = DATA_DIR / "preprocessed"
 MODEL_DIR   = DATA_DIR / "models"
 EVAL_DIR    = DATA_DIR / "evaluation"
-EVAL_DIR.mkdir(parents=True, exist_ok=True)
 
 
 # ----------------------------- data wrappers -----------------------------
@@ -280,6 +279,7 @@ def run_cycle(X_lazy, enc, flow_f, flow_b, dec, device, bs=2048):
 
 
 def cycle_evaluation(comp, fold, device, log):
+    EVAL_DIR.mkdir(parents=True, exist_ok=True)
     modes = ['FlowTransOP', 'permuted_both', 'permuted_human', 'permuted_mouse']
 
     for cycle_species, val_lazy in [
@@ -353,6 +353,7 @@ def gather_orthologue(X_lazy, ortho_idx, bs=2048):
 
 
 def orthologue_eval(comp, fold, device, log):
+    EVAL_DIR.mkdir(parents=True, exist_ok=True)
     log("\n=== Orthologue-mediated comparison ===")
     h_genes = load_genes("human")
     m_genes = load_genes("mouse")
@@ -467,6 +468,7 @@ def mmd_rbf(X, Y, max_n=5000, seed=0, sigma=None):
 
 
 def mmd_eval(fold, log):
+    EVAL_DIR.mkdir(parents=True, exist_ok=True)
     log("\n=== MMD on latents ===")
     z_h_val        = np.load(MODEL_DIR / f"fold_{fold}_z_human_val.npy")
     z_m_val        = np.load(MODEL_DIR / f"fold_{fold}_z_mouse_val.npy")

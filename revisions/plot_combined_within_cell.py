@@ -7,6 +7,7 @@ from matplotlib.lines import Line2D
 import numpy as np
 import pandas as pd
 from audit_wave_b import A, BASE, OUT
+from revision_data import load_manifest
 
 METHODS={"reference":("FlowTransOP","#155b86"),"shuffled_x":("Shuffled-X","#c06c22"),
          "training_reference_weighted":("Weighted, all targets","#007967"),"target_training_mean":("Training mean","#646875")}
@@ -27,6 +28,21 @@ def main():
         waves.append(d.assign(wave=wave))
     d=pd.concat(waves,ignore_index=True)
     assert len(d)==8960 and not d.duplicated(["task_id","direction","baseline"]).any()
+    plot_methods=METHODS.copy()
+    decoder_path=OUT/"within_cell_decoder_scores.csv"
+    if decoder_path.is_file():
+        decoder=pd.read_csv(decoder_path)
+        manifest=load_manifest(BASE/"manifest.json")
+        assert len(decoder)==4480 and decoder.manifest_sha256.eq(manifest["content_sha256"]).all()
+        assert decoder.epochs.eq(1000).all() and decoder.baseline.eq("consensus_decoder").all()
+        decoder=decoder[decoder.split=="test"]
+        identity=["task_id","direction","cell","fold","partition","n_samples"]
+        metadata=d[d.baseline=="reference"][identity+["train_gene_correlation","overlap_count"]]
+        checked=metadata.merge(decoder,on=identity,how="outer",validate="one_to_one",indicator=True)
+        assert len(checked)==2240 and checked["_merge"].eq("both").all()
+        assert np.isfinite(checked[["pearson_flat","pearson_training_mean_removed"]]).all().all()
+        d=pd.concat([d,checked.drop(columns="_merge")],ignore_index=True)
+        plot_methods["consensus_decoder"]=("Consensus decoder","#284e42")
     d["bracket"]=d.partition.str.replace(r"existing_random_iter\d+","Random",regex=True).str.replace(r"overlap_repeat\d+","Overlap",regex=True).str.replace("disjoint_rank","Rank ",regex=False)
     keys=["cell","fold","direction","baseline","bracket"]
     gr=d.groupby(keys)
@@ -34,13 +50,12 @@ def main():
     assert (counts.n==np.where(counts.bracket.isin(["Random","Overlap"]),5,1)).all()
     fold=gr[SCORES].mean().reset_index()
     cell=fold.groupby(["cell","bracket","baseline"])[SCORES].mean().reset_index()
-    assert len(cell)==16*6*4
+    assert len(cell)==16*6*len(plot_methods)
     med=cell.groupby(["bracket","baseline"])[SCORES].median()
     d.to_csv(OUT/"combined_directional_scores.csv",index=False)
     cell.to_csv(OUT/"cell_means.csv",index=False)
     med.to_csv(OUT/"bracket_medians.csv")
     bank_file=OUT/"bank_size"/"cell_curves.csv"
-    plot_methods=METHODS.copy()
     if bank_file.exists():
         bank=pd.read_csv(bank_file)
         parts=dict(zip(["existing_random_iter0","disjoint_rank4","disjoint_rank3","disjoint_rank2",
@@ -62,7 +77,8 @@ def main():
                 continue
             val=plot_med.xs(method,level="baseline").loc[BRACKETS[:-1],metric]
             train_r=med.xs("reference",level="baseline").loc[BRACKETS[:-1],"train_gene_correlation"]
-            left.plot(train_r,val,color=color,lw=1.6,marker="o",ms=3,ls="--" if method in LIMITED else "-")
+            left.plot(train_r,val,color=color,lw=1.6,marker="o",ms=3,
+                      ls="--" if method in LIMITED or method=="consensus_decoder" else "-")
             values=[cell[(cell.baseline==method)&(cell.bracket==br)][metric] for br in BRACKETS]
             n=len(shown)
             b=right.boxplot(values,positions=np.arange(6)+(k-(n-1)/2)*(.75/n),widths=.64/n,
