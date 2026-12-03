@@ -1,0 +1,28 @@
+purpose,species,role,tissue_hint,linked_group,specimens,species_with_training_in_linked_group
+human_liver_reference,human,external_liver_related,liver,GSE128072,1289,
+human_liver_reference,human,external_liver_related,liver,GSE179250,192,
+real_human_liver_control,human,external_liver_related,liver,GSE162694,143,
+real_human_liver_control,human,external_liver_related,liver,GSE276114,175,
+real_human_liver_control,human,external_liver_related,liver,GSE192959,315,
+mouse_liver_query,mouse,external_liver_related,liver,GSE45684,1086,
+mouse_liver_query,mouse,external_liver_related,liver,GSE266569,481,
+mouse_liver_query,mouse,external_liver_related,liver,GSE190939,288,
+mouse_liver_query,mouse,external_liver_related,liver,GSE146508,231,
+human_comparison_reference,human,fold0_val,adipose,GSE95640,43,human
+human_comparison_reference,human,fold0_val,adipose,GSE45159,28,human
+human_comparison_reference,human,fold0_val,adipose,GSE168705,10,human
+human_comparison_reference,human,fold0_val,brain,GSE80655,25,human
+human_comparison_reference,human,fold0_val,brain,GSE214267,13,human
+human_comparison_reference,human,fold0_val,brain,GSE64810,9,human
+human_comparison_reference,human,fold0_val,colon,GSE180440,9,human
+human_comparison_reference,human,fold0_val,colon,GSE95437,11,human
+human_comparison_reference,human,fold0_val,colon,GSE304649,5,human
+human_comparison_reference,human,fold0_val,lung,GSE174330,17,human
+human_comparison_reference,human,fold0_val,lung,GSE57148,16,human
+human_comparison_reference,human,fold0_val,lung,GSE254617,15,human
+human_comparison_reference,human,fold0_val,skeletal muscle,GSE209880,18,human
+human_comparison_reference,human,fold0_val,skeletal muscle,GSE249921,17,human
+human_comparison_reference,human,fold0_val,skeletal muscle,GSE167186,9,human
+human_comparison_reference,human,fold0_val,skin,GSE193309,27,human
+human_comparison_reference,human,fold0_val,skin,GSE212836,28,human
+human_comparison_reference,human,fold0_val,skin,GSE218810,14,human

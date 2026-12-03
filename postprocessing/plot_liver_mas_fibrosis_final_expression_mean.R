@@ -32,14 +32,14 @@ endpoint_labels <- c(
 treatment_cols <- c(
   `healthy control` = "#59A14F",
   `disease control` = "#4C78A8",
-  Selonsertib = "#E15759",
+  "GS-444217" = "#E15759",
   Lanifibranor = "#E15759"
 )
 
 treatment_labels <- c(
   `healthy control` = "healthy control",
   `disease control` = "disease control",
-  Selonsertib = "Selonsertib",
+  "GS-444217" = "GS-444217",
   Lanifibranor = "Lanifibranor"
 )
 
@@ -48,10 +48,10 @@ dataset_specs <- list(
     label = "GSE140742 Nlrp3A350V",
     accession = "GSE140742",
     file_slug = "gse140742_nlrp3a350v",
-    treatment_levels = c("healthy control", "disease control", "Selonsertib"),
+    treatment_levels = c("healthy control", "disease control", "GS-444217"),
     healthy = "healthy control",
     control = "disease control",
-    treatment = "Selonsertib"
+    treatment = "GS-444217"
   ),
   mouse_cdaa_lanifibranor = list(
     label = "GSE269493 CDAA-HFD",
@@ -138,7 +138,7 @@ mouse_long_from_csv <- function(cohort_name) {
       mouse_treatment = case_when(
         cohort == "mouse_nlrp3" & mouse_treatment == "WT Control chow+placebo" ~ "healthy control",
         cohort == "mouse_nlrp3" & mouse_treatment %in% c("Control chow+placebo", "Nlrp3 Control chow+placebo") ~ "disease control",
-        cohort == "mouse_nlrp3" & mouse_treatment == "GS-444217" ~ "Selonsertib",
+        cohort == "mouse_nlrp3" & mouse_treatment == "GS-444217" ~ "GS-444217",
         cohort == "mouse_cdaa_lanifibranor" & mouse_treatment == "Chow" ~ "healthy control",
         cohort == "mouse_cdaa_lanifibranor" & mouse_treatment == "CDAA-HFD vehicle" ~ "disease control",
         TRUE ~ mouse_treatment
