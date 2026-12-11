@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 Evaluate FlowTransOP cross-species translation for a single fold.
 
@@ -37,6 +37,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
+from runtime_alignment import model_device
 import logging
 from logging import FileHandler
 from scipy.stats import pearsonr
@@ -520,7 +521,7 @@ def main():
     logger.addHandler(fh); logger.addHandler(sh)
     log = logger.info
 
-    device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+    device = model_device()
     log(f"Fold {args.fold} | Device: {device}")
 
     log("Loading all componentsâ€¦")

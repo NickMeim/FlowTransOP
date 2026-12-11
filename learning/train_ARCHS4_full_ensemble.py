@@ -19,6 +19,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
+from runtime_alignment import model_device
 
 from models import ElementWiseLinear, Flow, SimpleEncoder, VarDecoder
 from trainingUtils import train_RNAseq_AE_fold_gauss, train_RNAseq_flowMatch_fold
@@ -268,7 +269,7 @@ def main():
     effective_seed = int(args.base_seed + args.ensemble_id * args.seed_stride)
     set_seeds(effective_seed)
 
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = model_device()
     print2log(f"Using device: {device}")
     print2log(f"Ensemble id: {args.ensemble_id}; effective seed: {effective_seed}")
 

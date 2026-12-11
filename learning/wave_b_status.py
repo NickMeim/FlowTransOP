@@ -9,8 +9,8 @@ import tarfile
 ROOT = Path(__file__).resolve().parents[1]
 INPUTS = ROOT / "preprocessing/preprocessed_data/revision_inputs_v1"
 OUTPUT = ROOT / "results/revision_wave_b"
-sys.path.insert(0, str(ROOT / "revisions"))
-from audit_revision_inputs import sha256_file
+sys.path.insert(0, str(ROOT / "benchmarks"))
+from input_files import sha256_file
 
 
 def jobs(wave):

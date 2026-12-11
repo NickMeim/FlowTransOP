@@ -10,7 +10,7 @@ suppressPackageStartupMessages({
 })
 
 eval_dir <- normalizePath(file.path("..", "archs4", "evaluation"), mustWork = TRUE)
-out_dir <- file.path(eval_dir, "figures_liver")
+out_dir <- Sys.getenv("FLOWTRANSOP_PLOT_DIR", unset = file.path(eval_dir, "figures_liver"))
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 unlink(file.path(out_dir, c(
   "liver_expression_centroid_similarity.png",

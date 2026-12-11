@@ -27,6 +27,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
+from runtime_alignment import model_device
 
 import evaluate_translation as et
 
@@ -235,7 +236,7 @@ def main():
     args = parser.parse_args()
 
     log = setup_logger(args.fold)
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = model_device()
     evaluate_fold(args.fold, device, args.max_n, args.batch_size, args.seed, log)
 
 

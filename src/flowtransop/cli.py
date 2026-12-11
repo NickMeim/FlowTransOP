@@ -18,6 +18,7 @@ feature space. Do not treat the checked-in defaults as universally optimal.
 """
 
 L1000_METHOD_SCRIPTS = {
+    "within-cell": "TRANSACTrandomBaselineScript.py",
     "flowtransop": "AutoTransOP_Pretrain_FlowMatch.py",
     "consensus-decoders": "DecodeFromConsencusSpace.py",
     "consensus-decoders-different-inputs": "DecodeFromConsencusSpace_diffenetInputs.py",
@@ -183,14 +184,43 @@ def main(argv: list[str] | None = None) -> int:
         help=(
             "For hybrid FlowTransOP methods, combine exact paired-condition "
             "indicators with TRANSACT-derived similarity using this rule. "
-            "Default: max, the manuscript-selected hybrid."
+            "Default: max. The Figure 3 budget curves use sum."
         ),
     )
     _add_backend_args(l1000)
 
+    benchmark = sub.add_parser("benchmark", help="Score held-out predictions on a common target gene axis.")
+    benchmark.add_argument("--predictions", required=True, help="Numpy array of held-out predictions.")
+    benchmark.add_argument("--observed", required=True, help="Held-out targets in the same row and feature order.")
+    benchmark.add_argument("--training-targets", required=True, help="Training rows in target feature order.")
+    panels = sub.add_parser("plot-study", help="Render manuscript figures from the study checkout.")
+    panels.add_argument("--repo-root", default=None)
+    panels.add_argument("--source-data", type=Path)
+    panels.add_argument("--out", type=Path, default=Path("figures/rendered"))
+    panels.add_argument("--group", choices=["main", "supplement", "revised", "all"], default="revised")
+
     args, extra = parser.parse_known_args(argv)
     root = _repo_root(getattr(args, "repo_root", None))
 
+    if args.command in {"benchmark", "plot-study"} and extra:
+        parser.error(f"Unexpected arguments: {' '.join(extra)}")
+    if args.command == "benchmark":
+        import json
+        import numpy as np
+        from .metrics import evaluate_predictions
+        arrays = [np.load(path, allow_pickle=False) for path in
+                  (args.predictions, args.observed, args.training_targets)]
+        metrics, _, _ = evaluate_predictions(*arrays)
+        print(json.dumps(metrics, indent=2, allow_nan=False))
+        return 0
+    if args.command == "plot-study":
+        script = root / "postprocessing" / "render_study.py"
+        if not script.is_file():
+            parser.error("Pass --repo-root pointing to a FlowTransOP checkout containing postprocessing/.")
+        command = [sys.executable, str(script), "--group", args.group, "--out", str(args.out.resolve())]
+        if args.source_data:
+            command.extend(["--source-data", str(args.source_data.resolve())])
+        return subprocess.call(command)
     if args.command == "predict":
         if extra:
             parser.error(f"predict does not accept extra arguments: {' '.join(extra)}")
@@ -280,6 +310,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.method in {"autotransop", "simple-autotransop"}:
             _print_autotransop_note()
         passthrough = list(extra)
+        if args.method == "within-cell":
+            passthrough = ["--device", args.model_device, *passthrough]
         if args.method in {"hybrid-flowtransop", "hybrid-flowtransop-extreme"}:
             passthrough = ["--similarity_aggregation", args.hybrid_aggregation, *passthrough]
         return _run_script(root, script, passthrough, _backend_env(args))

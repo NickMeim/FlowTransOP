@@ -1,5 +1,8 @@
 # FlowTransOP package scaffold
 
+Package training, reference-bank prediction and held-out evaluation examples are in the [workflow guide](../../docs/benchmarking.md).
+
+
 This folder contains the lightweight installable package for the repository.
 It does not replace the research scripts in `learning/`; instead, it wraps the
 existing checkpoint format and common entry points so users can install a

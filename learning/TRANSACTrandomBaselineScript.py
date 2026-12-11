@@ -25,7 +25,7 @@ import pandas as pd
 
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "revisions"))
+sys.path.insert(0, str(HERE.parent / "benchmarks"))
 from revision_metrics import evaluate_predictions, score_predictions as revision_score_predictions
 from revision_data import load_manifest, manifest_tasks, verify_expression
 from revision_baselines import validate_holdout
@@ -309,7 +309,7 @@ def train_autoencoder(args, data, domain, seed, path, signature, device, batch_s
 
 
 def compute_guidance(args, x1, x2, permutation=None):
-    from transact_utility_gpu import transact_align_gpu
+    from runtime_alignment import align_tensor as transact_align_gpu
     a1, a2 = prealignment_inputs(x1, x2, permutation, args.transact_permute_domain)
     with torch.no_grad():
         aligned2, aligned1, _, _ = transact_align_gpu(
@@ -649,7 +649,8 @@ def main(argv=None, defaults=None):
     expression_stat = args.cmap_file.stat()
     source_hashes = {name: hashlib.sha256((HERE / name).read_bytes()).hexdigest() for name in (
         "TRANSACTrandomBaselineScript.py", "models.py", "trainingUtils.py", "transact_utility_gpu.py", "utility.py")}
-    source_hashes.update({"revisions/"+name: hashlib.sha256((HERE.parent / "revisions" / name).read_bytes()).hexdigest()
+    source_hashes["src/flowtransop/metrics.py"] = hashlib.sha256((HERE.parent / "src/flowtransop/metrics.py").read_bytes()).hexdigest()
+    source_hashes.update({"benchmarks/"+name: hashlib.sha256((HERE.parent / "benchmarks" / name).read_bytes()).hexdigest()
                           for name in ("revision_metrics.py", "revision_data.py", "revision_baselines.py")})
     settings_hash = digest({"settings": {k: v for k, v in config.items() if k not in excluded},
                             "expression_file_size": expression_stat.st_size,

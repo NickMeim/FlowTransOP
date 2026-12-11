@@ -1,6 +1,4 @@
 #!/bin/bash
-#SBATCH -p pi_lauffen
-#SBATCH --mail-user=meimetis@mit.edu
 #SBATCH --mail-type=FAIL
 #SBATCH -c 16
 #SBATCH -n 1
@@ -16,8 +14,6 @@
 set -eo pipefail
 cd "${SLURM_SUBMIT_DIR}"
 test -f ./run_revision_wave_a.py || { echo "Submit from the learning folder" >&2; exit 2; }
-module load miniforge/24.3.0-0
-mamba activate nikos
 set -u
 MODE=${MODE:-smoke}
 case "$MODE" in smoke|train) ;; *) echo "MODE must be smoke or train" >&2; exit 2;; esac

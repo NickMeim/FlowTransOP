@@ -1,5 +1,8 @@
 # FlowTransOP Learning Scripts
 
+The current L1000, ARCHS4 and MASH training and scoring commands are in the [workflow guide](../docs/reproduction.md).
+
+
 This folder contains the Python and shell scripts used for model training,
 evaluation, and disease-score analysis. Most paths in these scripts are relative
 to this folder, so run commands from `learning/` unless noted otherwise.

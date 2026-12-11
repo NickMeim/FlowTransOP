@@ -38,6 +38,36 @@ archs4/**
 !archs4/**/README.md
 
 # ARCHS4 evaluation artifacts are intended to be publishable when they are
-# below the repository size limit. Git cannot enforce the 90 MB threshold, so
-# keep any future larger evaluation artifact out of Git or put it in Git LFS.
+# below the GitHub file limit. Run scripts/check_git_sizes.py to verify staged blobs.
 !archs4/evaluation/**
+
+# Local training inputs, checkpoints and regenerated study outputs
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.tar.gz
+*.bundle
+**/cmap_all_genes_q1_tas03.csv
+**/all_cmap_landmarks.csv
+**/drug_landmarks.csv
+/results/benchmarks/
+/results/revision_wave_a_initial/
+/results/revision_wave_b/
+/figures/rendered/
+/archs4/evaluation/**/*.npy
+/archs4/evaluation/**/*.npz
+/postprocessing/InitialCorrelationOfGenesSubsets.csv
+/postprocessing/InitialCorrelationOfGenesSubsets.rds
+**/__pycache__/
+*.egg-info/
+/build/
+/dist/
+.venv/
+
+/results/TRANSACT_random_baselines/
+/learning/logs/
+/learning/Rplots.pdf
+/revisions/archs4/feature_order_full_v1/
+/revisions/archs4/feature_order_v1/

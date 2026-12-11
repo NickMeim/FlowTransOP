@@ -3,6 +3,7 @@ import torch
 from evaluationUtils import pearson_r, r_square
 from utility import *
 from transact_utility_gpu import *
+from runtime_alignment import align_tensor as transact_align_gpu
 from sklearn.metrics import confusion_matrix, r2_score
 from scipy.stats import pearsonr
 from torch.distributions import NegativeBinomial
@@ -2354,7 +2355,9 @@ def train_RNAseq_flowMatch_fold(model_params, device, x_1_train, x_2_train,z_1_t
     epoch_dist_loss_std  = []
 
     # Training loop
-    for e in range(NUM_EPOCHS):
+    progress = model_params.get("_progress")
+    first_epoch = progress.restore(flow, optimizer, scheduler) if progress else 0
+    for e in range(first_epoch, NUM_EPOCHS):
         flow.train()
         # Generate training batches
         trainloader_1 = getSamples(N_1, bs_1)
@@ -2462,6 +2465,14 @@ def train_RNAseq_flowMatch_fold(model_params, device, x_1_train, x_2_train,z_1_t
         outString += ', flow loss={:.4f}'.format(epoch_flow_loss_mean[-1])
         outString += ', loss={:.4f}'.format(epoch_loss_mean[-1])
         print2log(outString)
+
+        if progress:
+            if not np.isfinite(batch_losses).all():
+                raise ValueError(f"Nonfinite training loss at epoch {e+1}")
+            progress.save(e+1, flow, optimizer, scheduler, outString)
+
+    if progress:
+        return None, flow.eval()
 
     # Save training curves figure
     os.makedirs('training_plots', exist_ok=True)

@@ -8,6 +8,7 @@ from trainingUtils import train_decoder_fold
 from evaluationUtils import pearson_r
 from utility import *
 from transact_utility_gpu import *
+from runtime_alignment import model_device, align_tensor as transact_align_gpu, transform_tensor as transact_transform_gpu
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -208,7 +209,7 @@ os.makedirs(CKPT_DIR, exist_ok=True)
 progress_path = os.path.join(CKPT_DIR, "progress.json")
 
 # Set device
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+device = model_device()
 print2log(f"Using device: {device}")
 
 # Initialize environment and seeds for reproducibility

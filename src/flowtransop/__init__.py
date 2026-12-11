@@ -1,9 +1,15 @@
 """FlowTransOP package helpers."""
 
+from .baselines import FrozenReferenceAlignment, mean_predictor, predict_weighted
+from .metrics import evaluate_predictions
 from .backends import RuntimeBackends
 from .transact import TransactBackend, load_transact_backend
 
 __all__ = [
+    "evaluate_predictions",
+    "FrozenReferenceAlignment",
+    "mean_predictor",
+    "predict_weighted",
     "RuntimeBackends",
     "TransactBackend",
     "load_transact_backend",

@@ -7,9 +7,9 @@ import sys
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT/"revisions"))
+sys.path.insert(0,str(ROOT/"benchmarks"))
 from revision_data import load_manifest, manifest_tasks, verify_expression
-from audit_revision_inputs import sha256_file
+from input_files import sha256_file
 from revision_runtime import attach, append_record, training_minibatch_sizes
 
 
@@ -80,7 +80,8 @@ def main(argv=None):
         return
     dependencies=[ROOT/"learning"/n for n in ("run_revision_wave_a.py","revision_runtime.py","TRANSACTrandomBaselineScript.py",
         "models.py","trainingUtils.py","evaluationUtils.py","utility.py","transact_utility_gpu.py")]
-    dependencies += [ROOT/"revisions"/n for n in ("revision_data.py","revision_baselines.py","revision_metrics.py","run_within_cell_baselines.py")]
+    dependencies += [ROOT/"benchmarks"/n for n in ("revision_data.py","revision_baselines.py","revision_metrics.py","run_within_cell_baselines.py")]
+    dependencies += [ROOT / "src/flowtransop/metrics.py", ROOT / "src/flowtransop/baselines.py", ROOT / "learning/runtime_alignment.py", ROOT / "benchmarks/input_files.py"]
     config=dict(task=row,arguments=arguments,manifest_sha256=sha256_file(manifest_path),expression_sha256=manifest["expression"]["sha256"],
         source_hashes={str(f.relative_to(ROOT)):sha256_file(f) for f in dependencies})
     folder.mkdir(parents=True,exist_ok=True)

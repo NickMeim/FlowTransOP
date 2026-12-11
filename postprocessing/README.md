@@ -1,5 +1,8 @@
 # Postprocessing and Plotting
 
+The clean manuscript figure index, including all 28 supplementary figures, is in the [workflow guide](../docs/reproduction.md).
+
+
 This folder contains R and Python scripts used to summarize model outputs,
 compute statistics, and generate manuscript/supplementary figures.
 

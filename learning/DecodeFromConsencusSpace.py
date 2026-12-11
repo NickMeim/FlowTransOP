@@ -5,6 +5,7 @@ from models import Decoder
 from trainingUtils import train_decoder_fold
 from evaluationUtils import pearson_r
 from utility import *
+from runtime_alignment import model_device, align_numpy as transact_align, transform_numpy as transact_transform
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -52,7 +53,7 @@ output_dir = args.output_dir
 Path(output_dir).mkdir(parents=True, exist_ok=True)
 
 # Set device
-device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+device = model_device()
 print2log(f'Using device: {device}')
 
 # Initialize environment and seeds for reproducibility

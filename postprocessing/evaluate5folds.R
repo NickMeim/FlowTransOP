@@ -5,6 +5,14 @@ library(patchwork)
 library(lme4)
 library(emmeans)
 
+plot_dir <- Sys.getenv("FLOWTRANSOP_PLOT_DIR")
+if (nzchar(plot_dir)) {
+  options(device = function(...) grDevices::pdf(NULL))
+  ggsave <- function(filename, ...) {
+    ggplot2::ggsave(file.path(plot_dir, basename(filename)), ...)
+  }
+}
+
 dir.create("../figures", showWarnings = FALSE, recursive = TRUE)
 
 save_supplementary_plot <- function(plot, stem, width, height, units = "cm", dpi = 600) {

@@ -1,7 +1,6 @@
 # Preprocessing
 
-This folder contains preprocessing material for the L1000 benchmark portion of
-the FlowTransOP study.
+Use `prepare_l1000.py` to install and verify both L1000 expression matrices. The [manuscript reproduction guide](../docs/reproduction.md) lists the inputs, the companion archives and the commands for rebuilding each analysis.
 
 ARCHS4 preprocessing is handled by the Python scripts in `../learning/`
 (`archs4_workflow.py`, `preprocess_archs4.py`, and

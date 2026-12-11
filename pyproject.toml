@@ -18,8 +18,8 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest"]
-plotting = ["matplotlib", "seaborn"]
-reproduce = ["h5py", "archs4py", "geomloss", "matplotlib", "seaborn", "statsmodels"]
+plotting = ["matplotlib>=3.6", "seaborn", "pillow>=9.1"]
+reproduce = ["h5py", "archs4py", "geomloss", "matplotlib>=3.6", "pillow>=9.1", "threadpoolctl", "tqdm", "seaborn", "statsmodels"]
 
 [project.scripts]
 flowtransop = "flowtransop.cli:main"

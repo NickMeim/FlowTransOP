@@ -1,5 +1,4 @@
 #!/bin/bash
-#SBATCH -p pi_lauffen
 #SBATCH -c 8
 #SBATCH --mem=32G
 #SBATCH --gres=gpu:h200:1
@@ -11,8 +10,6 @@
 
 set -eo pipefail
 cd "${SLURM_SUBMIT_DIR}"
-module load miniforge/24.3.0-0
-mamba activate nikos
 set -u
 export OMP_NUM_THREADS="$SLURM_CPUS_PER_TASK"
 args=(--index "$SLURM_ARRAY_TASK_ID")
@@ -25,4 +22,4 @@ if [[ "${MODE:-train}" == "pilot" ]]; then
   : "${PILOT_TASK:?Set PILOT_TASK to a task in this cell-fold group}"
   args+=(--task "$PILOT_TASK")
 fi
-exec python3 -u ../revisions/run_within_cell_decoder.py "${args[@]}"
+exec python3 -u ../benchmarks/run_within_cell_decoder.py "${args[@]}"

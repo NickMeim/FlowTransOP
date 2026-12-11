@@ -1,0 +1,44 @@
+[
+  {
+    "name": "mouse",
+    "source": "https://github.com/duerrsimon/bioicons/blob/main/static/icons/cc-0/Animals/Ben-Murrell/Mouse.svg",
+    "sha": "f0078a86e896db70e3485f01c86229b1ac33669b",
+    "license": "CC0 1.0",
+    "author": "Ben Murrell"
+  },
+  {
+    "name": "dish",
+    "source": "https://github.com/duerrsimon/bioicons/blob/main/static/icons/cc-0/Cell_culture/Marcel_Tisch/CC_dish.svg",
+    "sha": "29f29daebfe28c3f999291a2861977566424d626",
+    "license": "CC0 1.0",
+    "author": "Marcel Tisch"
+  },
+  {
+    "name": "organoid",
+    "source": "https://github.com/duerrsimon/bioicons/blob/main/static/icons/cc-0/Cell_culture/Marcel_Tisch/organoid.svg",
+    "sha": "887b6d3bd27d9bc9f0b19ab5938842c412d68f98",
+    "license": "CC0 1.0",
+    "author": "Marcel Tisch"
+  },
+  {
+    "name": "people",
+    "source": "https://github.com/resolvetosavelives/healthicons/blob/main/public/icons/svg/filled/people/people.svg",
+    "sha": "c70f46bcb5e25c30cb66e0852736809a47698211",
+    "license": "CC0 1.0",
+    "author": "Health Icons"
+  },
+  {
+    "name": "syringe",
+    "source": "https://github.com/resolvetosavelives/healthicons/blob/main/public/icons/svg/filled/devices/syringe.svg",
+    "sha": "c4e9fa7762b18cd86bd090802d8652f6f5dba6b2",
+    "license": "CC0 1.0",
+    "author": "Health Icons"
+  },
+  {
+    "name": "pill",
+    "source": "https://github.com/duerrsimon/bioicons/blob/main/static/icons/cc-0/Human_physiology/Marcel_Tisch/pill_blue.svg",
+    "sha": "044f7bc68e5d5f1d34106fef27c35473612fb498",
+    "license": "CC0 1.0",
+    "author": "Marcel Tisch"
+  }
+]

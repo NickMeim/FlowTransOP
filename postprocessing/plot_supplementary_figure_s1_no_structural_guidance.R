@@ -3,6 +3,14 @@ library(ggplot2)
 library(ggpubr)
 library(cowplot)
 
+plot_dir <- Sys.getenv("FLOWTRANSOP_PLOT_DIR")
+if (nzchar(plot_dir)) {
+  options(device = function(...) grDevices::pdf(NULL))
+  ggsave <- function(filename, ...) {
+    ggplot2::ggsave(file.path(plot_dir, basename(filename)), ...)
+  }
+}
+
 dir.create("../figures", showWarnings = FALSE, recursive = TRUE)
 
 read_translation <- function(result_dir, pattern) {

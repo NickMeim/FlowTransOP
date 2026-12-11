@@ -6,6 +6,7 @@ from models import Decoder, SimpleEncoder, Flow
 from trainingUtils import train_GeneralFM_fold, validate_flowMatch_fold,train_AE_fold
 from utility import *
 from transact_utility_gpu import *
+from runtime_alignment import model_device
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -93,7 +94,7 @@ os.makedirs(CKPT_DIR, exist_ok=True)
 PROGRESS = os.path.join(CKPT_DIR, 'progress.json')
 
 # Set device
-device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+device = model_device()
 print2log(f'Using device: {device}')
 
 # Initialize environment and seeds for reproducibility

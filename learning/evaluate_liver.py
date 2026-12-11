@@ -28,6 +28,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
+from runtime_alignment import model_device
 from scipy.stats import pearsonr, spearmanr
 from sklearn.metrics import r2_score
 
@@ -724,7 +725,7 @@ def main():
     args = parser.parse_args()
 
     log = setup_logger(args.fold)
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = model_device()
     evaluate_fold(args, device, log)
 
 

@@ -1,0 +1,445 @@
+gsm,linked_group,series,tissue_hint,role,unit,source_name,title,characteristics,position,validation_fold
+GSM5982016,GSE199702,GSE199702,heart,external_liver_related,CC001 F,Heart tissue,Heart CC001 F,"mouse: CC001 F,strain: CC001/Unc,Sex: female,tissue: heart",35371,-1
+GSM5982017,GSE199702,GSE199702,heart,external_liver_related,CC001 M,Heart tissue,Heart CC001 M,"mouse: CC001 M,strain: CC001/Unc,Sex: male,tissue: heart",35372,-1
+GSM5982018,GSE199702,GSE199702,heart,external_liver_related,CC002 F,Heart tissue,Heart CC002 F,"mouse: CC002 F,strain: CC002/Unc,Sex: female,tissue: heart",35373,-1
+GSM5982019,GSE199702,GSE199702,heart,external_liver_related,CC002 M,Heart tissue,Heart CC002 M,"mouse: CC002 M,strain: CC002/Unc,Sex: male,tissue: heart",35374,-1
+GSM5982020,GSE199702,GSE199702,heart,external_liver_related,CC003 F,Heart tissue,Heart CC003 F,"mouse: CC003 F,strain: CC003/Unc,Sex: female,tissue: heart",35375,-1
+GSM5982021,GSE199702,GSE199702,heart,external_liver_related,CC003 M,Heart tissue,Heart CC003 M,"mouse: CC003 M,strain: CC003/Unc,Sex: male,tissue: heart",35376,-1
+GSM5982022,GSE199702,GSE199702,heart,external_liver_related,CC004 F,Heart tissue,Heart CC004 F,"mouse: CC004 F,strain: CC004/TauUnc,Sex: female,tissue: heart",35377,-1
+GSM5982023,GSE199702,GSE199702,heart,external_liver_related,CC004 M,Heart tissue,Heart CC004 M,"mouse: CC004 M,strain: CC004/TauUnc,Sex: male,tissue: heart",35378,-1
+GSM5982024,GSE199702,GSE199702,heart,external_liver_related,CC005 F,Heart tissue,Heart CC005 F,"mouse: CC005 F,strain: CC005/TauUnc,Sex: female,tissue: heart",35379,-1
+GSM5982025,GSE199702,GSE199702,heart,external_liver_related,CC005 M,Heart tissue,Heart CC005 M,"mouse: CC005 M,strain: CC005/TauUnc,Sex: male,tissue: heart",35380,-1
+GSM5982026,GSE199702,GSE199702,heart,external_liver_related,CC006 F,Heart tissue,Heart CC006 F,"mouse: CC006 F,strain: CC006/TauUnc,Sex: female,tissue: heart",35381,-1
+GSM5982027,GSE199702,GSE199702,heart,external_liver_related,CC006 M,Heart tissue,Heart CC006 M,"mouse: CC006 M,strain: CC006/TauUnc,Sex: male,tissue: heart",35382,-1
+GSM5982028,GSE199702,GSE199702,heart,external_liver_related,CC007 F,Heart tissue,Heart CC007 F,"mouse: CC007 F,strain: CC007/Unc,Sex: female,tissue: heart",35383,-1
+GSM5982029,GSE199702,GSE199702,heart,external_liver_related,CC007 M,Heart tissue,Heart CC007 M,"mouse: CC007 M,strain: CC007/Unc,Sex: male,tissue: heart",35384,-1
+GSM5982030,GSE199702,GSE199702,heart,external_liver_related,CC008 F,Heart tissue,Heart CC008 F,"mouse: CC008 F,strain: CC008/GeniUnc,Sex: female,tissue: heart",35385,-1
+GSM5982031,GSE199702,GSE199702,heart,external_liver_related,CC008 M,Heart tissue,Heart CC008 M,"mouse: CC008 M,strain: CC008/GeniUnc,Sex: male,tissue: heart",35386,-1
+GSM5982032,GSE199702,GSE199702,heart,external_liver_related,CC009 F,Heart tissue,Heart CC009 F,"mouse: CC009 F,strain: CC009/Unc,Sex: female,tissue: heart",35387,-1
+GSM5982033,GSE199702,GSE199702,heart,external_liver_related,CC009 M,Heart tissue,Heart CC009 M,"mouse: CC009 M,strain: CC009/Unc,Sex: male,tissue: heart",35388,-1
+GSM5982034,GSE199702,GSE199702,heart,external_liver_related,CC010 F,Heart tissue,Heart CC010 F,"mouse: CC010 F,strain: CC010/GeniUnc,Sex: female,tissue: heart",35389,-1
+GSM5982035,GSE199702,GSE199702,heart,external_liver_related,CC010 M,Heart tissue,Heart CC010 M,"mouse: CC010 M,strain: CC010/GeniUnc,Sex: male,tissue: heart",35390,-1
+GSM5982036,GSE199702,GSE199702,heart,external_liver_related,CC011 F,Heart tissue,Heart CC011 F,"mouse: CC011 F,strain: CC011/Unc,Sex: female,tissue: heart",35391,-1
+GSM5982037,GSE199702,GSE199702,heart,external_liver_related,CC011 M,Heart tissue,Heart CC011 M,"mouse: CC011 M,strain: CC011/Unc,Sex: male,tissue: heart",35392,-1
+GSM5982038,GSE199702,GSE199702,heart,external_liver_related,CC012 F,Heart tissue,Heart CC012 F,"mouse: CC012 F,strain: CC012/GeniUnc,Sex: female,tissue: heart",35393,-1
+GSM5982039,GSE199702,GSE199702,heart,external_liver_related,CC012 M,Heart tissue,Heart CC012 M,"mouse: CC012 M,strain: CC012/GeniUnc,Sex: male,tissue: heart",35394,-1
+GSM5982040,GSE199702,GSE199702,heart,external_liver_related,CC013 F,Heart tissue,Heart CC013 F,"mouse: CC013 F,strain: CC013/GeniUnc,Sex: female,tissue: heart",35395,-1
+GSM5982041,GSE199702,GSE199702,heart,external_liver_related,CC013 M,Heart tissue,Heart CC013 M,"mouse: CC013 M,strain: CC013/GeniUnc,Sex: male,tissue: heart",35396,-1
+GSM5982042,GSE199702,GSE199702,heart,external_liver_related,CC015 F,Heart tissue,Heart CC015 F,"mouse: CC015 F,strain: CC015/Unc,Sex: female,tissue: heart",35397,-1
+GSM5982043,GSE199702,GSE199702,heart,external_liver_related,CC015 M,Heart tissue,Heart CC015 M,"mouse: CC015 M,strain: CC015/Unc,Sex: male,tissue: heart",35398,-1
+GSM5982044,GSE199702,GSE199702,heart,external_liver_related,CC016 F,Heart tissue,Heart CC016 F,"mouse: CC016 F,strain: CC016/GeniUnc,Sex: female,tissue: heart",35399,-1
+GSM5982045,GSE199702,GSE199702,heart,external_liver_related,CC016 M,Heart tissue,Heart CC016 M,"mouse: CC016 M,strain: CC016/GeniUnc,Sex: male,tissue: heart",35400,-1
+GSM5982046,GSE199702,GSE199702,heart,external_liver_related,CC017 F,Heart tissue,Heart CC017 F,"mouse: CC017 F,strain: CC017/Unc,Sex: female,tissue: heart",35401,-1
+GSM5982047,GSE199702,GSE199702,heart,external_liver_related,CC017 M,Heart tissue,Heart CC017 M,"mouse: CC017 M,strain: CC017/Unc,Sex: male,tissue: heart",35402,-1
+GSM5982048,GSE199702,GSE199702,heart,external_liver_related,CC019 F,Heart tissue,Heart CC019 F,"mouse: CC019 F,strain: CC019/TauUnc,Sex: female,tissue: heart",35403,-1
+GSM5982049,GSE199702,GSE199702,heart,external_liver_related,CC019 M,Heart tissue,Heart CC019 M,"mouse: CC019 M,strain: CC019/TauUnc,Sex: male,tissue: heart",35404,-1
+GSM5982050,GSE199702,GSE199702,heart,external_liver_related,CC021 F,Heart tissue,Heart CC021 F,"mouse: CC021 F,strain: CC021/Unc,Sex: female,tissue: heart",35405,-1
+GSM5982051,GSE199702,GSE199702,heart,external_liver_related,CC021 M,Heart tissue,Heart CC021 M,"mouse: CC021 M,strain: CC021/Unc,Sex: male,tissue: heart",35406,-1
+GSM5982052,GSE199702,GSE199702,heart,external_liver_related,CC023 F,Heart tissue,Heart CC023 F,"mouse: CC023 F,strain: CC023/GeniUnc,Sex: female,tissue: heart",35407,-1
+GSM5982053,GSE199702,GSE199702,heart,external_liver_related,CC023 M,Heart tissue,Heart CC023 M,"mouse: CC023 M,strain: CC023/GeniUnc,Sex: male,tissue: heart",35408,-1
+GSM5982054,GSE199702,GSE199702,heart,external_liver_related,CC024 F,Heart tissue,Heart CC024 F,"mouse: CC024 F,strain: CC024/GeniUnc,Sex: female,tissue: heart",35409,-1
+GSM5982055,GSE199702,GSE199702,heart,external_liver_related,CC024 M,Heart tissue,Heart CC024 M,"mouse: CC024 M,strain: CC024/GeniUnc,Sex: male,tissue: heart",35410,-1
+GSM5982056,GSE199702,GSE199702,heart,external_liver_related,CC025 F,Heart tissue,Heart CC025 F,"mouse: CC025 F,strain: CC025/GeniUnc,Sex: female,tissue: heart",35411,-1
+GSM5982057,GSE199702,GSE199702,heart,external_liver_related,CC025 M,Heart tissue,Heart CC025 M,"mouse: CC025 M,strain: CC025/GeniUnc,Sex: male,tissue: heart",35412,-1
+GSM5982058,GSE199702,GSE199702,heart,external_liver_related,CC026 F,Heart tissue,Heart CC026 F,"mouse: CC026 F,strain: CC026/GeniUnc,Sex: female,tissue: heart",35413,-1
+GSM5982059,GSE199702,GSE199702,heart,external_liver_related,CC026 M,Heart tissue,Heart CC026 M,"mouse: CC026 M,strain: CC026/GeniUnc,Sex: male,tissue: heart",35414,-1
+GSM5982060,GSE199702,GSE199702,heart,external_liver_related,CC027 F,Heart tissue,Heart CC027 F,"mouse: CC027 F,strain: CC027/GeniUnc,Sex: female,tissue: heart",35415,-1
+GSM5982061,GSE199702,GSE199702,heart,external_liver_related,CC027 M,Heart tissue,Heart CC027 M,"mouse: CC027 M,strain: CC027/GeniUnc,Sex: male,tissue: heart",35416,-1
+GSM5982062,GSE199702,GSE199702,heart,external_liver_related,CC029 F,Heart tissue,Heart CC029 F,"mouse: CC029 F,strain: CC029/Unc,Sex: female,tissue: heart",35417,-1
+GSM5982063,GSE199702,GSE199702,heart,external_liver_related,CC029 M,Heart tissue,Heart CC029 M,"mouse: CC029 M,strain: CC029/Unc,Sex: male,tissue: heart",35418,-1
+GSM5982064,GSE199702,GSE199702,heart,external_liver_related,CC030 F,Heart tissue,Heart CC030 F,"mouse: CC030 F,strain: CC030/GeniUnc,Sex: female,tissue: heart",35419,-1
+GSM5982065,GSE199702,GSE199702,heart,external_liver_related,CC030 M,Heart tissue,Heart CC030 M,"mouse: CC030 M,strain: CC030/GeniUnc,Sex: male,tissue: heart",35420,-1
+GSM5982066,GSE199702,GSE199702,heart,external_liver_related,CC031 F,Heart tissue,Heart CC031 F,"mouse: CC031 F,strain: CC031/GeniUnc,Sex: female,tissue: heart",35421,-1
+GSM5982067,GSE199702,GSE199702,heart,external_liver_related,CC031 M,Heart tissue,Heart CC031 M,"mouse: CC031 M,strain: CC031/GeniUnc,Sex: male,tissue: heart",35422,-1
+GSM5982068,GSE199702,GSE199702,heart,external_liver_related,CC032 F,Heart tissue,Heart CC032 F,"mouse: CC032 F,strain: CC032/GeniUnc,Sex: female,tissue: heart",35423,-1
+GSM5982069,GSE199702,GSE199702,heart,external_liver_related,CC032 M,Heart tissue,Heart CC032 M,"mouse: CC032 M,strain: CC032/GeniUnc,Sex: male,tissue: heart",35424,-1
+GSM5982070,GSE199702,GSE199702,heart,external_liver_related,CC033 F,Heart tissue,Heart CC033 F,"mouse: CC033 F,strain: CC033/GeniUnc,Sex: female,tissue: heart",35425,-1
+GSM5982071,GSE199702,GSE199702,heart,external_liver_related,CC033 M,Heart tissue,Heart CC033 M,"mouse: CC033 M,strain: CC033/GeniUnc,Sex: male,tissue: heart",35426,-1
+GSM5982072,GSE199702,GSE199702,heart,external_liver_related,CC035 F,Heart tissue,Heart CC035 F,"mouse: CC035 F,strain: CC035/Unc,Sex: female,tissue: heart",35427,-1
+GSM5982073,GSE199702,GSE199702,heart,external_liver_related,CC035 M,Heart tissue,Heart CC035 M,"mouse: CC035 M,strain: CC035/Unc,Sex: male,tissue: heart",35428,-1
+GSM5982074,GSE199702,GSE199702,heart,external_liver_related,CC036 F,Heart tissue,Heart CC036 F,"mouse: CC036 F,strain: CC036/Unc,Sex: female,tissue: heart",35429,-1
+GSM5982075,GSE199702,GSE199702,heart,external_liver_related,CC036 M,Heart tissue,Heart CC036 M,"mouse: CC036 M,strain: CC036/Unc,Sex: male,tissue: heart",35430,-1
+GSM5982076,GSE199702,GSE199702,heart,external_liver_related,CC037 F,Heart tissue,Heart CC037 F,"mouse: CC037 F,strain: CC037/TauUnc,Sex: female,tissue: heart",35431,-1
+GSM5982077,GSE199702,GSE199702,heart,external_liver_related,CC037 M,Heart tissue,Heart CC037 M,"mouse: CC037 M,strain: CC037/TauUnc,Sex: male,tissue: heart",35432,-1
+GSM5982078,GSE199702,GSE199702,heart,external_liver_related,CC038 F,Heart tissue,Heart CC038 F,"mouse: CC038 F,strain: CC038/GeniUnc,Sex: female,tissue: heart",35433,-1
+GSM5982079,GSE199702,GSE199702,heart,external_liver_related,CC038 M,Heart tissue,Heart CC038 M,"mouse: CC038 M,strain: CC038/GeniUnc,Sex: male,tissue: heart",35434,-1
+GSM5982080,GSE199702,GSE199702,heart,external_liver_related,CC039 F,Heart tissue,Heart CC039 F,"mouse: CC039 F,strain: CC039/Unc,Sex: female,tissue: heart",35435,-1
+GSM5982081,GSE199702,GSE199702,heart,external_liver_related,CC039 M,Heart tissue,Heart CC039 M,"mouse: CC039 M,strain: CC039/Unc,Sex: male,tissue: heart",35436,-1
+GSM5982082,GSE199702,GSE199702,heart,external_liver_related,CC040 F,Heart tissue,Heart CC040 F,"mouse: CC040 F,strain: CC040/TauUnc,Sex: female,tissue: heart",35437,-1
+GSM5982083,GSE199702,GSE199702,heart,external_liver_related,CC040 M,Heart tissue,Heart CC040 M,"mouse: CC040 M,strain: CC040/TauUnc,Sex: male,tissue: heart",35438,-1
+GSM5982084,GSE199702,GSE199702,heart,external_liver_related,CC041 F,Heart tissue,Heart CC041 F,"mouse: CC041 F,strain: CC041/TauUnc,Sex: female,tissue: heart",35439,-1
+GSM5982085,GSE199702,GSE199702,heart,external_liver_related,CC041 M,Heart tissue,Heart CC041 M,"mouse: CC041 M,strain: CC041/TauUnc,Sex: male,tissue: heart",35440,-1
+GSM5982086,GSE199702,GSE199702,heart,external_liver_related,CC042 F,Heart tissue,Heart CC042 F,"mouse: CC042 F,strain: CC042/GeniUnc,Sex: female,tissue: heart",35441,-1
+GSM5982087,GSE199702,GSE199702,heart,external_liver_related,CC042 M,Heart tissue,Heart CC042 M,"mouse: CC042 M,strain: CC042/GeniUnc,Sex: male,tissue: heart",35442,-1
+GSM5982088,GSE199702,GSE199702,heart,external_liver_related,CC043 F,Heart tissue,Heart CC043 F,"mouse: CC043 F,strain: CC043/GeniUnc,Sex: female,tissue: heart",35443,-1
+GSM5982089,GSE199702,GSE199702,heart,external_liver_related,CC043 M,Heart tissue,Heart CC043 M,"mouse: CC043 M,strain: CC043/GeniUnc,Sex: male,tissue: heart",35444,-1
+GSM5982090,GSE199702,GSE199702,heart,external_liver_related,CC044 F,Heart tissue,Heart CC044 F,"mouse: CC044 F,strain: CC044/Unc,Sex: female,tissue: heart",35445,-1
+GSM5982091,GSE199702,GSE199702,heart,external_liver_related,CC044 M,Heart tissue,Heart CC044 M,"mouse: CC044 M,strain: CC044/Unc,Sex: male,tissue: heart",35446,-1
+GSM5982092,GSE199702,GSE199702,heart,external_liver_related,CC045 F,Heart tissue,Heart CC045 F,"mouse: CC045 F,strain: CC045/GeniUnc,Sex: female,tissue: heart",35447,-1
+GSM5982093,GSE199702,GSE199702,heart,external_liver_related,CC045 M,Heart tissue,Heart CC045 M,"mouse: CC045 M,strain: CC045/GeniUnc,Sex: male,tissue: heart",35448,-1
+GSM5982094,GSE199702,GSE199702,heart,external_liver_related,CC046 F,Heart tissue,Heart CC046 F,"mouse: CC046 F,strain: CC046/Unc,Sex: female,tissue: heart",35449,-1
+GSM5982095,GSE199702,GSE199702,heart,external_liver_related,CC046 M,Heart tissue,Heart CC046 M,"mouse: CC046 M,strain: CC046/Unc,Sex: male,tissue: heart",35450,-1
+GSM5982096,GSE199702,GSE199702,heart,external_liver_related,CC049 F,Heart tissue,Heart CC049 F,"mouse: CC049 F,strain: CC049/TauUnc,Sex: female,tissue: heart",35451,-1
+GSM5982097,GSE199702,GSE199702,heart,external_liver_related,CC049 M,Heart tissue,Heart CC049 M,"mouse: CC049 M,strain: CC049/TauUnc,Sex: male,tissue: heart",35452,-1
+GSM5982098,GSE199702,GSE199702,heart,external_liver_related,CC051 F,Heart tissue,Heart CC051 F,"mouse: CC051 F,strain: CC051/TauUnc,Sex: female,tissue: heart",35453,-1
+GSM5982099,GSE199702,GSE199702,heart,external_liver_related,CC051 M,Heart tissue,Heart CC051 M,"mouse: CC051 M,strain: CC051/TauUnc,Sex: male,tissue: heart",35454,-1
+GSM5982100,GSE199702,GSE199702,heart,external_liver_related,CC053 F,Heart tissue,Heart CC053 F,"mouse: CC053 F,strain: CC053/Unc,Sex: female,tissue: heart",35455,-1
+GSM5982101,GSE199702,GSE199702,heart,external_liver_related,CC053 M,Heart tissue,Heart CC053 M,"mouse: CC053 M,strain: CC053/Unc,Sex: male,tissue: heart",35456,-1
+GSM5982102,GSE199702,GSE199702,heart,external_liver_related,CC055 F,Heart tissue,Heart CC055 F,"mouse: CC055 F,strain: CC055/TauUnc,Sex: female,tissue: heart",35457,-1
+GSM5982103,GSE199702,GSE199702,heart,external_liver_related,CC055 M,Heart tissue,Heart CC055 M,"mouse: CC055 M,strain: CC055/TauUnc,Sex: male,tissue: heart",35458,-1
+GSM5982104,GSE199702,GSE199702,heart,external_liver_related,CC057 F,Heart tissue,Heart CC057 F,"mouse: CC057 F,strain: CC057/Unc,Sex: female,tissue: heart",35459,-1
+GSM5982105,GSE199702,GSE199702,heart,external_liver_related,CC057 M,Heart tissue,Heart CC057 M,"mouse: CC057 M,strain: CC057/Unc,Sex: male,tissue: heart",35460,-1
+GSM5982106,GSE199702,GSE199702,heart,external_liver_related,CC058 F,Heart tissue,Heart CC058 F,"mouse: CC058 F,strain: CC058/Unc,Sex: female,tissue: heart",35461,-1
+GSM5982107,GSE199702,GSE199702,heart,external_liver_related,CC058 M,Heart tissue,Heart CC058 M,"mouse: CC058 M,strain: CC058/Unc,Sex: male,tissue: heart",35462,-1
+GSM5982108,GSE199702,GSE199702,heart,external_liver_related,CC059 F,Heart tissue,Heart CC059 F,"mouse: CC059 F,strain: CC059/TauUnc,Sex: female,tissue: heart",35463,-1
+GSM5982109,GSE199702,GSE199702,heart,external_liver_related,CC059 M,Heart tissue,Heart CC059 M,"mouse: CC059 M,strain: CC059/TauUnc,Sex: male,tissue: heart",35464,-1
+GSM5982110,GSE199702,GSE199702,heart,external_liver_related,CC060 F,Heart tissue,Heart CC060 F,"mouse: CC060 F,strain: CC060/Unc,Sex: female,tissue: heart",35465,-1
+GSM5982111,GSE199702,GSE199702,heart,external_liver_related,CC060 M,Heart tissue,Heart CC060 M,"mouse: CC060 M,strain: CC060/Unc,Sex: male,tissue: heart",35466,-1
+GSM5982112,GSE199702,GSE199702,heart,external_liver_related,CC061 F,Heart tissue,Heart CC061 F,"mouse: CC061 F,strain: CC061/GeniUnc,Sex: female,tissue: heart",35467,-1
+GSM5982113,GSE199702,GSE199702,heart,external_liver_related,CC061 M,Heart tissue,Heart CC061 M,"mouse: CC061 M,strain: CC061/GeniUnc,Sex: male,tissue: heart",35468,-1
+GSM5982114,GSE199702,GSE199702,heart,external_liver_related,CC062 F,Heart tissue,Heart CC062 F,"mouse: CC062 F,strain: CC062/Unc,Sex: female,tissue: heart",35469,-1
+GSM5982115,GSE199702,GSE199702,heart,external_liver_related,CC062 M,Heart tissue,Heart CC062 M,"mouse: CC062 M,strain: CC062/Unc,Sex: male,tissue: heart",35470,-1
+GSM5982116,GSE199702,GSE199702,heart,external_liver_related,CC071 F,Heart tissue,Heart CC071 F,"mouse: CC071 F,strain: CC071/TauUnc,Sex: female,tissue: heart",35471,-1
+GSM5982117,GSE199702,GSE199702,heart,external_liver_related,CC071 M,Heart tissue,Heart CC071 M,"mouse: CC071 M,strain: CC071/TauUnc,Sex: male,tissue: heart",35472,-1
+GSM5982118,GSE199702,GSE199702,heart,external_liver_related,CC072 F,Heart tissue,Heart CC072 F,"mouse: CC072 F,strain: CC072/TauUnc,Sex: female,tissue: heart",35473,-1
+GSM5982119,GSE199702,GSE199702,heart,external_liver_related,CC072 M,Heart tissue,Heart CC072 M,"mouse: CC072 M,strain: CC072/TauUnc,Sex: male,tissue: heart",35474,-1
+GSM5982120,GSE199702,GSE199702,heart,external_liver_related,CC075 F,Heart tissue,Heart CC075 F,"mouse: CC075 F,strain: CC075/Unc,Sex: female,tissue: heart",35475,-1
+GSM5982121,GSE199702,GSE199702,heart,external_liver_related,CC075 M,Heart tissue,Heart CC075 M,"mouse: CC075 M,strain: CC075/Unc,Sex: male,tissue: heart",35476,-1
+GSM5982122,GSE199702,GSE199702,heart,external_liver_related,CC078 F,Heart tissue,Heart CC078 F,"mouse: CC078 F,strain: CC078/TauUnc,Sex: female,tissue: heart",35477,-1
+GSM5982123,GSE199702,GSE199702,heart,external_liver_related,CC078 M,Heart tissue,Heart CC078 M,"mouse: CC078 M,strain: CC078/TauUnc,Sex: male,tissue: heart",35478,-1
+GSM5982124,GSE199702,GSE199702,heart,external_liver_related,CC079 F,Heart tissue,Heart CC079 F,"mouse: CC079 F,strain: CC079/TauUnc,Sex: female,tissue: heart",35479,-1
+GSM5982125,GSE199702,GSE199702,heart,external_liver_related,CC079 M,Heart tissue,Heart CC079 M,"mouse: CC079 M,strain: CC079/TauUnc,Sex: male,tissue: heart",35480,-1
+GSM5982126,GSE199702,GSE199702,heart,external_liver_related,CC080 F,Heart tissue,Heart CC080 F,"mouse: CC080 F,strain: CC080/TauUnc,Sex: female,tissue: heart",35481,-1
+GSM5982127,GSE199702,GSE199702,heart,external_liver_related,CC080 M,Heart tissue,Heart CC080 M,"mouse: CC080 M,strain: CC080/TauUnc,Sex: male,tissue: heart",35482,-1
+GSM5982128,GSE199702,GSE199702,heart,external_liver_related,CC081 F,Heart tissue,Heart CC081 F,"mouse: CC081 F,strain: CC081/Unc,Sex: female,tissue: heart",35483,-1
+GSM5982129,GSE199702,GSE199702,heart,external_liver_related,CC081 M,Heart tissue,Heart CC081 M,"mouse: CC081 M,strain: CC081/Unc,Sex: male,tissue: heart",35484,-1
+GSM5982130,GSE199702,GSE199702,heart,external_liver_related,CC082 F,Heart tissue,Heart CC082 F,"mouse: CC082 F,strain: CC082/Unc,Sex: female,tissue: heart",35485,-1
+GSM5982131,GSE199702,GSE199702,heart,external_liver_related,CC082 M,Heart tissue,Heart CC082 M,"mouse: CC082 M,strain: CC082/Unc,Sex: male,tissue: heart",35486,-1
+GSM5982132,GSE199702,GSE199702,kidney,external_liver_related,CC001 F,Kidney tissue,Kidney CC001 F,"mouse: CC001 F,strain: CC001/Unc,Sex: female,tissue: kidney",35487,-1
+GSM5982133,GSE199702,GSE199702,kidney,external_liver_related,CC001 M,Kidney tissue,Kidney CC001 M,"mouse: CC001 M,strain: CC001/Unc,Sex: male,tissue: kidney",35488,-1
+GSM5982134,GSE199702,GSE199702,kidney,external_liver_related,CC002 F,Kidney tissue,Kidney CC002 F,"mouse: CC002 F,strain: CC002/Unc,Sex: female,tissue: kidney",35489,-1
+GSM5982135,GSE199702,GSE199702,kidney,external_liver_related,CC002 M,Kidney tissue,Kidney CC002 M,"mouse: CC002 M,strain: CC002/Unc,Sex: male,tissue: kidney",35490,-1
+GSM5982136,GSE199702,GSE199702,kidney,external_liver_related,CC003 F,Kidney tissue,Kidney CC003 F,"mouse: CC003 F,strain: CC003/Unc,Sex: female,tissue: kidney",35491,-1
+GSM5982137,GSE199702,GSE199702,kidney,external_liver_related,CC003 M,Kidney tissue,Kidney CC003 M,"mouse: CC003 M,strain: CC003/Unc,Sex: male,tissue: kidney",35492,-1
+GSM5982138,GSE199702,GSE199702,kidney,external_liver_related,CC004 F,Kidney tissue,Kidney CC004 F,"mouse: CC004 F,strain: CC004/TauUnc,Sex: female,tissue: kidney",35493,-1
+GSM5982139,GSE199702,GSE199702,kidney,external_liver_related,CC004 M,Kidney tissue,Kidney CC004 M,"mouse: CC004 M,strain: CC004/TauUnc,Sex: male,tissue: kidney",35494,-1
+GSM5982140,GSE199702,GSE199702,kidney,external_liver_related,CC005 F,Kidney tissue,Kidney CC005 F,"mouse: CC005 F,strain: CC005/TauUnc,Sex: female,tissue: kidney",35495,-1
+GSM5982141,GSE199702,GSE199702,kidney,external_liver_related,CC005 M,Kidney tissue,Kidney CC005 M,"mouse: CC005 M,strain: CC005/TauUnc,Sex: male,tissue: kidney",35496,-1
+GSM5982142,GSE199702,GSE199702,kidney,external_liver_related,CC006 F,Kidney tissue,Kidney CC006 F,"mouse: CC006 F,strain: CC006/TauUnc,Sex: female,tissue: kidney",35497,-1
+GSM5982143,GSE199702,GSE199702,kidney,external_liver_related,CC006 M,Kidney tissue,Kidney CC006 M,"mouse: CC006 M,strain: CC006/TauUnc,Sex: male,tissue: kidney",35498,-1
+GSM5982144,GSE199702,GSE199702,kidney,external_liver_related,CC007 F,Kidney tissue,Kidney CC007 F,"mouse: CC007 F,strain: CC007/Unc,Sex: female,tissue: kidney",35499,-1
+GSM5982145,GSE199702,GSE199702,kidney,external_liver_related,CC007 M,Kidney tissue,Kidney CC007 M,"mouse: CC007 M,strain: CC007/Unc,Sex: male,tissue: kidney",35500,-1
+GSM5982146,GSE199702,GSE199702,kidney,external_liver_related,CC008 F,Kidney tissue,Kidney CC008 F,"mouse: CC008 F,strain: CC008/GeniUnc,Sex: female,tissue: kidney",35501,-1
+GSM5982147,GSE199702,GSE199702,kidney,external_liver_related,CC008 M,Kidney tissue,Kidney CC008 M,"mouse: CC008 M,strain: CC008/GeniUnc,Sex: male,tissue: kidney",35502,-1
+GSM5982148,GSE199702,GSE199702,kidney,external_liver_related,CC009 F,Kidney tissue,Kidney CC009 F,"mouse: CC009 F,strain: CC009/Unc,Sex: female,tissue: kidney",35503,-1
+GSM5982149,GSE199702,GSE199702,kidney,external_liver_related,CC009 M,Kidney tissue,Kidney CC009 M,"mouse: CC009 M,strain: CC009/Unc,Sex: male,tissue: kidney",35504,-1
+GSM5982150,GSE199702,GSE199702,kidney,external_liver_related,CC010 F,Kidney tissue,Kidney CC010 F,"mouse: CC010 F,strain: CC010/GeniUnc,Sex: female,tissue: kidney",35505,-1
+GSM5982151,GSE199702,GSE199702,kidney,external_liver_related,CC010 M,Kidney tissue,Kidney CC010 M,"mouse: CC010 M,strain: CC010/GeniUnc,Sex: male,tissue: kidney",35506,-1
+GSM5982152,GSE199702,GSE199702,kidney,external_liver_related,CC011 F,Kidney tissue,Kidney CC011 F,"mouse: CC011 F,strain: CC011/Unc,Sex: female,tissue: kidney",35507,-1
+GSM5982153,GSE199702,GSE199702,kidney,external_liver_related,CC011 M,Kidney tissue,Kidney CC011 M,"mouse: CC011 M,strain: CC011/Unc,Sex: male,tissue: kidney",35508,-1
+GSM5982154,GSE199702,GSE199702,kidney,external_liver_related,CC012 F,Kidney tissue,Kidney CC012 F,"mouse: CC012 F,strain: CC012/GeniUnc,Sex: female,tissue: kidney",35509,-1
+GSM5982155,GSE199702,GSE199702,kidney,external_liver_related,CC012 M,Kidney tissue,Kidney CC012 M,"mouse: CC012 M,strain: CC012/GeniUnc,Sex: male,tissue: kidney",35510,-1
+GSM5982156,GSE199702,GSE199702,kidney,external_liver_related,CC013 F,Kidney tissue,Kidney CC013 F,"mouse: CC013 F,strain: CC013/GeniUnc,Sex: female,tissue: kidney",35511,-1
+GSM5982157,GSE199702,GSE199702,kidney,external_liver_related,CC013 M,Kidney tissue,Kidney CC013 M,"mouse: CC013 M,strain: CC013/GeniUnc,Sex: male,tissue: kidney",35512,-1
+GSM5982158,GSE199702,GSE199702,kidney,external_liver_related,CC015 F,Kidney tissue,Kidney CC015 F,"mouse: CC015 F,strain: CC015/Unc,Sex: female,tissue: kidney",35513,-1
+GSM5982159,GSE199702,GSE199702,kidney,external_liver_related,CC015 M,Kidney tissue,Kidney CC015 M,"mouse: CC015 M,strain: CC015/Unc,Sex: male,tissue: kidney",35514,-1
+GSM5982160,GSE199702,GSE199702,kidney,external_liver_related,CC016 F,Kidney tissue,Kidney CC016 F,"mouse: CC016 F,strain: CC016/GeniUnc,Sex: female,tissue: kidney",35515,-1
+GSM5982161,GSE199702,GSE199702,kidney,external_liver_related,CC016 M,Kidney tissue,Kidney CC016 M,"mouse: CC016 M,strain: CC016/GeniUnc,Sex: male,tissue: kidney",35516,-1
+GSM5982162,GSE199702,GSE199702,kidney,external_liver_related,CC017 F,Kidney tissue,Kidney CC017 F,"mouse: CC017 F,strain: CC017/Unc,Sex: female,tissue: kidney",35517,-1
+GSM5982163,GSE199702,GSE199702,kidney,external_liver_related,CC017 M,Kidney tissue,Kidney CC017 M,"mouse: CC017 M,strain: CC017/Unc,Sex: male,tissue: kidney",35518,-1
+GSM5982164,GSE199702,GSE199702,kidney,external_liver_related,CC019 F,Kidney tissue,Kidney CC019 F,"mouse: CC019 F,strain: CC019/TauUnc,Sex: female,tissue: kidney",35519,-1
+GSM5982165,GSE199702,GSE199702,kidney,external_liver_related,CC019 M,Kidney tissue,Kidney CC019 M,"mouse: CC019 M,strain: CC019/TauUnc,Sex: male,tissue: kidney",35520,-1
+GSM5982166,GSE199702,GSE199702,kidney,external_liver_related,CC021 F,Kidney tissue,Kidney CC021 F,"mouse: CC021 F,strain: CC021/Unc,Sex: female,tissue: kidney",35521,-1
+GSM5982167,GSE199702,GSE199702,kidney,external_liver_related,CC021 M,Kidney tissue,Kidney CC021 M,"mouse: CC021 M,strain: CC021/Unc,Sex: male,tissue: kidney",35522,-1
+GSM5982168,GSE199702,GSE199702,kidney,external_liver_related,CC023 F,Kidney tissue,Kidney CC023 F,"mouse: CC023 F,strain: CC023/GeniUnc,Sex: female,tissue: kidney",35523,-1
+GSM5982169,GSE199702,GSE199702,kidney,external_liver_related,CC023 M,Kidney tissue,Kidney CC023 M,"mouse: CC023 M,strain: CC023/GeniUnc,Sex: male,tissue: kidney",35524,-1
+GSM5982170,GSE199702,GSE199702,kidney,external_liver_related,CC024 F,Kidney tissue,Kidney CC024 F,"mouse: CC024 F,strain: CC024/GeniUnc,Sex: female,tissue: kidney",35525,-1
+GSM5982171,GSE199702,GSE199702,kidney,external_liver_related,CC024 M,Kidney tissue,Kidney CC024 M,"mouse: CC024 M,strain: CC024/GeniUnc,Sex: male,tissue: kidney",35526,-1
+GSM5982172,GSE199702,GSE199702,kidney,external_liver_related,CC025 F,Kidney tissue,Kidney CC025 F,"mouse: CC025 F,strain: CC025/GeniUnc,Sex: female,tissue: kidney",35527,-1
+GSM5982173,GSE199702,GSE199702,kidney,external_liver_related,CC025 M,Kidney tissue,Kidney CC025 M,"mouse: CC025 M,strain: CC025/GeniUnc,Sex: male,tissue: kidney",35528,-1
+GSM5982174,GSE199702,GSE199702,kidney,external_liver_related,CC026 F,Kidney tissue,Kidney CC026 F,"mouse: CC026 F,strain: CC026/GeniUnc,Sex: female,tissue: kidney",35529,-1
+GSM5982175,GSE199702,GSE199702,kidney,external_liver_related,CC026 M,Kidney tissue,Kidney CC026 M,"mouse: CC026 M,strain: CC026/GeniUnc,Sex: male,tissue: kidney",35530,-1
+GSM5982176,GSE199702,GSE199702,kidney,external_liver_related,CC027 F,Kidney tissue,Kidney CC027 F,"mouse: CC027 F,strain: CC027/GeniUnc,Sex: female,tissue: kidney",35531,-1
+GSM5982177,GSE199702,GSE199702,kidney,external_liver_related,CC027 M,Kidney tissue,Kidney CC027 M,"mouse: CC027 M,strain: CC027/GeniUnc,Sex: male,tissue: kidney",35532,-1
+GSM5982178,GSE199702,GSE199702,kidney,external_liver_related,CC029 F,Kidney tissue,Kidney CC029 F,"mouse: CC029 F,strain: CC029/Unc,Sex: female,tissue: kidney",35533,-1
+GSM5982179,GSE199702,GSE199702,kidney,external_liver_related,CC029 M,Kidney tissue,Kidney CC029 M,"mouse: CC029 M,strain: CC029/Unc,Sex: male,tissue: kidney",35534,-1
+GSM5982180,GSE199702,GSE199702,kidney,external_liver_related,CC030 F,Kidney tissue,Kidney CC030 F,"mouse: CC030 F,strain: CC030/GeniUnc,Sex: female,tissue: kidney",35535,-1
+GSM5982181,GSE199702,GSE199702,kidney,external_liver_related,CC030 M,Kidney tissue,Kidney CC030 M,"mouse: CC030 M,strain: CC030/GeniUnc,Sex: male,tissue: kidney",35536,-1
+GSM5982182,GSE199702,GSE199702,kidney,external_liver_related,CC031 F,Kidney tissue,Kidney CC031 F,"mouse: CC031 F,strain: CC031/GeniUnc,Sex: female,tissue: kidney",35537,-1
+GSM5982183,GSE199702,GSE199702,kidney,external_liver_related,CC031 M,Kidney tissue,Kidney CC031 M,"mouse: CC031 M,strain: CC031/GeniUnc,Sex: male,tissue: kidney",35538,-1
+GSM5982184,GSE199702,GSE199702,kidney,external_liver_related,CC032 F,Kidney tissue,Kidney CC032 F,"mouse: CC032 F,strain: CC032/GeniUnc,Sex: female,tissue: kidney",35539,-1
+GSM5982185,GSE199702,GSE199702,kidney,external_liver_related,CC032 M,Kidney tissue,Kidney CC032 M,"mouse: CC032 M,strain: CC032/GeniUnc,Sex: male,tissue: kidney",35540,-1
+GSM5982186,GSE199702,GSE199702,kidney,external_liver_related,CC033 F,Kidney tissue,Kidney CC033 F,"mouse: CC033 F,strain: CC033/GeniUnc,Sex: female,tissue: kidney",35541,-1
+GSM5982187,GSE199702,GSE199702,kidney,external_liver_related,CC033 M,Kidney tissue,Kidney CC033 M,"mouse: CC033 M,strain: CC033/GeniUnc,Sex: male,tissue: kidney",35542,-1
+GSM5982188,GSE199702,GSE199702,kidney,external_liver_related,CC035 F,Kidney tissue,Kidney CC035 F,"mouse: CC035 F,strain: CC035/Unc,Sex: female,tissue: kidney",35543,-1
+GSM5982189,GSE199702,GSE199702,kidney,external_liver_related,CC035 M,Kidney tissue,Kidney CC035 M,"mouse: CC035 M,strain: CC035/Unc,Sex: male,tissue: kidney",35544,-1
+GSM5982190,GSE199702,GSE199702,kidney,external_liver_related,CC036 F,Kidney tissue,Kidney CC036 F,"mouse: CC036 F,strain: CC036/Unc,Sex: female,tissue: kidney",35545,-1
+GSM5982191,GSE199702,GSE199702,kidney,external_liver_related,CC036 M,Kidney tissue,Kidney CC036 M,"mouse: CC036 M,strain: CC036/Unc,Sex: male,tissue: kidney",35546,-1
+GSM5982192,GSE199702,GSE199702,kidney,external_liver_related,CC037 F,Kidney tissue,Kidney CC037 F,"mouse: CC037 F,strain: CC037/TauUnc,Sex: female,tissue: kidney",35547,-1
+GSM5982193,GSE199702,GSE199702,kidney,external_liver_related,CC037 M,Kidney tissue,Kidney CC037 M,"mouse: CC037 M,strain: CC037/TauUnc,Sex: male,tissue: kidney",35548,-1
+GSM5982194,GSE199702,GSE199702,kidney,external_liver_related,CC038 F,Kidney tissue,Kidney CC038 F,"mouse: CC038 F,strain: CC038/GeniUnc,Sex: female,tissue: kidney",35549,-1
+GSM5982195,GSE199702,GSE199702,kidney,external_liver_related,CC038 M,Kidney tissue,Kidney CC038 M,"mouse: CC038 M,strain: CC038/GeniUnc,Sex: male,tissue: kidney",35550,-1
+GSM5982196,GSE199702,GSE199702,kidney,external_liver_related,CC039 F,Kidney tissue,Kidney CC039 F,"mouse: CC039 F,strain: CC039/Unc,Sex: female,tissue: kidney",35551,-1
+GSM5982197,GSE199702,GSE199702,kidney,external_liver_related,CC039 M,Kidney tissue,Kidney CC039 M,"mouse: CC039 M,strain: CC039/Unc,Sex: male,tissue: kidney",35552,-1
+GSM5982198,GSE199702,GSE199702,kidney,external_liver_related,CC040 F,Kidney tissue,Kidney CC040 F,"mouse: CC040 F,strain: CC040/TauUnc,Sex: female,tissue: kidney",35553,-1
+GSM5982199,GSE199702,GSE199702,kidney,external_liver_related,CC040 M,Kidney tissue,Kidney CC040 M,"mouse: CC040 M,strain: CC040/TauUnc,Sex: male,tissue: kidney",35554,-1
+GSM5982200,GSE199702,GSE199702,kidney,external_liver_related,CC041 F,Kidney tissue,Kidney CC041 F,"mouse: CC041 F,strain: CC041/TauUnc,Sex: female,tissue: kidney",35555,-1
+GSM5982201,GSE199702,GSE199702,kidney,external_liver_related,CC041 M,Kidney tissue,Kidney CC041 M,"mouse: CC041 M,strain: CC041/TauUnc,Sex: male,tissue: kidney",35556,-1
+GSM5982202,GSE199702,GSE199702,kidney,external_liver_related,CC042 F,Kidney tissue,Kidney CC042 F,"mouse: CC042 F,strain: CC042/GeniUnc,Sex: female,tissue: kidney",35557,-1
+GSM5982203,GSE199702,GSE199702,kidney,external_liver_related,CC042 M,Kidney tissue,Kidney CC042 M,"mouse: CC042 M,strain: CC042/GeniUnc,Sex: male,tissue: kidney",35558,-1
+GSM5982204,GSE199702,GSE199702,kidney,external_liver_related,CC043 F,Kidney tissue,Kidney CC043 F,"mouse: CC043 F,strain: CC043/GeniUnc,Sex: female,tissue: kidney",35559,-1
+GSM5982205,GSE199702,GSE199702,kidney,external_liver_related,CC043 M,Kidney tissue,Kidney CC043 M,"mouse: CC043 M,strain: CC043/GeniUnc,Sex: male,tissue: kidney",35560,-1
+GSM5982206,GSE199702,GSE199702,kidney,external_liver_related,CC044 F,Kidney tissue,Kidney CC044 F,"mouse: CC044 F,strain: CC044/Unc,Sex: female,tissue: kidney",35561,-1
+GSM5982207,GSE199702,GSE199702,kidney,external_liver_related,CC044 M,Kidney tissue,Kidney CC044 M,"mouse: CC044 M,strain: CC044/Unc,Sex: male,tissue: kidney",35562,-1
+GSM5982208,GSE199702,GSE199702,kidney,external_liver_related,CC045 F,Kidney tissue,Kidney CC045 F,"mouse: CC045 F,strain: CC045/GeniUnc,Sex: female,tissue: kidney",35563,-1
+GSM5982209,GSE199702,GSE199702,kidney,external_liver_related,CC045 M,Kidney tissue,Kidney CC045 M,"mouse: CC045 M,strain: CC045/GeniUnc,Sex: male,tissue: kidney",35564,-1
+GSM5982210,GSE199702,GSE199702,kidney,external_liver_related,CC046 F,Kidney tissue,Kidney CC046 F,"mouse: CC046 F,strain: CC046/Unc,Sex: female,tissue: kidney",35565,-1
+GSM5982211,GSE199702,GSE199702,kidney,external_liver_related,CC046 M,Kidney tissue,Kidney CC046 M,"mouse: CC046 M,strain: CC046/Unc,Sex: male,tissue: kidney",35566,-1
+GSM5982212,GSE199702,GSE199702,kidney,external_liver_related,CC049 F,Kidney tissue,Kidney CC049 F,"mouse: CC049 F,strain: CC049/TauUnc,Sex: female,tissue: kidney",35567,-1
+GSM5982213,GSE199702,GSE199702,kidney,external_liver_related,CC049 M,Kidney tissue,Kidney CC049 M,"mouse: CC049 M,strain: CC049/TauUnc,Sex: male,tissue: kidney",35568,-1
+GSM5982214,GSE199702,GSE199702,kidney,external_liver_related,CC051 F,Kidney tissue,Kidney CC051 F,"mouse: CC051 F,strain: CC051/TauUnc,Sex: female,tissue: kidney",35569,-1
+GSM5982215,GSE199702,GSE199702,kidney,external_liver_related,CC051 M,Kidney tissue,Kidney CC051 M,"mouse: CC051 M,strain: CC051/TauUnc,Sex: male,tissue: kidney",35570,-1
+GSM5982216,GSE199702,GSE199702,kidney,external_liver_related,CC053 F,Kidney tissue,Kidney CC053 F,"mouse: CC053 F,strain: CC053/Unc,Sex: female,tissue: kidney",35571,-1
+GSM5982217,GSE199702,GSE199702,kidney,external_liver_related,CC053 M,Kidney tissue,Kidney CC053 M,"mouse: CC053 M,strain: CC053/Unc,Sex: male,tissue: kidney",35572,-1
+GSM5982218,GSE199702,GSE199702,kidney,external_liver_related,CC055 F,Kidney tissue,Kidney CC055 F,"mouse: CC055 F,strain: CC055/TauUnc,Sex: female,tissue: kidney",35573,-1
+GSM5982219,GSE199702,GSE199702,kidney,external_liver_related,CC055 M,Kidney tissue,Kidney CC055 M,"mouse: CC055 M,strain: CC055/TauUnc,Sex: male,tissue: kidney",35574,-1
+GSM5982220,GSE199702,GSE199702,kidney,external_liver_related,CC057 F,Kidney tissue,Kidney CC057 F,"mouse: CC057 F,strain: CC057/Unc,Sex: female,tissue: kidney",35575,-1
+GSM5982221,GSE199702,GSE199702,kidney,external_liver_related,CC057 M,Kidney tissue,Kidney CC057 M,"mouse: CC057 M,strain: CC057/Unc,Sex: male,tissue: kidney",35576,-1
+GSM5982222,GSE199702,GSE199702,kidney,external_liver_related,CC058 F,Kidney tissue,Kidney CC058 F,"mouse: CC058 F,strain: CC058/Unc,Sex: female,tissue: kidney",35577,-1
+GSM5982223,GSE199702,GSE199702,kidney,external_liver_related,CC058 M,Kidney tissue,Kidney CC058 M,"mouse: CC058 M,strain: CC058/Unc,Sex: male,tissue: kidney",35578,-1
+GSM5982224,GSE199702,GSE199702,kidney,external_liver_related,CC059 F,Kidney tissue,Kidney CC059 F,"mouse: CC059 F,strain: CC059/TauUnc,Sex: female,tissue: kidney",35579,-1
+GSM5982225,GSE199702,GSE199702,kidney,external_liver_related,CC059 M,Kidney tissue,Kidney CC059 M,"mouse: CC059 M,strain: CC059/TauUnc,Sex: male,tissue: kidney",35580,-1
+GSM5982226,GSE199702,GSE199702,kidney,external_liver_related,CC060 F,Kidney tissue,Kidney CC060 F,"mouse: CC060 F,strain: CC060/Unc,Sex: female,tissue: kidney",35581,-1
+GSM5982227,GSE199702,GSE199702,kidney,external_liver_related,CC060 M,Kidney tissue,Kidney CC060 M,"mouse: CC060 M,strain: CC060/Unc,Sex: male,tissue: kidney",35582,-1
+GSM5982228,GSE199702,GSE199702,kidney,external_liver_related,CC061 F,Kidney tissue,Kidney CC061 F,"mouse: CC061 F,strain: CC061/GeniUnc,Sex: female,tissue: kidney",35583,-1
+GSM5982229,GSE199702,GSE199702,kidney,external_liver_related,CC061 M,Kidney tissue,Kidney CC061 M,"mouse: CC061 M,strain: CC061/GeniUnc,Sex: male,tissue: kidney",35584,-1
+GSM5982230,GSE199702,GSE199702,kidney,external_liver_related,CC062 F,Kidney tissue,Kidney CC062 F,"mouse: CC062 F,strain: CC062/Unc,Sex: female,tissue: kidney",35585,-1
+GSM5982231,GSE199702,GSE199702,kidney,external_liver_related,CC062 M,Kidney tissue,Kidney CC062 M,"mouse: CC062 M,strain: CC062/Unc,Sex: male,tissue: kidney",35586,-1
+GSM5982232,GSE199702,GSE199702,kidney,external_liver_related,CC071 F,Kidney tissue,Kidney CC071 F,"mouse: CC071 F,strain: CC071/TauUnc,Sex: female,tissue: kidney",35587,-1
+GSM5982233,GSE199702,GSE199702,kidney,external_liver_related,CC071 M,Kidney tissue,Kidney CC071 M,"mouse: CC071 M,strain: CC071/TauUnc,Sex: male,tissue: kidney",35588,-1
+GSM5982234,GSE199702,GSE199702,kidney,external_liver_related,CC072 F,Kidney tissue,Kidney CC072 F,"mouse: CC072 F,strain: CC072/TauUnc,Sex: female,tissue: kidney",35589,-1
+GSM5982235,GSE199702,GSE199702,kidney,external_liver_related,CC072 M,Kidney tissue,Kidney CC072 M,"mouse: CC072 M,strain: CC072/TauUnc,Sex: male,tissue: kidney",35590,-1
+GSM5982236,GSE199702,GSE199702,kidney,external_liver_related,CC075 F,Kidney tissue,Kidney CC075 F,"mouse: CC075 F,strain: CC075/Unc,Sex: female,tissue: kidney",35591,-1
+GSM5982237,GSE199702,GSE199702,kidney,external_liver_related,CC075 M,Kidney tissue,Kidney CC075 M,"mouse: CC075 M,strain: CC075/Unc,Sex: male,tissue: kidney",35592,-1
+GSM5982238,GSE199702,GSE199702,kidney,external_liver_related,CC078 F,Kidney tissue,Kidney CC078 F,"mouse: CC078 F,strain: CC078/TauUnc,Sex: female,tissue: kidney",35593,-1
+GSM5982239,GSE199702,GSE199702,kidney,external_liver_related,CC078 M,Kidney tissue,Kidney CC078 M,"mouse: CC078 M,strain: CC078/TauUnc,Sex: male,tissue: kidney",35594,-1
+GSM5982240,GSE199702,GSE199702,kidney,external_liver_related,CC079 F,Kidney tissue,Kidney CC079 F,"mouse: CC079 F,strain: CC079/TauUnc,Sex: female,tissue: kidney",35595,-1
+GSM5982241,GSE199702,GSE199702,kidney,external_liver_related,CC079 M,Kidney tissue,Kidney CC079 M,"mouse: CC079 M,strain: CC079/TauUnc,Sex: male,tissue: kidney",35596,-1
+GSM5982242,GSE199702,GSE199702,kidney,external_liver_related,CC080 F,Kidney tissue,Kidney CC080 F,"mouse: CC080 F,strain: CC080/TauUnc,Sex: female,tissue: kidney",35597,-1
+GSM5982243,GSE199702,GSE199702,kidney,external_liver_related,CC080 M,Kidney tissue,Kidney CC080 M,"mouse: CC080 M,strain: CC080/TauUnc,Sex: male,tissue: kidney",35598,-1
+GSM5982244,GSE199702,GSE199702,kidney,external_liver_related,CC081 F,Kidney tissue,Kidney CC081 F,"mouse: CC081 F,strain: CC081/Unc,Sex: female,tissue: kidney",35599,-1
+GSM5982245,GSE199702,GSE199702,kidney,external_liver_related,CC081 M,Kidney tissue,Kidney CC081 M,"mouse: CC081 M,strain: CC081/Unc,Sex: male,tissue: kidney",35600,-1
+GSM5982246,GSE199702,GSE199702,kidney,external_liver_related,CC082 F,Kidney tissue,Kidney CC082 F,"mouse: CC082 F,strain: CC082/Unc,Sex: female,tissue: kidney",35601,-1
+GSM5982247,GSE199702,GSE199702,kidney,external_liver_related,CC082 M,Kidney tissue,Kidney CC082 M,"mouse: CC082 M,strain: CC082/Unc,Sex: male,tissue: kidney",35602,-1
+GSM5982248,GSE199702,GSE199702,liver,external_liver_related,CC001 F,Liver tissue,Liver CC001 F,"mouse: CC001 F,strain: CC001/Unc,Sex: female,tissue: liver",35603,-1
+GSM5982249,GSE199702,GSE199702,liver,external_liver_related,CC001 M,Liver tissue,Liver CC001 M,"mouse: CC001 M,strain: CC001/Unc,Sex: male,tissue: liver",35604,-1
+GSM5982250,GSE199702,GSE199702,liver,external_liver_related,CC002 F,Liver tissue,Liver CC002 F,"mouse: CC002 F,strain: CC002/Unc,Sex: female,tissue: liver",35605,-1
+GSM5982251,GSE199702,GSE199702,liver,external_liver_related,CC002 M,Liver tissue,Liver CC002 M,"mouse: CC002 M,strain: CC002/Unc,Sex: male,tissue: liver",35606,-1
+GSM5982252,GSE199702,GSE199702,liver,external_liver_related,CC003 F,Liver tissue,Liver CC003 F,"mouse: CC003 F,strain: CC003/Unc,Sex: female,tissue: liver",35607,-1
+GSM5982253,GSE199702,GSE199702,liver,external_liver_related,CC003 M,Liver tissue,Liver CC003 M,"mouse: CC003 M,strain: CC003/Unc,Sex: male,tissue: liver",35608,-1
+GSM5982254,GSE199702,GSE199702,liver,external_liver_related,CC004 F,Liver tissue,Liver CC004 F,"mouse: CC004 F,strain: CC004/TauUnc,Sex: female,tissue: liver",35609,-1
+GSM5982255,GSE199702,GSE199702,liver,external_liver_related,CC004 M,Liver tissue,Liver CC004 M,"mouse: CC004 M,strain: CC004/TauUnc,Sex: male,tissue: liver",35610,-1
+GSM5982256,GSE199702,GSE199702,liver,external_liver_related,CC005 F,Liver tissue,Liver CC005 F,"mouse: CC005 F,strain: CC005/TauUnc,Sex: female,tissue: liver",35611,-1
+GSM5982257,GSE199702,GSE199702,liver,external_liver_related,CC005 M,Liver tissue,Liver CC005 M,"mouse: CC005 M,strain: CC005/TauUnc,Sex: male,tissue: liver",35612,-1
+GSM5982258,GSE199702,GSE199702,liver,external_liver_related,CC006 F,Liver tissue,Liver CC006 F,"mouse: CC006 F,strain: CC006/TauUnc,Sex: female,tissue: liver",35613,-1
+GSM5982259,GSE199702,GSE199702,liver,external_liver_related,CC006 M,Liver tissue,Liver CC006 M,"mouse: CC006 M,strain: CC006/TauUnc,Sex: male,tissue: liver",35614,-1
+GSM5982260,GSE199702,GSE199702,liver,external_liver_related,CC007 F,Liver tissue,Liver CC007 F,"mouse: CC007 F,strain: CC007/Unc,Sex: female,tissue: liver",35615,-1
+GSM5982261,GSE199702,GSE199702,liver,external_liver_related,CC007 M,Liver tissue,Liver CC007 M,"mouse: CC007 M,strain: CC007/Unc,Sex: male,tissue: liver",35616,-1
+GSM5982262,GSE199702,GSE199702,liver,external_liver_related,CC008 F,Liver tissue,Liver CC008 F,"mouse: CC008 F,strain: CC008/GeniUnc,Sex: female,tissue: liver",35617,-1
+GSM5982263,GSE199702,GSE199702,liver,external_liver_related,CC008 M,Liver tissue,Liver CC008 M,"mouse: CC008 M,strain: CC008/GeniUnc,Sex: male,tissue: liver",35618,-1
+GSM5982264,GSE199702,GSE199702,liver,external_liver_related,CC009 F,Liver tissue,Liver CC009 F,"mouse: CC009 F,strain: CC009/Unc,Sex: female,tissue: liver",35619,-1
+GSM5982265,GSE199702,GSE199702,liver,external_liver_related,CC009 M,Liver tissue,Liver CC009 M,"mouse: CC009 M,strain: CC009/Unc,Sex: male,tissue: liver",35620,-1
+GSM5982266,GSE199702,GSE199702,liver,external_liver_related,CC010 F,Liver tissue,Liver CC010 F,"mouse: CC010 F,strain: CC010/GeniUnc,Sex: female,tissue: liver",35621,-1
+GSM5982267,GSE199702,GSE199702,liver,external_liver_related,CC010 M,Liver tissue,Liver CC010 M,"mouse: CC010 M,strain: CC010/GeniUnc,Sex: male,tissue: liver",35622,-1
+GSM5982268,GSE199702,GSE199702,liver,external_liver_related,CC011 F,Liver tissue,Liver CC011 F,"mouse: CC011 F,strain: CC011/Unc,Sex: female,tissue: liver",35623,-1
+GSM5982269,GSE199702,GSE199702,liver,external_liver_related,CC011 M,Liver tissue,Liver CC011 M,"mouse: CC011 M,strain: CC011/Unc,Sex: male,tissue: liver",35624,-1
+GSM5982270,GSE199702,GSE199702,liver,external_liver_related,CC012 F,Liver tissue,Liver CC012 F,"mouse: CC012 F,strain: CC012/GeniUnc,Sex: female,tissue: liver",35625,-1
+GSM5982271,GSE199702,GSE199702,liver,external_liver_related,CC012 M,Liver tissue,Liver CC012 M,"mouse: CC012 M,strain: CC012/GeniUnc,Sex: male,tissue: liver",35626,-1
+GSM5982272,GSE199702,GSE199702,liver,external_liver_related,CC013 F,Liver tissue,Liver CC013 F,"mouse: CC013 F,strain: CC013/GeniUnc,Sex: female,tissue: liver",35627,-1
+GSM5982273,GSE199702,GSE199702,liver,external_liver_related,CC013 M,Liver tissue,Liver CC013 M,"mouse: CC013 M,strain: CC013/GeniUnc,Sex: male,tissue: liver",35628,-1
+GSM5982274,GSE199702,GSE199702,liver,external_liver_related,CC015 F,Liver tissue,Liver CC015 F,"mouse: CC015 F,strain: CC015/Unc,Sex: female,tissue: liver",35629,-1
+GSM5982275,GSE199702,GSE199702,liver,external_liver_related,CC015 M,Liver tissue,Liver CC015 M,"mouse: CC015 M,strain: CC015/Unc,Sex: male,tissue: liver",35630,-1
+GSM5982276,GSE199702,GSE199702,liver,external_liver_related,CC016 F,Liver tissue,Liver CC016 F,"mouse: CC016 F,strain: CC016/GeniUnc,Sex: female,tissue: liver",35631,-1
+GSM5982277,GSE199702,GSE199702,liver,external_liver_related,CC016 M,Liver tissue,Liver CC016 M,"mouse: CC016 M,strain: CC016/GeniUnc,Sex: male,tissue: liver",35632,-1
+GSM5982278,GSE199702,GSE199702,liver,external_liver_related,CC017 F,Liver tissue,Liver CC017 F,"mouse: CC017 F,strain: CC017/Unc,Sex: female,tissue: liver",35633,-1
+GSM5982279,GSE199702,GSE199702,liver,external_liver_related,CC017 M,Liver tissue,Liver CC017 M,"mouse: CC017 M,strain: CC017/Unc,Sex: male,tissue: liver",35634,-1
+GSM5982280,GSE199702,GSE199702,liver,external_liver_related,CC019 F,Liver tissue,Liver CC019 F,"mouse: CC019 F,strain: CC019/TauUnc,Sex: female,tissue: liver",35635,-1
+GSM5982281,GSE199702,GSE199702,liver,external_liver_related,CC019 M,Liver tissue,Liver CC019 M,"mouse: CC019 M,strain: CC019/TauUnc,Sex: male,tissue: liver",35636,-1
+GSM5982282,GSE199702,GSE199702,liver,external_liver_related,CC021 F,Liver tissue,Liver CC021 F,"mouse: CC021 F,strain: CC021/Unc,Sex: female,tissue: liver",35637,-1
+GSM5982283,GSE199702,GSE199702,liver,external_liver_related,CC021 M,Liver tissue,Liver CC021 M,"mouse: CC021 M,strain: CC021/Unc,Sex: male,tissue: liver",35638,-1
+GSM5982284,GSE199702,GSE199702,liver,external_liver_related,CC023 F,Liver tissue,Liver CC023 F,"mouse: CC023 F,strain: CC023/GeniUnc,Sex: female,tissue: liver",35639,-1
+GSM5982285,GSE199702,GSE199702,liver,external_liver_related,CC023 M,Liver tissue,Liver CC023 M,"mouse: CC023 M,strain: CC023/GeniUnc,Sex: male,tissue: liver",35640,-1
+GSM5982286,GSE199702,GSE199702,liver,external_liver_related,CC024 F,Liver tissue,Liver CC024 F,"mouse: CC024 F,strain: CC024/GeniUnc,Sex: female,tissue: liver",35641,-1
+GSM5982287,GSE199702,GSE199702,liver,external_liver_related,CC024 M,Liver tissue,Liver CC024 M,"mouse: CC024 M,strain: CC024/GeniUnc,Sex: male,tissue: liver",35642,-1
+GSM5982288,GSE199702,GSE199702,liver,external_liver_related,CC025 F,Liver tissue,Liver CC025 F,"mouse: CC025 F,strain: CC025/GeniUnc,Sex: female,tissue: liver",35643,-1
+GSM5982289,GSE199702,GSE199702,liver,external_liver_related,CC025 M,Liver tissue,Liver CC025 M,"mouse: CC025 M,strain: CC025/GeniUnc,Sex: male,tissue: liver",35644,-1
+GSM5982290,GSE199702,GSE199702,liver,external_liver_related,CC026 F,Liver tissue,Liver CC026 F,"mouse: CC026 F,strain: CC026/GeniUnc,Sex: female,tissue: liver",35645,-1
+GSM5982291,GSE199702,GSE199702,liver,external_liver_related,CC026 M,Liver tissue,Liver CC026 M,"mouse: CC026 M,strain: CC026/GeniUnc,Sex: male,tissue: liver",35646,-1
+GSM5982292,GSE199702,GSE199702,liver,external_liver_related,CC027 F,Liver tissue,Liver CC027 F,"mouse: CC027 F,strain: CC027/GeniUnc,Sex: female,tissue: liver",35647,-1
+GSM5982293,GSE199702,GSE199702,liver,external_liver_related,CC027 M,Liver tissue,Liver CC027 M,"mouse: CC027 M,strain: CC027/GeniUnc,Sex: male,tissue: liver",35648,-1
+GSM5982294,GSE199702,GSE199702,liver,external_liver_related,CC029 F,Liver tissue,Liver CC029 F,"mouse: CC029 F,strain: CC029/Unc,Sex: female,tissue: liver",35649,-1
+GSM5982295,GSE199702,GSE199702,liver,external_liver_related,CC029 M,Liver tissue,Liver CC029 M,"mouse: CC029 M,strain: CC029/Unc,Sex: male,tissue: liver",35650,-1
+GSM5982296,GSE199702,GSE199702,liver,external_liver_related,CC030 F,Liver tissue,Liver CC030 F,"mouse: CC030 F,strain: CC030/GeniUnc,Sex: female,tissue: liver",35651,-1
+GSM5982297,GSE199702,GSE199702,liver,external_liver_related,CC030 M,Liver tissue,Liver CC030 M,"mouse: CC030 M,strain: CC030/GeniUnc,Sex: male,tissue: liver",35652,-1
+GSM5982298,GSE199702,GSE199702,liver,external_liver_related,CC031 F,Liver tissue,Liver CC031 F,"mouse: CC031 F,strain: CC031/GeniUnc,Sex: female,tissue: liver",35653,-1
+GSM5982299,GSE199702,GSE199702,liver,external_liver_related,CC031 M,Liver tissue,Liver CC031 M,"mouse: CC031 M,strain: CC031/GeniUnc,Sex: male,tissue: liver",35654,-1
+GSM5982300,GSE199702,GSE199702,liver,external_liver_related,CC032 F,Liver tissue,Liver CC032 F,"mouse: CC032 F,strain: CC032/GeniUnc,Sex: female,tissue: liver",35655,-1
+GSM5982301,GSE199702,GSE199702,liver,external_liver_related,CC032 M,Liver tissue,Liver CC032 M,"mouse: CC032 M,strain: CC032/GeniUnc,Sex: male,tissue: liver",35656,-1
+GSM5982302,GSE199702,GSE199702,liver,external_liver_related,CC033 F,Liver tissue,Liver CC033 F,"mouse: CC033 F,strain: CC033/GeniUnc,Sex: female,tissue: liver",35657,-1
+GSM5982303,GSE199702,GSE199702,liver,external_liver_related,CC033 M,Liver tissue,Liver CC033 M,"mouse: CC033 M,strain: CC033/GeniUnc,Sex: male,tissue: liver",35658,-1
+GSM5982304,GSE199702,GSE199702,liver,external_liver_related,CC035 F,Liver tissue,Liver CC035 F,"mouse: CC035 F,strain: CC035/Unc,Sex: female,tissue: liver",35659,-1
+GSM5982305,GSE199702,GSE199702,liver,external_liver_related,CC035 M,Liver tissue,Liver CC035 M,"mouse: CC035 M,strain: CC035/Unc,Sex: male,tissue: liver",35660,-1
+GSM5982306,GSE199702,GSE199702,liver,external_liver_related,CC036 F,Liver tissue,Liver CC036 F,"mouse: CC036 F,strain: CC036/Unc,Sex: female,tissue: liver",35661,-1
+GSM5982307,GSE199702,GSE199702,liver,external_liver_related,CC036 M,Liver tissue,Liver CC036 M,"mouse: CC036 M,strain: CC036/Unc,Sex: male,tissue: liver",35662,-1
+GSM5982308,GSE199702,GSE199702,liver,external_liver_related,CC037 F,Liver tissue,Liver CC037 F,"mouse: CC037 F,strain: CC037/TauUnc,Sex: female,tissue: liver",35663,-1
+GSM5982309,GSE199702,GSE199702,liver,external_liver_related,CC037 M,Liver tissue,Liver CC037 M,"mouse: CC037 M,strain: CC037/TauUnc,Sex: male,tissue: liver",35664,-1
+GSM5982310,GSE199702,GSE199702,liver,external_liver_related,CC038 F,Liver tissue,Liver CC038 F,"mouse: CC038 F,strain: CC038/GeniUnc,Sex: female,tissue: liver",35665,-1
+GSM5982311,GSE199702,GSE199702,liver,external_liver_related,CC038 M,Liver tissue,Liver CC038 M,"mouse: CC038 M,strain: CC038/GeniUnc,Sex: male,tissue: liver",35666,-1
+GSM5982312,GSE199702,GSE199702,liver,external_liver_related,CC039 F,Liver tissue,Liver CC039 F,"mouse: CC039 F,strain: CC039/Unc,Sex: female,tissue: liver",35667,-1
+GSM5982313,GSE199702,GSE199702,liver,external_liver_related,CC039 M,Liver tissue,Liver CC039 M,"mouse: CC039 M,strain: CC039/Unc,Sex: male,tissue: liver",35668,-1
+GSM5982314,GSE199702,GSE199702,liver,external_liver_related,CC040 F,Liver tissue,Liver CC040 F,"mouse: CC040 F,strain: CC040/TauUnc,Sex: female,tissue: liver",35669,-1
+GSM5982315,GSE199702,GSE199702,liver,external_liver_related,CC040 M,Liver tissue,Liver CC040 M,"mouse: CC040 M,strain: CC040/TauUnc,Sex: male,tissue: liver",35670,-1
+GSM5982316,GSE199702,GSE199702,liver,external_liver_related,CC041 F,Liver tissue,Liver CC041 F,"mouse: CC041 F,strain: CC041/TauUnc,Sex: female,tissue: liver",35671,-1
+GSM5982317,GSE199702,GSE199702,liver,external_liver_related,CC041 M,Liver tissue,Liver CC041 M,"mouse: CC041 M,strain: CC041/TauUnc,Sex: male,tissue: liver",35672,-1
+GSM5982318,GSE199702,GSE199702,liver,external_liver_related,CC042 F,Liver tissue,Liver CC042 F,"mouse: CC042 F,strain: CC042/GeniUnc,Sex: female,tissue: liver",35673,-1
+GSM5982319,GSE199702,GSE199702,liver,external_liver_related,CC042 M,Liver tissue,Liver CC042 M,"mouse: CC042 M,strain: CC042/GeniUnc,Sex: male,tissue: liver",35674,-1
+GSM5982320,GSE199702,GSE199702,liver,external_liver_related,CC043 F,Liver tissue,Liver CC043 F,"mouse: CC043 F,strain: CC043/GeniUnc,Sex: female,tissue: liver",35675,-1
+GSM5982321,GSE199702,GSE199702,liver,external_liver_related,CC043 M,Liver tissue,Liver CC043 M,"mouse: CC043 M,strain: CC043/GeniUnc,Sex: male,tissue: liver",35676,-1
+GSM5982322,GSE199702,GSE199702,liver,external_liver_related,CC044 F,Liver tissue,Liver CC044 F,"mouse: CC044 F,strain: CC044/Unc,Sex: female,tissue: liver",35677,-1
+GSM5982323,GSE199702,GSE199702,liver,external_liver_related,CC044 M,Liver tissue,Liver CC044 M,"mouse: CC044 M,strain: CC044/Unc,Sex: male,tissue: liver",35678,-1
+GSM5982324,GSE199702,GSE199702,liver,external_liver_related,CC045 F,Liver tissue,Liver CC045 F,"mouse: CC045 F,strain: CC045/GeniUnc,Sex: female,tissue: liver",35679,-1
+GSM5982325,GSE199702,GSE199702,liver,external_liver_related,CC045 M,Liver tissue,Liver CC045 M,"mouse: CC045 M,strain: CC045/GeniUnc,Sex: male,tissue: liver",35680,-1
+GSM5982326,GSE199702,GSE199702,liver,external_liver_related,CC046 F,Liver tissue,Liver CC046 F,"mouse: CC046 F,strain: CC046/Unc,Sex: female,tissue: liver",35681,-1
+GSM5982327,GSE199702,GSE199702,liver,external_liver_related,CC046 M,Liver tissue,Liver CC046 M,"mouse: CC046 M,strain: CC046/Unc,Sex: male,tissue: liver",35682,-1
+GSM5982328,GSE199702,GSE199702,liver,external_liver_related,CC049 F,Liver tissue,Liver CC049 F,"mouse: CC049 F,strain: CC049/TauUnc,Sex: female,tissue: liver",35683,-1
+GSM5982329,GSE199702,GSE199702,liver,external_liver_related,CC049 M,Liver tissue,Liver CC049 M,"mouse: CC049 M,strain: CC049/TauUnc,Sex: male,tissue: liver",35684,-1
+GSM5982330,GSE199702,GSE199702,liver,external_liver_related,CC051 F,Liver tissue,Liver CC051 F,"mouse: CC051 F,strain: CC051/TauUnc,Sex: female,tissue: liver",35685,-1
+GSM5982331,GSE199702,GSE199702,liver,external_liver_related,CC051 M,Liver tissue,Liver CC051 M,"mouse: CC051 M,strain: CC051/TauUnc,Sex: male,tissue: liver",35686,-1
+GSM5982332,GSE199702,GSE199702,liver,external_liver_related,CC053 F,Liver tissue,Liver CC053 F,"mouse: CC053 F,strain: CC053/Unc,Sex: female,tissue: liver",35687,-1
+GSM5982333,GSE199702,GSE199702,liver,external_liver_related,CC053 M,Liver tissue,Liver CC053 M,"mouse: CC053 M,strain: CC053/Unc,Sex: male,tissue: liver",35688,-1
+GSM5982334,GSE199702,GSE199702,liver,external_liver_related,CC055 F,Liver tissue,Liver CC055 F,"mouse: CC055 F,strain: CC055/TauUnc,Sex: female,tissue: liver",35689,-1
+GSM5982335,GSE199702,GSE199702,liver,external_liver_related,CC055 M,Liver tissue,Liver CC055 M,"mouse: CC055 M,strain: CC055/TauUnc,Sex: male,tissue: liver",35690,-1
+GSM5982336,GSE199702,GSE199702,liver,external_liver_related,CC057 F,Liver tissue,Liver CC057 F,"mouse: CC057 F,strain: CC057/Unc,Sex: female,tissue: liver",35691,-1
+GSM5982337,GSE199702,GSE199702,liver,external_liver_related,CC057 M,Liver tissue,Liver CC057 M,"mouse: CC057 M,strain: CC057/Unc,Sex: male,tissue: liver",35692,-1
+GSM5982338,GSE199702,GSE199702,liver,external_liver_related,CC058 F,Liver tissue,Liver CC058 F,"mouse: CC058 F,strain: CC058/Unc,Sex: female,tissue: liver",35693,-1
+GSM5982339,GSE199702,GSE199702,liver,external_liver_related,CC058 M,Liver tissue,Liver CC058 M,"mouse: CC058 M,strain: CC058/Unc,Sex: male,tissue: liver",35694,-1
+GSM5982340,GSE199702,GSE199702,liver,external_liver_related,CC059 F,Liver tissue,Liver CC059 F,"mouse: CC059 F,strain: CC059/TauUnc,Sex: female,tissue: liver",35695,-1
+GSM5982341,GSE199702,GSE199702,liver,external_liver_related,CC059 M,Liver tissue,Liver CC059 M,"mouse: CC059 M,strain: CC059/TauUnc,Sex: male,tissue: liver",35696,-1
+GSM5982342,GSE199702,GSE199702,liver,external_liver_related,CC060 F,Liver tissue,Liver CC060 F,"mouse: CC060 F,strain: CC060/Unc,Sex: female,tissue: liver",35697,-1
+GSM5982343,GSE199702,GSE199702,liver,external_liver_related,CC060 M,Liver tissue,Liver CC060 M,"mouse: CC060 M,strain: CC060/Unc,Sex: male,tissue: liver",35698,-1
+GSM5982344,GSE199702,GSE199702,liver,external_liver_related,CC061 F,Liver tissue,Liver CC061 F,"mouse: CC061 F,strain: CC061/GeniUnc,Sex: female,tissue: liver",35699,-1
+GSM5982345,GSE199702,GSE199702,liver,external_liver_related,CC061 M,Liver tissue,Liver CC061 M,"mouse: CC061 M,strain: CC061/GeniUnc,Sex: male,tissue: liver",35700,-1
+GSM5982346,GSE199702,GSE199702,liver,external_liver_related,CC062 F,Liver tissue,Liver CC062 F,"mouse: CC062 F,strain: CC062/Unc,Sex: female,tissue: liver",35701,-1
+GSM5982347,GSE199702,GSE199702,liver,external_liver_related,CC062 M,Liver tissue,Liver CC062 M,"mouse: CC062 M,strain: CC062/Unc,Sex: male,tissue: liver",35702,-1
+GSM5982348,GSE199702,GSE199702,liver,external_liver_related,CC071 F,Liver tissue,Liver CC071 F,"mouse: CC071 F,strain: CC071/TauUnc,Sex: female,tissue: liver",35703,-1
+GSM5982349,GSE199702,GSE199702,liver,external_liver_related,CC071 M,Liver tissue,Liver CC071 M,"mouse: CC071 M,strain: CC071/TauUnc,Sex: male,tissue: liver",35704,-1
+GSM5982350,GSE199702,GSE199702,liver,external_liver_related,CC072 F,Liver tissue,Liver CC072 F,"mouse: CC072 F,strain: CC072/TauUnc,Sex: female,tissue: liver",35705,-1
+GSM5982351,GSE199702,GSE199702,liver,external_liver_related,CC072 M,Liver tissue,Liver CC072 M,"mouse: CC072 M,strain: CC072/TauUnc,Sex: male,tissue: liver",35706,-1
+GSM5982352,GSE199702,GSE199702,liver,external_liver_related,CC075 F,Liver tissue,Liver CC075 F,"mouse: CC075 F,strain: CC075/Unc,Sex: female,tissue: liver",35707,-1
+GSM5982353,GSE199702,GSE199702,liver,external_liver_related,CC075 M,Liver tissue,Liver CC075 M,"mouse: CC075 M,strain: CC075/Unc,Sex: male,tissue: liver",35708,-1
+GSM5982354,GSE199702,GSE199702,liver,external_liver_related,CC078 F,Liver tissue,Liver CC078 F,"mouse: CC078 F,strain: CC078/TauUnc,Sex: female,tissue: liver",35709,-1
+GSM5982355,GSE199702,GSE199702,liver,external_liver_related,CC078 M,Liver tissue,Liver CC078 M,"mouse: CC078 M,strain: CC078/TauUnc,Sex: male,tissue: liver",35710,-1
+GSM5982356,GSE199702,GSE199702,liver,external_liver_related,CC079 F,Liver tissue,Liver CC079 F,"mouse: CC079 F,strain: CC079/TauUnc,Sex: female,tissue: liver",35711,-1
+GSM5982357,GSE199702,GSE199702,liver,external_liver_related,CC079 M,Liver tissue,Liver CC079 M,"mouse: CC079 M,strain: CC079/TauUnc,Sex: male,tissue: liver",35712,-1
+GSM5982358,GSE199702,GSE199702,liver,external_liver_related,CC080 F,Liver tissue,Liver CC080 F,"mouse: CC080 F,strain: CC080/TauUnc,Sex: female,tissue: liver",35713,-1
+GSM5982359,GSE199702,GSE199702,liver,external_liver_related,CC080 M,Liver tissue,Liver CC080 M,"mouse: CC080 M,strain: CC080/TauUnc,Sex: male,tissue: liver",35714,-1
+GSM5982360,GSE199702,GSE199702,liver,external_liver_related,CC081 F,Liver tissue,Liver CC081 F,"mouse: CC081 F,strain: CC081/Unc,Sex: female,tissue: liver",35715,-1
+GSM5982361,GSE199702,GSE199702,liver,external_liver_related,CC081 M,Liver tissue,Liver CC081 M,"mouse: CC081 M,strain: CC081/Unc,Sex: male,tissue: liver",35716,-1
+GSM5982362,GSE199702,GSE199702,liver,external_liver_related,CC082 F,Liver tissue,Liver CC082 F,"mouse: CC082 F,strain: CC082/Unc,Sex: female,tissue: liver",35717,-1
+GSM5982363,GSE199702,GSE199702,liver,external_liver_related,CC082 M,Liver tissue,Liver CC082 M,"mouse: CC082 M,strain: CC082/Unc,Sex: male,tissue: liver",35718,-1
+GSM7050530,GSE225576,GSE225576,brain,fold0_train,GSM7050530,Brain,Brain_6mo_1,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 6mo,genotype: Wild-type,treatment: None",475743,6
+GSM7050531,GSE225576,GSE225576,brain,fold0_train,GSM7050531,Brain,Brain_6mo_2,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 6mo,genotype: Wild-type,treatment: None",475744,3
+GSM7050532,GSE225576,GSE225576,brain,fold0_train,GSM7050532,Brain,Brain_6mo_3,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 6mo,genotype: Wild-type,treatment: None",475745,2
+GSM7050533,GSE225576,GSE225576,brain,fold0_train,GSM7050533,Brain,Brain_6mo_4,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 6mo,genotype: Wild-type,treatment: None",475746,8
+GSM7050534,GSE225576,GSE225576,brain,fold0_train,GSM7050534,Brain,Brain_15mo_1,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 15mo,genotype: Wild-type,treatment: None",475747,9
+GSM7050535,GSE225576,GSE225576,brain,fold0_train,GSM7050535,Brain,Brain_15mo_2,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 15mo,genotype: Wild-type,treatment: None",475748,3
+GSM7050536,GSE225576,GSE225576,brain,fold0_train,GSM7050536,Brain,Brain_15mo_3,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 15mo,genotype: Wild-type,treatment: None",475749,5
+GSM7050537,GSE225576,GSE225576,brain,fold0_train,GSM7050537,Brain,Brain_15mo_4,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 15mo,genotype: Wild-type,treatment: None",475750,9
+GSM7050538,GSE225576,GSE225576,brain,fold0_train,GSM7050538,Brain,Brain_24mo_1,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 24mo,genotype: Wild-type,treatment: None",475751,9
+GSM7050539,GSE225576,GSE225576,brain,fold0_train,GSM7050539,Brain,Brain_24mo_2,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 24mo,genotype: Wild-type,treatment: None",475752,3
+GSM7050540,GSE225576,GSE225576,brain,fold0_train,GSM7050540,Brain,Brain_24mo_3,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 24mo,genotype: Wild-type,treatment: None",475753,9
+GSM7050541,GSE225576,GSE225576,brain,fold0_train,GSM7050541,Brain,Brain_24mo_4,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 24mo,genotype: Wild-type,treatment: None",475754,6
+GSM7050542,GSE225576,GSE225576,brain,fold0_train,GSM7050542,Brain,Brain_30mo_1,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 30mo,genotype: Wild-type,treatment: None",475755,8
+GSM7050543,GSE225576,GSE225576,brain,fold0_train,GSM7050543,Brain,Brain_30mo_2,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 30mo,genotype: Wild-type,treatment: None",475756,2
+GSM7050544,GSE225576,GSE225576,brain,fold0_train,GSM7050544,Brain,Brain_30mo_3,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 30mo,genotype: Wild-type,treatment: None",475757,2
+GSM7050545,GSE225576,GSE225576,brain,fold0_train,GSM7050545,Brain,Brain_30mo_4,"Sex: male,strain: C57BL/6J,tissue: Brain,age: 30mo,genotype: Wild-type,treatment: None",475758,8
+GSM7050546,GSE225576,GSE225576,heart,fold0_train,GSM7050546,Heart,Heart_6mo_1,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 6mo,genotype: Wild-type,treatment: None",475759,9
+GSM7050547,GSE225576,GSE225576,heart,fold0_train,GSM7050547,Heart,Heart_6mo_2,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 6mo,genotype: Wild-type,treatment: None",475760,8
+GSM7050548,GSE225576,GSE225576,heart,fold0_train,GSM7050548,Heart,Heart_6mo_3,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 6mo,genotype: Wild-type,treatment: None",475761,1
+GSM7050549,GSE225576,GSE225576,heart,fold0_train,GSM7050549,Heart,Heart_6mo_4,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 6mo,genotype: Wild-type,treatment: None",475762,7
+GSM7050550,GSE225576,GSE225576,heart,fold0_val,GSM7050550,Heart,Heart_15mo_1,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 15mo,genotype: Wild-type,treatment: None",475763,0
+GSM7050551,GSE225576,GSE225576,heart,fold0_train,GSM7050551,Heart,Heart_15mo_2,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 15mo,genotype: Wild-type,treatment: None",475764,7
+GSM7050552,GSE225576,GSE225576,heart,fold0_train,GSM7050552,Heart,Heart_15mo_3,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 15mo,genotype: Wild-type,treatment: None",475765,7
+GSM7050553,GSE225576,GSE225576,heart,fold0_train,GSM7050553,Heart,Heart_15mo_4,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 15mo,genotype: Wild-type,treatment: None",475766,8
+GSM7050554,GSE225576,GSE225576,heart,fold0_train,GSM7050554,Heart,Heart_24mo_1,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 24mo,genotype: Wild-type,treatment: None",475767,5
+GSM7050555,GSE225576,GSE225576,heart,fold0_train,GSM7050555,Heart,Heart_24mo_2,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 24mo,genotype: Wild-type,treatment: None",475768,6
+GSM7050556,GSE225576,GSE225576,heart,fold0_val,GSM7050556,Heart,Heart_24mo_3,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 24mo,genotype: Wild-type,treatment: None",475769,0
+GSM7050557,GSE225576,GSE225576,heart,fold0_train,GSM7050557,Heart,Heart_24mo_4,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 24mo,genotype: Wild-type,treatment: None",475770,9
+GSM7050558,GSE225576,GSE225576,heart,fold0_train,GSM7050558,Heart,Heart_30mo_1,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 30mo,genotype: Wild-type,treatment: None",475771,1
+GSM7050559,GSE225576,GSE225576,heart,fold0_val,GSM7050559,Heart,Heart_30mo_2,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 30mo,genotype: Wild-type,treatment: None",475772,0
+GSM7050560,GSE225576,GSE225576,heart,fold0_train,GSM7050560,Heart,Heart_30mo_3,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 30mo,genotype: Wild-type,treatment: None",475773,5
+GSM7050561,GSE225576,GSE225576,heart,fold0_train,GSM7050561,Heart,Heart_30mo_4,"Sex: male,strain: C57BL/6J,tissue: Heart,age: 30mo,genotype: Wild-type,treatment: None",475774,9
+GSM7050562,GSE225576,GSE225576,kidney,fold0_train,GSM7050562,Kidney,Kidney_6mo_1,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 6mo,genotype: Wild-type,treatment: None",475775,5
+GSM7050563,GSE225576,GSE225576,kidney,fold0_train,GSM7050563,Kidney,Kidney_6mo_2,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 6mo,genotype: Wild-type,treatment: None",475776,6
+GSM7050564,GSE225576,GSE225576,kidney,fold0_train,GSM7050564,Kidney,Kidney_6mo_3,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 6mo,genotype: Wild-type,treatment: None",475777,7
+GSM7050565,GSE225576,GSE225576,kidney,fold0_train,GSM7050565,Kidney,Kidney_6mo_4,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 6mo,genotype: Wild-type,treatment: None",475778,6
+GSM7050566,GSE225576,GSE225576,kidney,fold0_train,GSM7050566,Kidney,Kidney_15mo_1,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 15mo,genotype: Wild-type,treatment: None",475779,4
+GSM7050567,GSE225576,GSE225576,kidney,fold0_train,GSM7050567,Kidney,Kidney_15mo_2,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 15mo,genotype: Wild-type,treatment: None",475780,8
+GSM7050568,GSE225576,GSE225576,kidney,fold0_train,GSM7050568,Kidney,Kidney_15mo_3,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 15mo,genotype: Wild-type,treatment: None",475781,9
+GSM7050569,GSE225576,GSE225576,kidney,fold0_train,GSM7050569,Kidney,Kidney_15mo_4,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 15mo,genotype: Wild-type,treatment: None",475782,4
+GSM7050570,GSE225576,GSE225576,kidney,fold0_train,GSM7050570,Kidney,Kidney_24mo_1,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 24mo,genotype: Wild-type,treatment: None",475783,8
+GSM7050571,GSE225576,GSE225576,kidney,fold0_train,GSM7050571,Kidney,Kidney_24mo_2,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 24mo,genotype: Wild-type,treatment: None",475784,6
+GSM7050572,GSE225576,GSE225576,kidney,fold0_train,GSM7050572,Kidney,Kidney_24mo_3,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 24mo,genotype: Wild-type,treatment: None",475785,3
+GSM7050573,GSE225576,GSE225576,kidney,fold0_train,GSM7050573,Kidney,Kidney_24mo_4,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 24mo,genotype: Wild-type,treatment: None",475786,9
+GSM7050574,GSE225576,GSE225576,kidney,fold0_train,GSM7050574,Kidney,Kidney_30mo_1,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 30mo,genotype: Wild-type,treatment: None",475787,7
+GSM7050575,GSE225576,GSE225576,kidney,fold0_train,GSM7050575,Kidney,Kidney_30mo_2,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 30mo,genotype: Wild-type,treatment: None",475788,8
+GSM7050576,GSE225576,GSE225576,kidney,fold0_train,GSM7050576,Kidney,Kidney_30mo_3,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 30mo,genotype: Wild-type,treatment: None",475789,5
+GSM7050577,GSE225576,GSE225576,kidney,fold0_train,GSM7050577,Kidney,Kidney_30mo_4,"Sex: male,strain: C57BL/6J,tissue: Kidney,age: 30mo,genotype: Wild-type,treatment: None",475790,8
+GSM7050578,GSE225576,GSE225576,liver,external_liver_related,GSM7050578,Liver,Liver_6mo_1,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 6mo,genotype: Wild-type,treatment: None",45549,-1
+GSM7050579,GSE225576,GSE225576,liver,external_liver_related,GSM7050579,Liver,Liver_6mo_2,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 6mo,genotype: Wild-type,treatment: None",45550,-1
+GSM7050580,GSE225576,GSE225576,liver,external_liver_related,GSM7050580,Liver,Liver_6mo_3,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 6mo,genotype: Wild-type,treatment: None",45551,-1
+GSM7050581,GSE225576,GSE225576,liver,external_liver_related,GSM7050581,Liver,Liver_6mo_4,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 6mo,genotype: Wild-type,treatment: None",45552,-1
+GSM7050582,GSE225576,GSE225576,liver,external_liver_related,GSM7050582,Liver,Liver_15mo_1,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 15mo,genotype: Wild-type,treatment: None",45553,-1
+GSM7050583,GSE225576,GSE225576,liver,external_liver_related,GSM7050583,Liver,Liver_15mo_2,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 15mo,genotype: Wild-type,treatment: None",45554,-1
+GSM7050584,GSE225576,GSE225576,liver,external_liver_related,GSM7050584,Liver,Liver_15mo_3,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 15mo,genotype: Wild-type,treatment: None",45555,-1
+GSM7050585,GSE225576,GSE225576,liver,external_liver_related,GSM7050585,Liver,Liver_15mo_4,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 15mo,genotype: Wild-type,treatment: None",45556,-1
+GSM7050586,GSE225576,GSE225576,liver,external_liver_related,GSM7050586,Liver,Liver_24mo_1,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 24mo,genotype: Wild-type,treatment: None",45557,-1
+GSM7050587,GSE225576,GSE225576,liver,external_liver_related,GSM7050587,Liver,Liver_24mo_2,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 24mo,genotype: Wild-type,treatment: None",45558,-1
+GSM7050588,GSE225576,GSE225576,liver,external_liver_related,GSM7050588,Liver,Liver_24mo_3,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 24mo,genotype: Wild-type,treatment: None",45559,-1
+GSM7050589,GSE225576,GSE225576,liver,external_liver_related,GSM7050589,Liver,Liver_24mo_4,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 24mo,genotype: Wild-type,treatment: None",45560,-1
+GSM7050590,GSE225576,GSE225576,liver,external_liver_related,GSM7050590,Liver,Liver_30mo_1,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 30mo,genotype: Wild-type,treatment: None",45561,-1
+GSM7050591,GSE225576,GSE225576,liver,external_liver_related,GSM7050591,Liver,Liver_30mo_2,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 30mo,genotype: Wild-type,treatment: None",45562,-1
+GSM7050592,GSE225576,GSE225576,liver,external_liver_related,GSM7050592,Liver,Liver_30mo_3,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 30mo,genotype: Wild-type,treatment: None",45563,-1
+GSM7050593,GSE225576,GSE225576,liver,external_liver_related,GSM7050593,Liver,Liver_30mo_4,"Sex: male,strain: C57BL/6J,tissue: Liver,age: 30mo,genotype: Wild-type,treatment: None",45564,-1
+GSM7050594,GSE225576,GSE225576,lung,fold0_train,GSM7050594,Lung,Lung_6mo_1,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 6mo,genotype: Wild-type,treatment: None",475791,3
+GSM7050595,GSE225576,GSE225576,lung,fold0_train,GSM7050595,Lung,Lung_6mo_2,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 6mo,genotype: Wild-type,treatment: None",475792,1
+GSM7050596,GSE225576,GSE225576,lung,fold0_train,GSM7050596,Lung,Lung_6mo_3,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 6mo,genotype: Wild-type,treatment: None",475793,4
+GSM7050597,GSE225576,GSE225576,lung,fold0_train,GSM7050597,Lung,Lung_6mo_4,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 6mo,genotype: Wild-type,treatment: None",475794,5
+GSM7050598,GSE225576,GSE225576,lung,fold0_train,GSM7050598,Lung,Lung_15mo_1,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 15mo,genotype: Wild-type,treatment: None",475795,5
+GSM7050599,GSE225576,GSE225576,lung,fold0_train,GSM7050599,Lung,Lung_15mo_2,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 15mo,genotype: Wild-type,treatment: None",475796,4
+GSM7050600,GSE225576,GSE225576,lung,fold0_train,GSM7050600,Lung,Lung_15mo_3,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 15mo,genotype: Wild-type,treatment: None",475797,5
+GSM7050601,GSE225576,GSE225576,lung,fold0_train,GSM7050601,Lung,Lung_15mo_4,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 15mo,genotype: Wild-type,treatment: None",475798,2
+GSM7050602,GSE225576,GSE225576,lung,fold0_train,GSM7050602,Lung,Lung_24mo_1,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 24mo,genotype: Wild-type,treatment: None",475799,8
+GSM7050603,GSE225576,GSE225576,lung,fold0_train,GSM7050603,Lung,Lung_24mo_2,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 24mo,genotype: Wild-type,treatment: None",475800,8
+GSM7050604,GSE225576,GSE225576,lung,fold0_train,GSM7050604,Lung,Lung_24mo_3,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 24mo,genotype: Wild-type,treatment: None",475801,2
+GSM7050605,GSE225576,GSE225576,lung,fold0_train,GSM7050605,Lung,Lung_24mo_4,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 24mo,genotype: Wild-type,treatment: None",475802,7
+GSM7050606,GSE225576,GSE225576,lung,fold0_train,GSM7050606,Lung,Lung_30mo_1,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 30mo,genotype: Wild-type,treatment: None",475803,1
+GSM7050607,GSE225576,GSE225576,lung,fold0_train,GSM7050607,Lung,Lung_30mo_2,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 30mo,genotype: Wild-type,treatment: None",475804,1
+GSM7050608,GSE225576,GSE225576,lung,fold0_train,GSM7050608,Lung,Lung_30mo_3,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 30mo,genotype: Wild-type,treatment: None",475805,6
+GSM7050609,GSE225576,GSE225576,lung,fold0_train,GSM7050609,Lung,Lung_30mo_4,"Sex: male,strain: C57BL/6J,tissue: Lung,age: 30mo,genotype: Wild-type,treatment: None",475806,6
+GSM7050626,GSE225576,GSE225576,skin,fold0_train,GSM7050626,Skin,Skin_6mo_1,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 6mo,genotype: Wild-type,treatment: None",475823,6
+GSM7050627,GSE225576,GSE225576,skin,fold0_train,GSM7050627,Skin,Skin_6mo_2,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 6mo,genotype: Wild-type,treatment: None",475824,9
+GSM7050628,GSE225576,GSE225576,skin,fold0_train,GSM7050628,Skin,Skin_6mo_3,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 6mo,genotype: Wild-type,treatment: None",475825,3
+GSM7050629,GSE225576,GSE225576,skin,fold0_train,GSM7050629,Skin,Skin_6mo_4,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 6mo,genotype: Wild-type,treatment: None",475826,3
+GSM7050630,GSE225576,GSE225576,skin,fold0_train,GSM7050630,Skin,Skin_15mo_1,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 15mo,genotype: Wild-type,treatment: None",475827,5
+GSM7050631,GSE225576,GSE225576,skin,fold0_train,GSM7050631,Skin,Skin_15mo_2,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 15mo,genotype: Wild-type,treatment: None",475828,9
+GSM7050632,GSE225576,GSE225576,skin,fold0_train,GSM7050632,Skin,Skin_15mo_3,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 15mo,genotype: Wild-type,treatment: None",475829,1
+GSM7050633,GSE225576,GSE225576,skin,fold0_train,GSM7050633,Skin,Skin_15mo_4,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 15mo,genotype: Wild-type,treatment: None",475830,6
+GSM7050634,GSE225576,GSE225576,skin,fold0_train,GSM7050634,Skin,Skin_24mo_1,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 24mo,genotype: Wild-type,treatment: None",475831,4
+GSM7050635,GSE225576,GSE225576,skin,fold0_train,GSM7050635,Skin,Skin_24mo_2,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 24mo,genotype: Wild-type,treatment: None",475832,5
+GSM7050636,GSE225576,GSE225576,skin,fold0_train,GSM7050636,Skin,Skin_24mo_3,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 24mo,genotype: Wild-type,treatment: None",475833,9
+GSM7050637,GSE225576,GSE225576,skin,fold0_train,GSM7050637,Skin,Skin_24mo_4,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 24mo,genotype: Wild-type,treatment: None",475834,1
+GSM7050638,GSE225576,GSE225576,skin,fold0_train,GSM7050638,Skin,Skin_30mo_1,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 30mo,genotype: Wild-type,treatment: None",475835,1
+GSM7050639,GSE225576,GSE225576,skin,fold0_train,GSM7050639,Skin,Skin_30mo_2,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 30mo,genotype: Wild-type,treatment: None",475836,4
+GSM7050640,GSE225576,GSE225576,skin,fold0_train,GSM7050640,Skin,Skin_30mo_3,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 30mo,genotype: Wild-type,treatment: None",475837,2
+GSM7050641,GSE225576,GSE225576,skin,fold0_train,GSM7050641,Skin,Skin_30mo_4,"Sex: male,strain: C57BL/6J,tissue: Skin,age: 30mo,genotype: Wild-type,treatment: None",475838,2

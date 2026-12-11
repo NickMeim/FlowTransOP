@@ -51,6 +51,7 @@ from models_autotransop import (
     SpeciesCovariate,
 )
 from utility import find_largest_sample_len
+from runtime_alignment import model_device
 
 warnings.filterwarnings("ignore", message=".*ks_2samp.*")
 warnings.filterwarnings("ignore", category=RuntimeWarning)
@@ -836,7 +837,7 @@ def main() -> None:
     Path(args.checkpoint_dir).mkdir(parents=True, exist_ok=True)
     progress_path = os.path.join(args.checkpoint_dir, "progress.json")
 
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = model_device()
     print2log(f"Using device: {device}")
     seed_everything(args.seed)
 

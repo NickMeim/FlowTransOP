@@ -11,6 +11,7 @@ from models import SimpleEncoder, Flow, ElementWiseLinear
 from trainingUtils import train_RNAseq_flowMatch_fold, validate_RNAseq_flowMatch_fold
 from utility import *
 from transact_utility_gpu import *
+from runtime_alignment import model_device
 from sklearn.metrics import r2_score
 from scipy.stats import pearsonr
 import logging
@@ -121,7 +122,7 @@ def main():
     logger.addHandler(fh)
     print2log = logger.info
 
-    device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+    device = model_device()
     print2log(f"Using device: {device}")
 
     # Load data

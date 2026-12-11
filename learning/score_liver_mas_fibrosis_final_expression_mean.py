@@ -27,6 +27,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
+from runtime_alignment import model_device
 from sklearn.metrics import mean_squared_error, r2_score
 
 import evaluate_translation as et
@@ -507,7 +508,7 @@ def parse_args():
     parser.add_argument("--pls_components", type=int, default=PLS_COMPONENTS)
     parser.add_argument("--batch_size", type=int, default=256)
     parser.add_argument("--skip_loocv", action="store_true")
-    parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
+    parser.add_argument("--device", default=str(model_device()))
     args = parser.parse_args()
 
     args.splits_dir = args.splits_dir or args.data_dir / "splits"

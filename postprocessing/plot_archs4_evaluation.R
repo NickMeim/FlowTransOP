@@ -11,7 +11,7 @@ suppressPackageStartupMessages({
 })
 
 eval_dir <- normalizePath(file.path("..", "archs4", "evaluation"), mustWork = TRUE)
-out_dir <- file.path(eval_dir, "figures_flowtransop")
+out_dir <- Sys.getenv("FLOWTRANSOP_PLOT_DIR", unset = file.path(eval_dir, "figures_flowtransop"))
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 unlink(file.path(out_dir, "cycle_pergene_fold_summary.csv"))
 
