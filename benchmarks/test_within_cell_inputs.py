@@ -4,7 +4,7 @@ from pathlib import Path
 
 import numpy as np
 
-from build_revision_metadata import expression_index, gene_partition, sample_ids, validate_split, main
+from within_cell_inputs import expression_index, gene_partition, sample_ids, validate_split
 
 
 class MetadataTests(unittest.TestCase):
@@ -51,13 +51,6 @@ class MetadataTests(unittest.TestCase):
         self.assertEqual(sample_ids(p, "PC3"), ["b", "a"])
         with self.assertRaisesRegex(ValueError, "cell"):
             sample_ids(p, "A375")
-
-    def test_existing_output_refused(self):
-        sentinel = self.root / "keep.txt"
-        sentinel.write_text("unchanged")
-        self.assertEqual(main(["--repo-root", str(self.root), "--out", str(self.root)]), 1)
-        self.assertEqual(sentinel.read_text(), "unchanged")
-
 
 if __name__ == "__main__":
     unittest.main()

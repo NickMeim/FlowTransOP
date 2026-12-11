@@ -16,8 +16,7 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-from audit_revision_inputs import prepare_output
-from build_revision_metadata import fingerprint
+from input_files import prepare_output, fingerprint
 from revision_data import load_manifest
 from revision_baselines import validate_holdout
 

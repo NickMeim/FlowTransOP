@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from audit_revision_inputs import sha256_file
+from input_files import sha256_file
 from revision_baselines import (FrozenReferenceAlignment, mean_predictor, predict_weighted,
                                 validate_holdout, weighted_average)
 from revision_metrics import evaluate_predictions

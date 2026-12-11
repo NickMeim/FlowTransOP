@@ -77,6 +77,13 @@ python preprocessing/prepare_l1000.py /path/to/OmicTranslationBenchmark/preproce
 | all_cmap_landmarks.csv | drug_landmarks.csv | 978 landmark genes, shared-gene benchmarks and S6 |
 | cmap_all_genes_q1_tas03.csv | cmap_all_genes_q1_tas03.csv | 13,699 profiles on 10,086 ordered genes for the revised within-cell task schedule |
 
+The frozen within-cell schedules are ready to use. To validate their 1,120 tasks after installing the matrices, run the checker from `learning/`. To reconstruct the schedules, run the preprocessing command from the repository root. It reads the original cell-line splits and random gene partitions and writes the new manifests under `results/benchmarks/rebuilt_inputs/`.
+
+```bash
+(cd learning && python check_revision_upload.py)
+python preprocessing/prepare_revision_inputs.py --expression preprocessing/preprocessed_data/CellPairs/cmap_all_genes_q1_tas03.csv --out results/benchmarks/rebuilt_inputs
+```
+
 For the original cross-cell models, decoder controls and CPU/GPU simulations, follow the [training and preprocessing commands](historical_workflows.md). Figure 3 uses the archived **sum** hybrid at the pair budgets plotted. The general-purpose package retains `max`, `mean` and `sum`; its default is `max`. The extreme and ratio budgets use different training and validation cohorts. The one-, two- and three-pair settings have no published consensus-decoder fit.
 
 ```bash

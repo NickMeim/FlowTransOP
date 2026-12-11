@@ -4,27 +4,18 @@ Python 3.9+ and NumPy. Historical CSVs/arrays are read only. Object-dtype gene
 arrays are loaded from this trusted local repository, as in the existing runner.
 This records random gene partitions, not the corrected easy/difficult brackets.
 """
-import argparse
 import csv
 import hashlib
 import json
-import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
 
-from audit_revision_inputs import CELLS, prepare_output, sha256_file
+from input_files import fingerprint
 
-
-def fingerprint(path):
-    before = path.stat()
-    digest = sha256_file(path)
-    after = path.stat()
-    if (before.st_size, before.st_mtime_ns) != (after.st_size, after.st_mtime_ns):
-        raise ValueError(f"Input changed while hashing: {path}")
-    return {"path": str(path.resolve()), "sha256": digest,
-            "bytes": after.st_size, "mtime_ns": after.st_mtime_ns}
+CELLS = ("PC3", "HT29", "MCF7", "A549", "NPC", "HEPG2", "A375", "YAPC",
+         "U2OS", "MCF10A", "HA1E", "HCC515", "ASC", "VCAP", "HUVEC", "HELA")
 
 
 def expression_index(path):
@@ -149,48 +140,3 @@ def build_manifest(repo, cells):
     manifest["created_utc"] = datetime.now(timezone.utc).isoformat()
     manifest["builder"] = fingerprint(Path(__file__))
     return manifest
-
-
-def main(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--repo-root", type=Path, required=True)
-    parser.add_argument("--out", type=Path, required=True, help="New directory; never overwrite")
-    parser.add_argument("--cells", nargs="+", choices=CELLS, default=list(CELLS))
-    args = parser.parse_args(argv)
-    try:
-        if args.out.exists() or args.out.is_symlink():
-            raise FileExistsError(f"Refusing existing output: {args.out}")
-        if len(set(args.cells)) != len(args.cells):
-            raise ValueError("Duplicate cell selections")
-        manifest = build_manifest(args.repo_root, args.cells)
-        out = prepare_output(args.out)
-        with (out / "manifest.json").open("x", encoding="utf-8") as handle:
-            json.dump(manifest, handle, indent=2)
-            handle.write("\n")
-        n = len(manifest["splits"])
-        lines = ["# Within-cell input preparation", "", "**Input checks passed. No models trained.**", "",
-                 f"- Cells: {len(args.cells)}; existing sample splits: {n}.",
-                 f"- Existing random feature partitions: {len(manifest['feature_sets'])}.",
-                 f"- Expression columns: {len(manifest['expression']['ordered_genes'])}.",
-                 "- All requested samples/genes resolve; sample roles and saved gene order are preserved.",
-                 "- No exact sample-ID overlap within any checked train/validation split.",
-                 "- Existing split CSVs, gene arrays, and expression data were not modified.", "",
-                 "The task index lists available combinations, not an instruction to train the full grid.",
-                 "Shared condition labels are allowed. Cross-cell splits are outside this tool's scope.",
-                 "Corrected easy/difficult brackets are not included; their construction is a separate next task.",
-                 "This check does not certify historical feature-selection provenance or numeric expression values.",
-                 "The training runner does not yet consume this manifest; its adapter remains to be implemented.", "",
-                 "Next: implement the common mean/weighted baselines and centered metrics, then construct the corrected brackets and a bounded pilot configuration."]
-        (out / "REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-        print(json.dumps({"output": str(out), "splits": n,
-                          "feature_sets": len(manifest["feature_sets"]),
-                          "task_index_entries": len(manifest["task_index"]),
-                          "models_trained": 0}, indent=2))
-        return 0
-    except (OSError, ValueError, KeyError, StopIteration, csv.Error) as exc:
-        print(f"Input preparation failed: {exc}", file=sys.stderr)
-        return 1
-
-
-if __name__ == "__main__":
-    sys.exit(main())

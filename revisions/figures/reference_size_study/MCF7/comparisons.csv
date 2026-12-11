@@ -1,7 +1,0 @@
-bracket,method,raw,centered
-hardest,Expression by position,0.3376648897537101,0.043091488340700465
-hardest,TRANSACT weighted,0.34499039384316593,0.08715162461596873
-hardest,Target mean,0.36131779144916387,NA
-hardest,FlowTransOP,0.29787043418925996,-0.01027778602374833
-hardest,Permuted guidance,0.37621729350251265,0.13901536399620337
-hardest,Expression by identity,NA,NA

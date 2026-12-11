@@ -1,13 +1,13 @@
 """Verify uploaded revision inputs from the learning directory; no training."""
 import argparse
 from collections import Counter
-import hashlib
 import json
 from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT/"revisions"))
+sys.path.insert(0, str(ROOT/"benchmarks"))
+from input_files import sha256_file
 from revision_data import load_manifest, manifest_tasks, verify_expression
 
 
@@ -16,6 +16,7 @@ def main():
     parser.add_argument("--expression", type=Path,
                         default=Path("../preprocessing/preprocessed_data/CellPairs/cmap_all_genes_q1_tas03.csv"))
     parser.add_argument("--inputs", type=Path, default=Path("../preprocessing/preprocessed_data/revision_inputs_v1"))
+    parser.add_argument("--checksums", type=Path, help="Optional JSON mapping repository-relative files to upload SHA-256 digests")
     args = parser.parse_args()
     manifest = load_manifest(args.inputs/"manifest.json")
     verify_expression(manifest,args.expression)
@@ -48,16 +49,9 @@ def main():
             raise ValueError("Unexpected feature dimensions")
     if sum(t["permutations"] for t in a)!=132:
         raise ValueError("Incorrect permutation work count")
-    # The bundle hash manifest covers supplied code and merged inputs after upload.
-    checksums = ROOT/"revisions/cluster_bundle_sha256.json"
-    if checksums.exists():
-        for relative,expected in json.loads(checksums.read_text()).items():
-            file = ROOT/relative
-            with file.open("rb") as handle:
-                digest = hashlib.file_digest(handle,"sha256").hexdigest() if hasattr(hashlib,"file_digest") else None
-            if digest is None:
-                from audit_revision_inputs import sha256_file
-                digest = sha256_file(file)
+    if args.checksums:
+        for relative, expected in json.loads(args.checksums.read_text()).items():
+            digest = sha256_file(ROOT / relative)
             if digest != expected:
                 raise ValueError(f"Uploaded file checksum differs: {relative}")
     print("PASS: expression SHA256, 80 sample folds, 1,120 feature tasks, Wave A 480, Wave B 640.")

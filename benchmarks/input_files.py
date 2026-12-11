@@ -21,3 +21,13 @@ def prepare_output(path, protected_files=()):
             raise ValueError("Output may not replace an input: {}".format(path))
     path.mkdir(parents=True, exist_ok=False)
     return path
+
+
+def fingerprint(path):
+    before = path.stat()
+    digest = sha256_file(path)
+    after = path.stat()
+    if (before.st_size, before.st_mtime_ns) != (after.st_size, after.st_mtime_ns):
+        raise ValueError(f"Input changed while hashing: {path}")
+    return {"path": str(path.resolve()), "sha256": digest,
+            "bytes": after.st_size, "mtime_ns": after.st_mtime_ns}

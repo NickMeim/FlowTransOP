@@ -2,12 +2,8 @@ archs4/models
 archs4/models/*
 archs4/splits/*
 archs4/splits
-revisions/__pycache__
-revisions/backups
-revisions/cluster_upload
-revisions/data
-revisions/runs
-revisions/*.md
+# Local submission and reviewer working files
+/revisions/
 learning/TRANSACTrandomBaselineScript_README.md
 learning/__pycache__
 learning/reviewer_response_audit.md
@@ -69,5 +65,3 @@ archs4/**
 /results/TRANSACT_random_baselines/
 /learning/logs/
 /learning/Rplots.pdf
-/revisions/archs4/feature_order_full_v1/
-/revisions/archs4/feature_order_v1/
