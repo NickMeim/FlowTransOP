@@ -12,10 +12,9 @@ RESULTS=ROOT/"results"
 KEY=["translation","fold"]
 BANK_COLORS={"Weighted 4":"#9eb9a8","Weighted 16":"#4c9d80","Weighted Full":"#007967"}
 METHOD_COLORS={"FlowTransOP":"#155b86","Paired FlowTransOP":"#155b86","AutoTransOP":"#735e9b",
-               "Direct copy":"#bd742d","Consensus decoder":"#445b73","No guidance":"#b48e42",
+               "Direct translation":"#bd742d","Consensus decoder":"#445b73","No guidance":"#b48e42",
                "Paired shuffled-X":"#626875","Shuffled-X":"#626875",**BANK_COLORS}
-DISPLAY_LABELS={"Direct copy":"Direct translation",
-                "Weighted 4":"Weighted, 4 targets",
+DISPLAY_LABELS={"Weighted 4":"Weighted, 4 targets",
                 "Weighted 16":"Weighted, 16 targets",
                 "Weighted Full":"Weighted, all targets"}
 
@@ -120,7 +119,7 @@ def low_pair_plot():
             "FlowTransOP paired":"#bd742d","FlowTransOP hybrid":"#61977f",
             "Consensus decoder":"#007967"}
     for ax,in_panel in zip(axes,(np.ones(len(budgets),dtype=bool),budgets<50)):
-        for method,group in summary[summary.method!="Direct copy"].groupby("method",sort=False):
+        for method,group in summary[summary.method!="Direct translation"].groupby("method",sort=False):
             value=group.set_index("budget").reindex(order)
             show=in_panel & value["mean"].notna().to_numpy()
             x=budgets[show]
@@ -128,7 +127,7 @@ def low_pair_plot():
             se=value.loc[show,"se"].to_numpy()
             ax.fill_between(x,mean-se,mean+se,color=colors[method],alpha=.2,linewidth=0)
             ax.plot(x,mean,marker="o",ms=4,lw=1.4,label=method,color=colors[method],
-                    linestyle="--" if method=="Consensus decoder" else "-")
+                    linestyle=":" if method=="Consensus decoder" else "-")
         ax.axhline(reference.pooled_r,color="black",linestyle="--",lw=1.4,
                    label=f"Direct translation ({reference.n_unique_pairs} pairs)")
         ax.set_ylim(0,1)
@@ -138,13 +137,13 @@ def low_pair_plot():
     axes[0].set_xlim(0,265)
     axes[1].set_xlim(0,34)
     axes[1].set_xticks([0,10,20,30])
-    axes[0].set_ylabel("Held-out pooled Pearson r")
+    axes[0].set_ylabel("Pooled Pearson r")
     fig.supxlabel("Number of available training pairs (mean across folds)",fontsize=10)
     handles,labels=axes[0].get_legend_handles_labels()
     legend=dict(zip(labels,handles))
     fig.legend(legend.values(),legend.keys(),loc="upper center",ncol=3,frameon=False,fontsize=9)
     fig.tight_layout(rect=(0,.045,1,.9))
-    stem="figure3d_revised" if scores_path.exists() else "figure3d_direct_copy"
+    stem="figure3d_revised" if scores_path.exists() else "figure3d_direct_translation"
     for extension in ("png","pdf"):
         fig.savefig(DEST/f"{stem}.{extension}",dpi=200,bbox_inches="tight")
     plt.close(fig)
@@ -157,7 +156,7 @@ def main():
     unpaired="AutoTransOP_CellPairs"
     flow=archive(unpaired,pattern,"test","FlowTransOP")
     auto=archive(unpaired,pattern,"AutoTransOP","AutoTransOP")
-    direct=archive(unpaired,pattern,"Direct_pearson","Direct copy")
+    direct=archive(unpaired,pattern,"Direct_pearson","Direct translation")
     shuf=archive(unpaired,pattern,"shuffled X","Shuffled-X")
     decoder=archive("DecodersOnly","*_Decoder_TransActPaired_translation_eval.csv","test","Consensus decoder")
     ablation=archive("FlowMatch_no_structural_guidance","*translation_latent_dim30_eval.csv","test","No guidance")

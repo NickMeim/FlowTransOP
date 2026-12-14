@@ -28,26 +28,37 @@ box_panel <- function(filename,title) {
 }
 s <- read_source("figure3d_revised_summary.csv")
 folds <- read_source("figure3d_revised_fold_scores.csv")
+# The reference describes the full cohort. Fold-specific scores are audit data only.
+ref <- read_source("figure3d_direct_reference.csv")
+stopifnot(nrow(ref)==1, ref$cohort=="sample_len1968", ref$n_unique_pairs==406,
+          is.finite(ref$pooled_r), abs(ref$pooled_r)<=1)
+ref$method <- "Direct translation"
+s <- subset(s, method != ref$method)
+folds <- subset(folds, method != ref$method)
 check <- aggregate(r~method+budget,folds,mean)
 chk <- merge(s, check, by=c("budget","method"))
 stopifnot(nrow(chk)==nrow(s),all(s$folds==5),max(abs(chk$mean-chk$r))<1e-10,
           max(abs(s$sd/sqrt(s$folds)-s$se))<1e-10)
-methods <- c("AutoTransOP","FlowTransOP paired","FlowTransOP unpaired","FlowTransOP hybrid","Consensus decoder","Direct copy")
+methods <- c("AutoTransOP","FlowTransOP paired","FlowTransOP unpaired","FlowTransOP hybrid","Consensus decoder","Direct translation")
 pal <- setNames(c("#0072B2","#D55E00","#946195","#008367","#B77700","#44484B"),methods)
-shapes <- setNames(c(16,17,15,18,8,4),methods)
-types <- setNames(c("solid","solid","solid","longdash","dashed","dotted"),methods)
+shapes <- setNames(c(16,17,15,18,8,NA),methods)
+types <- setNames(c("solid","solid","solid","longdash","dotted","dashed"),methods)
+stopifnot(setequal(s$method, methods[-length(methods)]))
+keys <- c(methods[-length(methods)],sprintf("Direct translation (r = %.3f)",ref$pooled_r))
 s$method <- factor(s$method,levels=methods)
 curve <- function(d,title,zoom=FALSE) {
   ggplot(d,aes(budget,mean,group=method))+
     geom_ribbon(aes(ymin=mean-se,ymax=mean+se,fill=method),alpha=.12,colour=NA,show.legend=FALSE)+
-    geom_line(aes(colour=method,linetype=method),linewidth=.55)+
+    geom_hline(data=ref,aes(yintercept=pooled_r,colour=method,linetype=method),
+               linewidth=.55,show.legend=FALSE)+
+    geom_line(aes(colour=method,linetype=method),linewidth=.55,show.legend=TRUE)+
     geom_point(aes(colour=method,shape=method),size=1.5,stroke=.55)+
-    scale_colour_manual(values=pal,name=NULL)+scale_shape_manual(values=shapes,name=NULL)+
-    scale_linetype_manual(values=types,name=NULL)+scale_fill_manual(values=pal)+
+    scale_colour_manual(values=pal,limits=methods,labels=keys,name=NULL)+scale_shape_manual(values=shapes,limits=methods,labels=keys,name=NULL)+
+    scale_linetype_manual(values=types,limits=methods,labels=keys,name=NULL)+scale_fill_manual(values=pal,guide="none")+
     scale_x_continuous(breaks=if(zoom)c(1,3,7,16,24,32) else seq(0,250,50))+
     scale_y_continuous(breaks=seq(.2,.8,.2),minor_breaks=seq(.1,.8,.1))+
     coord_cartesian(ylim=c(.15,.80))+
-    labs(title=title,x="Revealed training pairs",y="Held-out pooled Pearson r")+
+    labs(title=title,x="Revealed training pairs",y="Pooled Pearson r")+
     base+theme(axis.line=element_blank(),axis.ticks=element_blank(),
        panel.grid.major=element_line(colour="#dedfe0",linewidth=.4),
        panel.grid.minor=element_line(colour="#eeeeee",linewidth=.25),

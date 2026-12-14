@@ -21,7 +21,7 @@ flowtransop plot-study --repo-root . --group all --out figures/rendered
 |---|---|---|---|
 | 1–2 | Experimental settings and directional flows | `figures/schematics/`, with icon credits | Editable SVGs |
 | 3A–B | Shared-feature cross-cell translation | `results/source_data/cross_cell/figure3{a,b}_banks.csv` | `plot_figure3.R` |
-| 3C–D | A375–HT29 pair budgets | Fold scores and five-fold summary in the same directory | `plot_figure3.R` |
+| 3C–D | A375–HT29 pair budgets | Fold scores, five-fold summary and `figure3d_direct_reference.csv` in the same directory | `plot_figure3.R` |
 | 4 | Raw and training-mean-centered within-cell prediction | `within_cell/cell_means.csv`, `within_cell/bank_size/cell_curves.csv` under `results/source_data/` | `plot_l1000_panels.py` |
 | 5A–D | Target gene means and total variances, species and tissue identity | `liver/moments.csv`, `species.csv`, `tissue_equal_weight.csv` | `plot_figure5.py` |
 | 5E–H | Animal MAS and fibrosis predictions in three scoring spaces | `liver/animal_scores.csv`, with effect sizes and intervals in `contrasts.csv` | `plot_figure5.py` |
@@ -40,7 +40,9 @@ flowtransop plot-study --repo-root . --group all --out figures/rendered
 
 ## Rebuild the clean Word files
 
-Run the figure command with `--group all` first. Supply the final editorial source documents, `FlowTransOP_manuscript_clean.docx` and `FlowTransOP_supplement_clean.docx`, in one directory. The builder keeps the text, legends, bibliography fields, equations and Word layout and replaces the statistical plots in the existing figure frames. It keeps the approved embedded schematics for Figures 1 and 2 by default. Pass `--inkscape /path/to/inkscape` to export the editable SVGs into those frames as well. Supplementary panels rebuilt from the original statistical scripts can differ in spacing from the typeset proof.
+Run the figure command with `--group all` first. To refresh existing Word files, supply `FlowTransOP_manuscript_clean.docx` and `FlowTransOP_supplement_clean.docx` in one directory. Use the clean copies with five embedded main figures and 28 embedded supplementary figures. The journal upload manuscript has separate TIFFs and lacks the five image frames this command requires. The Word templates are optional for reproducing the plots and are excluded from Git.
+
+The builder keeps the text, legends, bibliography fields, equations and Word layout and replaces the statistical plots in the existing figure frames. It keeps the approved embedded schematics for Figures 1 and 2 by default. Pass `--inkscape /path/to/inkscape` to export the editable SVGs into those frames as well. Supplementary panels rebuilt from the original statistical scripts can differ in spacing from the typeset proof.
 
 ```bash
 python postprocessing/build_clean_documents.py --templates /path/to/clean-word-files --figures figures/rendered --out figures/rendered/documents
@@ -92,6 +94,8 @@ python benchmarks/audit_low_pair_baselines.py
 python benchmarks/run_low_pair_consensus.py
 python benchmarks/plot_cross_cell_revision.py
 ```
+
+For Figure 3C and D, `audit_low_pair_baselines.py` combines the five training and validation pair lists in `A375_HT29/sample_len1968` and deduplicates the two signature IDs jointly. Direct translation uses the observed source profile as the target prediction. The dashed line is one Pearson correlation pooled over all 406 unique pairs and 978 shared landmark genes (r = 0.460). It describes the full cohort. Only fitted models use budget-specific validation means and standard errors. The fold-specific direct translation scores remain in the data tables for auditing and do not enter the plot.
 
 The consensus runner fits all 30 ratio folds at 1,000 epochs by default. From `learning/`, `sbatch --array=0-29 figure3d_consensus.slurm` distributes those fits. Run the final plotting command after the fit array completes. Scores and fold membership hashes are written to `results/benchmarks/cross_cell_revision/`.
 
@@ -155,7 +159,7 @@ python postprocessing/summarize_liver_moments.py --moments "$RUN/moments" --trai
 flowtransop plot-study --source-data results/benchmarks/source_data --group all --out figures/rendered/refit
 ```
 
-For a replay with the archived CV checkpoints, add `--check-published` to the liver collection command to check all 160 Figure 5A�B correlations. The moment summary also writes the 240 centering comparisons and the between-input share of translated variance by fold and target.
+For a replay with the archived CV checkpoints, add `--check-published` to the liver collection command to check all 160 Figure 5A–B correlations. The moment summary also writes the 240 centering comparisons and the between-input share of translated variance by fold and target.
 
 The frozen specimen panel and atlas accessions are under `learning/archs4_liver/`. Preparation looks up their positions in the supplied matrices and reconstructs training means from fold assignments. The archived linked-study exposure table records which studies contributed training rows. Target-moment correlations use all native target genes. Total predictive variance is the mean conditional decoder variance plus the between-input variance of the conditional means. S23 uses the two fixed mouse permutations and evaluates all fitted orders on the same external samples.
 

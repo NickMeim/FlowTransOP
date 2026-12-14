@@ -14,7 +14,7 @@ def collect_l1000(runs, out):
         (cross, "cross_cell", ["figure3a_banks.csv", "figure3b_banks.csv", "figure3d_revised_summary.csv",
                                "figure3d_revised_fold_scores.csv", "cross_cell_curve_summary.csv", "S1_banks.csv",
                                "S3_cross_cell_banks.csv", "S4_banks.csv", "cross_cell_bank_scores.csv",
-                               "figure3d_fold_provenance.csv", "figure3d_consensus_scores.csv"]),
+                               "figure3d_direct_reference.csv", "figure3d_fold_provenance.csv", "figure3d_consensus_scores.csv"]),
         (within, "within_cell", ["cell_means.csv", "bank_size/cell_curves.csv",
                                  "sample_specificity/cell_sample_specificity.csv"]),
         (runs / "wave_a_review/timing", "timing", ["per_task.csv"]),

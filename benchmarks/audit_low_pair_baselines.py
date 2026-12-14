@@ -1,4 +1,4 @@
-"""Reproduce the matched and full-cohort direct-copy scores for Figure 3d."""
+"""Reproduce the matched and full-cohort direct translation scores for Figure 3d."""
 from pathlib import Path
 
 import numpy as np
@@ -59,7 +59,7 @@ def analyze():
         method_rows.append(g.rename(columns={"n_pairs":"budget","mean":"r"})[["budget","fold","r"]].assign(method=method))
     direct=pd.DataFrame(direct_rows)
     assert len(direct)==45 and not direct.duplicated(["budget","fold"]).any()
-    methods=pd.concat([*method_rows,direct[["budget","fold","r"]].assign(method="Direct copy")])
+    methods=pd.concat([*method_rows,direct[["budget","fold","r"]].assign(method="Direct translation")])
     DEST.mkdir(parents=True,exist_ok=True)
     direct.to_csv(DEST/"figure3d_fold_provenance.csv",index=False)
     methods.to_csv(DEST/"figure3d_direct_and_archived.csv",index=False)

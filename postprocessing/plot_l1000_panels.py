@@ -53,9 +53,9 @@ def render4():
  save(fig,'Figure_4')
 def supplement_cross(n,stem):
  d=pd.read_csv(cross/(stem+'.csv'));methods=list(d.columns[2:]);pair=d.groupby('translation')[methods].mean()
- names={'Direct copy':'Direct translation','Weighted 4':'Weighted, 4','Weighted 16':'Weighted, 16','Weighted Full':'Weighted, all',
+ names={'Weighted 4':'Weighted, 4','Weighted 16':'Weighted, 16','Weighted Full':'Weighted, all',
  'Paired FlowTransOP':'Paired\nFlowTransOP','Paired shuffled-X':'Paired\nshuffled-X','Consensus decoder':'Consensus\ndecoder'}
- colors={'FlowTransOP':'#155b86','Paired FlowTransOP':'#155b86','Direct copy':'#bd742d','No guidance':'#b48e42','Consensus decoder':'#445b73',
+ colors={'FlowTransOP':'#155b86','Paired FlowTransOP':'#155b86','Direct translation':'#bd742d','No guidance':'#b48e42','Consensus decoder':'#445b73',
  'Weighted 4':'#9eb9a8','Weighted 16':'#4c9d80','Weighted Full':'#007967','Paired shuffled-X':'#626875','Shuffled-X':'#626875'}
  fig,axes=plt.subplots(1,2,figsize=(6.5,3.05),sharey=True)
  fig.subplots_adjust(left=.085,right=.99,top=.875,bottom=.34,wspace=.12)
