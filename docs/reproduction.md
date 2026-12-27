@@ -1,6 +1,6 @@
 # Reproduce the FlowTransOP paper
 
-Run commands from the repository root unless a command changes directories. The frozen score tables, split assignments, figure sources and evaluation code in this checkout correspond to the clean manuscript with five main figures and 28 supplementary figures.
+Run commands from the repository root unless a command changes directories. The default study build combines five main figures and 32 supplementary figures. For the final statistics and Table S5, follow the [analysis commands](../benchmarks/manuscript_analysis/README.md). The [calibrated ARCHS4 guide](archs4.md) covers inference and refitting.
 
 ## Render the figures
 
@@ -16,6 +16,8 @@ flowtransop plot-study --repo-root . --group all --out figures/rendered
 ```
 
 `--group main` produces Figures 1–5. `--group supplement` produces S1–S28. The default `revised` group produces Figures 1–5 and S20–S28. Figures 1 and 2 are the editable final SVG schematics. They can be exported using Inkscape. The other main figures are rendered from data to PDF and PNG. The supplement assembler writes the statistical panels to `components/` and the numbered plates to the output directory. Font availability and panel spacing can affect the appearance across systems.
+
+The following table lists the base workflow. For distributed inputs, the final rendering step replaces Figures 3, 5, S7–S9, S21, S23, S25, S26 and S28 and adds S29–S32 using [these source files](../benchmarks/manuscript_analysis/). Supplying a different `--source-data` directory runs only the base workflow so reference values cannot silently replace a custom refit. The optional Word builder below targets the older 28-panel templates.
 
 | Figure | What is plotted | Numerical input or artwork | Code in postprocessing/ |
 |---|---|---|---|

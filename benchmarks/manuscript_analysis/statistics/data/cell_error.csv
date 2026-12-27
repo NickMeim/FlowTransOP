@@ -1,0 +1,385 @@
+cell,bracket,baseline,relative_rmse
+A375,Overlap,reference,0.8038493152978826
+A375,Overlap,shuffled_x,0.8239631413255911
+A375,Overlap,target_training_mean,1.0
+A375,Overlap,training_reference_weighted,0.7275104468072142
+A375,Random,reference,1.0018260668581846
+A375,Random,shuffled_x,1.1263774249468013
+A375,Random,target_training_mean,1.0
+A375,Random,training_reference_weighted,0.9872420124461097
+A375,Rank 1,reference,0.8023352118588617
+A375,Rank 1,shuffled_x,0.8163135126157254
+A375,Rank 1,target_training_mean,1.0
+A375,Rank 1,training_reference_weighted,0.7274905427276415
+A375,Rank 2,reference,0.8984389846081277
+A375,Rank 2,shuffled_x,0.9258777068639705
+A375,Rank 2,target_training_mean,1.0
+A375,Rank 2,training_reference_weighted,0.8561291194335562
+A375,Rank 3,reference,0.9552670785657649
+A375,Rank 3,shuffled_x,0.9886756406998247
+A375,Rank 3,target_training_mean,1.0
+A375,Rank 3,training_reference_weighted,0.9317520571338906
+A375,Rank 4,reference,0.9638253842571526
+A375,Rank 4,shuffled_x,1.016580203253436
+A375,Rank 4,target_training_mean,1.0
+A375,Rank 4,training_reference_weighted,0.9361174403257365
+A549,Overlap,reference,0.7675057324955276
+A549,Overlap,shuffled_x,0.7795073624934439
+A549,Overlap,target_training_mean,1.0
+A549,Overlap,training_reference_weighted,0.715489820782251
+A549,Random,reference,1.0109320058700508
+A549,Random,shuffled_x,1.124786998435926
+A549,Random,target_training_mean,1.0
+A549,Random,training_reference_weighted,0.9996292402928375
+A549,Rank 1,reference,0.7710669320036534
+A549,Rank 1,shuffled_x,0.7875466228797408
+A549,Rank 1,target_training_mean,1.0
+A549,Rank 1,training_reference_weighted,0.7154603162204667
+A549,Rank 2,reference,0.8930436431456336
+A549,Rank 2,shuffled_x,0.9090496196013902
+A549,Rank 2,target_training_mean,1.0
+A549,Rank 2,training_reference_weighted,0.850352450755351
+A549,Rank 3,reference,0.9367756439046392
+A549,Rank 3,shuffled_x,0.9900355311473646
+A549,Rank 3,target_training_mean,1.0
+A549,Rank 3,training_reference_weighted,0.9117631228029225
+A549,Rank 4,reference,0.9620200309490052
+A549,Rank 4,shuffled_x,0.99121785514264
+A549,Rank 4,target_training_mean,1.0
+A549,Rank 4,training_reference_weighted,0.9363267004383624
+ASC,Overlap,reference,0.6871157927131232
+ASC,Overlap,shuffled_x,0.691894596774159
+ASC,Overlap,target_training_mean,1.0
+ASC,Overlap,training_reference_weighted,0.641816943091788
+ASC,Random,reference,1.0160344874484635
+ASC,Random,shuffled_x,1.0944121582075559
+ASC,Random,target_training_mean,1.0
+ASC,Random,training_reference_weighted,1.0156656419954748
+ASC,Rank 1,reference,0.678659992831246
+ASC,Rank 1,shuffled_x,0.6862254514360411
+ASC,Rank 1,target_training_mean,1.0
+ASC,Rank 1,training_reference_weighted,0.6439296459901083
+ASC,Rank 2,reference,0.8090757252445563
+ASC,Rank 2,shuffled_x,0.8302028370159107
+ASC,Rank 2,target_training_mean,1.0
+ASC,Rank 2,training_reference_weighted,0.8057619758332425
+ASC,Rank 3,reference,0.8987047256548839
+ASC,Rank 3,shuffled_x,0.9663753500976002
+ASC,Rank 3,target_training_mean,1.0
+ASC,Rank 3,training_reference_weighted,0.8879563394171915
+ASC,Rank 4,reference,0.9257917315882537
+ASC,Rank 4,shuffled_x,0.9677829044705982
+ASC,Rank 4,target_training_mean,1.0
+ASC,Rank 4,training_reference_weighted,0.9108802728212929
+HA1E,Overlap,reference,0.7749494720364613
+HA1E,Overlap,shuffled_x,0.7841021243298758
+HA1E,Overlap,target_training_mean,1.0
+HA1E,Overlap,training_reference_weighted,0.6929446866594702
+HA1E,Random,reference,1.0170791029206427
+HA1E,Random,shuffled_x,1.098494311493155
+HA1E,Random,target_training_mean,1.0
+HA1E,Random,training_reference_weighted,1.0012696297671522
+HA1E,Rank 1,reference,0.771644402551915
+HA1E,Rank 1,shuffled_x,0.7829841826715894
+HA1E,Rank 1,target_training_mean,1.0
+HA1E,Rank 1,training_reference_weighted,0.6933907716665129
+HA1E,Rank 2,reference,0.893654258956736
+HA1E,Rank 2,shuffled_x,0.9137683094269494
+HA1E,Rank 2,target_training_mean,1.0
+HA1E,Rank 2,training_reference_weighted,0.8388931466850413
+HA1E,Rank 3,reference,0.9498724951745852
+HA1E,Rank 3,shuffled_x,0.9756556101905292
+HA1E,Rank 3,target_training_mean,1.0
+HA1E,Rank 3,training_reference_weighted,0.9179228059594754
+HA1E,Rank 4,reference,0.9685744387376782
+HA1E,Rank 4,shuffled_x,1.0119102124837354
+HA1E,Rank 4,target_training_mean,1.0
+HA1E,Rank 4,training_reference_weighted,0.9400414565324512
+HCC515,Overlap,reference,0.7548119641865721
+HCC515,Overlap,shuffled_x,0.7680237997949568
+HCC515,Overlap,target_training_mean,1.0
+HCC515,Overlap,training_reference_weighted,0.66207157505487
+HCC515,Random,reference,1.0056219044957553
+HCC515,Random,shuffled_x,1.1035429942606956
+HCC515,Random,target_training_mean,1.0
+HCC515,Random,training_reference_weighted,0.9920855084739659
+HCC515,Rank 1,reference,0.7524388852467767
+HCC515,Rank 1,shuffled_x,0.7699453260162606
+HCC515,Rank 1,target_training_mean,1.0
+HCC515,Rank 1,training_reference_weighted,0.6622358305371991
+HCC515,Rank 2,reference,0.8688336371442336
+HCC515,Rank 2,shuffled_x,0.8839111530588493
+HCC515,Rank 2,target_training_mean,1.0
+HCC515,Rank 2,training_reference_weighted,0.8116877645962328
+HCC515,Rank 3,reference,0.9406148891024191
+HCC515,Rank 3,shuffled_x,0.9659477504943517
+HCC515,Rank 3,target_training_mean,1.0
+HCC515,Rank 3,training_reference_weighted,0.9078111503988996
+HCC515,Rank 4,reference,0.9488007689583776
+HCC515,Rank 4,shuffled_x,0.9963430163074213
+HCC515,Rank 4,target_training_mean,1.0
+HCC515,Rank 4,training_reference_weighted,0.920774173474922
+HELA,Overlap,reference,0.7326716597769167
+HELA,Overlap,shuffled_x,0.7695636688458386
+HELA,Overlap,target_training_mean,1.0
+HELA,Overlap,training_reference_weighted,0.7019909145753607
+HELA,Random,reference,1.0101542334804032
+HELA,Random,shuffled_x,1.134019604860216
+HELA,Random,target_training_mean,1.0
+HELA,Random,training_reference_weighted,1.0071160270498716
+HELA,Rank 1,reference,0.7258575912065813
+HELA,Rank 1,shuffled_x,0.7704189137169545
+HELA,Rank 1,target_training_mean,1.0
+HELA,Rank 1,training_reference_weighted,0.7033605973658071
+HELA,Rank 2,reference,0.8673066377458595
+HELA,Rank 2,shuffled_x,0.9247423369625555
+HELA,Rank 2,target_training_mean,1.0
+HELA,Rank 2,training_reference_weighted,0.8520428141275467
+HELA,Rank 3,reference,0.9597161988113478
+HELA,Rank 3,shuffled_x,1.0344836792500218
+HELA,Rank 3,target_training_mean,1.0
+HELA,Rank 3,training_reference_weighted,0.9448035466317091
+HELA,Rank 4,reference,0.9703299430768315
+HELA,Rank 4,shuffled_x,1.0706744014752576
+HELA,Rank 4,target_training_mean,1.0
+HELA,Rank 4,training_reference_weighted,0.9484084650645256
+HEPG2,Overlap,reference,0.7642452883345358
+HEPG2,Overlap,shuffled_x,0.7770886050310507
+HEPG2,Overlap,target_training_mean,1.0
+HEPG2,Overlap,training_reference_weighted,0.6800531414103446
+HEPG2,Random,reference,1.0143116961241727
+HEPG2,Random,shuffled_x,1.1311034986731598
+HEPG2,Random,target_training_mean,1.0
+HEPG2,Random,training_reference_weighted,1.008324090776577
+HEPG2,Rank 1,reference,0.7431768416573014
+HEPG2,Rank 1,shuffled_x,0.7725190010858485
+HEPG2,Rank 1,target_training_mean,1.0
+HEPG2,Rank 1,training_reference_weighted,0.6809836370661139
+HEPG2,Rank 2,reference,0.8558368928565756
+HEPG2,Rank 2,shuffled_x,0.8831749682059409
+HEPG2,Rank 2,target_training_mean,1.0
+HEPG2,Rank 2,training_reference_weighted,0.8222938443303734
+HEPG2,Rank 3,reference,0.9052560296661276
+HEPG2,Rank 3,shuffled_x,0.9621310219649132
+HEPG2,Rank 3,target_training_mean,1.0
+HEPG2,Rank 3,training_reference_weighted,0.8874331244351946
+HEPG2,Rank 4,reference,0.9495929898534875
+HEPG2,Rank 4,shuffled_x,0.9820787319729277
+HEPG2,Rank 4,target_training_mean,1.0
+HEPG2,Rank 4,training_reference_weighted,0.9304490253379043
+HT29,Overlap,reference,0.815181686740445
+HT29,Overlap,shuffled_x,0.8191927770346191
+HT29,Overlap,target_training_mean,1.0
+HT29,Overlap,training_reference_weighted,0.698634319281386
+HT29,Random,reference,1.0026602170108156
+HT29,Random,shuffled_x,1.1300815730840696
+HT29,Random,target_training_mean,1.0
+HT29,Random,training_reference_weighted,0.9887209267334366
+HT29,Rank 1,reference,0.8069140644519729
+HT29,Rank 1,shuffled_x,0.820612714289712
+HT29,Rank 1,target_training_mean,1.0
+HT29,Rank 1,training_reference_weighted,0.6988877365345669
+HT29,Rank 2,reference,0.8725962380353514
+HT29,Rank 2,shuffled_x,0.897929178253141
+HT29,Rank 2,target_training_mean,1.0
+HT29,Rank 2,training_reference_weighted,0.8275284717586485
+HT29,Rank 3,reference,0.9483152324435012
+HT29,Rank 3,shuffled_x,0.9785399665794863
+HT29,Rank 3,target_training_mean,1.0
+HT29,Rank 3,training_reference_weighted,0.9150458834312738
+HT29,Rank 4,reference,0.9402348516377067
+HT29,Rank 4,shuffled_x,1.008773711820136
+HT29,Rank 4,target_training_mean,1.0
+HT29,Rank 4,training_reference_weighted,0.911522126280321
+HUVEC,Overlap,reference,0.7510395661096794
+HUVEC,Overlap,shuffled_x,0.8109944563179515
+HUVEC,Overlap,target_training_mean,1.0
+HUVEC,Overlap,training_reference_weighted,0.7043378545110132
+HUVEC,Random,reference,1.0197512392396768
+HUVEC,Random,shuffled_x,1.296965944474611
+HUVEC,Random,target_training_mean,1.0
+HUVEC,Random,training_reference_weighted,1.0182966171611236
+HUVEC,Rank 1,reference,0.7609798836057626
+HUVEC,Rank 1,shuffled_x,0.8161786064416304
+HUVEC,Rank 1,target_training_mean,1.0
+HUVEC,Rank 1,training_reference_weighted,0.7059377363976205
+HUVEC,Rank 2,reference,0.8581012592249093
+HUVEC,Rank 2,shuffled_x,0.9238682064329101
+HUVEC,Rank 2,target_training_mean,1.0
+HUVEC,Rank 2,training_reference_weighted,0.8381551432518277
+HUVEC,Rank 3,reference,0.9311749527021806
+HUVEC,Rank 3,shuffled_x,1.0329320518782124
+HUVEC,Rank 3,target_training_mean,1.0
+HUVEC,Rank 3,training_reference_weighted,0.9218961300813391
+HUVEC,Rank 4,reference,0.9304641448057793
+HUVEC,Rank 4,shuffled_x,1.1227030466428418
+HUVEC,Rank 4,target_training_mean,1.0
+HUVEC,Rank 4,training_reference_weighted,0.913072157410501
+MCF10A,Overlap,reference,0.7385234138464389
+MCF10A,Overlap,shuffled_x,0.7576206885635518
+MCF10A,Overlap,target_training_mean,1.0
+MCF10A,Overlap,training_reference_weighted,0.619108151356888
+MCF10A,Random,reference,0.9728083705973666
+MCF10A,Random,shuffled_x,1.16735688633568
+MCF10A,Random,target_training_mean,1.0
+MCF10A,Random,training_reference_weighted,0.95488266733987
+MCF10A,Rank 1,reference,0.7566673561686934
+MCF10A,Rank 1,shuffled_x,0.768772918336651
+MCF10A,Rank 1,target_training_mean,1.0
+MCF10A,Rank 1,training_reference_weighted,0.6199271379979258
+MCF10A,Rank 2,reference,0.7891720325227698
+MCF10A,Rank 2,shuffled_x,0.840326012186875
+MCF10A,Rank 2,target_training_mean,1.0
+MCF10A,Rank 2,training_reference_weighted,0.7674520268942197
+MCF10A,Rank 3,reference,0.8847182215618039
+MCF10A,Rank 3,shuffled_x,0.9462638794776345
+MCF10A,Rank 3,target_training_mean,1.0
+MCF10A,Rank 3,training_reference_weighted,0.8789062224257856
+MCF10A,Rank 4,reference,0.8820470571621992
+MCF10A,Rank 4,shuffled_x,0.9955571705782921
+MCF10A,Rank 4,target_training_mean,1.0
+MCF10A,Rank 4,training_reference_weighted,0.867106016112315
+MCF7,Overlap,reference,0.7475684492538529
+MCF7,Overlap,shuffled_x,0.7580776891757588
+MCF7,Overlap,target_training_mean,1.0
+MCF7,Overlap,training_reference_weighted,0.6832080884063827
+MCF7,Random,reference,1.012547728351166
+MCF7,Random,shuffled_x,1.1246866208918591
+MCF7,Random,target_training_mean,1.0
+MCF7,Random,training_reference_weighted,0.9994455644627841
+MCF7,Rank 1,reference,0.7443459253852881
+MCF7,Rank 1,shuffled_x,0.7535138660539504
+MCF7,Rank 1,target_training_mean,1.0
+MCF7,Rank 1,training_reference_weighted,0.6842231721125628
+MCF7,Rank 2,reference,0.8666091623170098
+MCF7,Rank 2,shuffled_x,0.8854252572001025
+MCF7,Rank 2,target_training_mean,1.0
+MCF7,Rank 2,training_reference_weighted,0.832514456717875
+MCF7,Rank 3,reference,0.9431515762528843
+MCF7,Rank 3,shuffled_x,0.9671358484168131
+MCF7,Rank 3,target_training_mean,1.0
+MCF7,Rank 3,training_reference_weighted,0.9215038767311674
+MCF7,Rank 4,reference,0.9582049258844691
+MCF7,Rank 4,shuffled_x,1.0088948725642433
+MCF7,Rank 4,target_training_mean,1.0
+MCF7,Rank 4,training_reference_weighted,0.9285126197892103
+NPC,Overlap,reference,0.7482101425325242
+NPC,Overlap,shuffled_x,0.7517730496949386
+NPC,Overlap,target_training_mean,1.0
+NPC,Overlap,training_reference_weighted,0.663807408440957
+NPC,Random,reference,1.0120163158648434
+NPC,Random,shuffled_x,1.0754579935554485
+NPC,Random,target_training_mean,1.0
+NPC,Random,training_reference_weighted,1.000626520492216
+NPC,Rank 1,reference,0.7476432991778768
+NPC,Rank 1,shuffled_x,0.7502365544507066
+NPC,Rank 1,target_training_mean,1.0
+NPC,Rank 1,training_reference_weighted,0.664487462059035
+NPC,Rank 2,reference,0.8794750027651584
+NPC,Rank 2,shuffled_x,0.8907222465590742
+NPC,Rank 2,target_training_mean,1.0
+NPC,Rank 2,training_reference_weighted,0.8287051615505299
+NPC,Rank 3,reference,0.9483862418023499
+NPC,Rank 3,shuffled_x,0.9935452217474003
+NPC,Rank 3,target_training_mean,1.0
+NPC,Rank 3,training_reference_weighted,0.9243280804422277
+NPC,Rank 4,reference,0.9753692911064764
+NPC,Rank 4,shuffled_x,1.0116867015467759
+NPC,Rank 4,target_training_mean,1.0
+NPC,Rank 4,training_reference_weighted,0.9569439480492475
+PC3,Overlap,reference,0.7814189174030628
+PC3,Overlap,shuffled_x,0.792566764739655
+PC3,Overlap,target_training_mean,1.0
+PC3,Overlap,training_reference_weighted,0.6859824140498982
+PC3,Random,reference,1.0138834077246672
+PC3,Random,shuffled_x,1.1140851184515035
+PC3,Random,target_training_mean,1.0
+PC3,Random,training_reference_weighted,0.998480404155062
+PC3,Rank 1,reference,0.7867315298283077
+PC3,Rank 1,shuffled_x,0.7870814699062577
+PC3,Rank 1,target_training_mean,1.0
+PC3,Rank 1,training_reference_weighted,0.6868840021863798
+PC3,Rank 2,reference,0.8735309468122985
+PC3,Rank 2,shuffled_x,0.8909806278557699
+PC3,Rank 2,target_training_mean,1.0
+PC3,Rank 2,training_reference_weighted,0.8290468393316196
+PC3,Rank 3,reference,0.9402179001335744
+PC3,Rank 3,shuffled_x,0.9742086359581534
+PC3,Rank 3,target_training_mean,1.0
+PC3,Rank 3,training_reference_weighted,0.9154285662631929
+PC3,Rank 4,reference,0.9604827989310802
+PC3,Rank 4,shuffled_x,1.0119196422888102
+PC3,Rank 4,target_training_mean,1.0
+PC3,Rank 4,training_reference_weighted,0.9291757832881589
+U2OS,Overlap,reference,0.667966416260374
+U2OS,Overlap,shuffled_x,0.6951170232370935
+U2OS,Overlap,target_training_mean,1.0
+U2OS,Overlap,training_reference_weighted,0.5852500162519969
+U2OS,Random,reference,1.0016156708303372
+U2OS,Random,shuffled_x,1.0724210060432326
+U2OS,Random,target_training_mean,1.0
+U2OS,Random,training_reference_weighted,0.9928708974497334
+U2OS,Rank 1,reference,0.665221867424251
+U2OS,Rank 1,shuffled_x,0.7041066243951706
+U2OS,Rank 1,target_training_mean,1.0
+U2OS,Rank 1,training_reference_weighted,0.5861214885099582
+U2OS,Rank 2,reference,0.7885736799406884
+U2OS,Rank 2,shuffled_x,0.8322820769177431
+U2OS,Rank 2,target_training_mean,1.0
+U2OS,Rank 2,training_reference_weighted,0.7147087367783188
+U2OS,Rank 3,reference,0.7660066409832501
+U2OS,Rank 3,shuffled_x,0.810091097479507
+U2OS,Rank 3,target_training_mean,1.0
+U2OS,Rank 3,training_reference_weighted,0.7637494458046049
+U2OS,Rank 4,reference,0.8551132296466089
+U2OS,Rank 4,shuffled_x,0.889120164532528
+U2OS,Rank 4,target_training_mean,1.0
+U2OS,Rank 4,training_reference_weighted,0.8436141241980808
+VCAP,Overlap,reference,0.6224715544644743
+VCAP,Overlap,shuffled_x,0.633345954039867
+VCAP,Overlap,target_training_mean,1.0
+VCAP,Overlap,training_reference_weighted,0.5737047747286991
+VCAP,Random,reference,0.9877217203918355
+VCAP,Random,shuffled_x,1.0566458105658985
+VCAP,Random,target_training_mean,1.0
+VCAP,Random,training_reference_weighted,0.9769049554498181
+VCAP,Rank 1,reference,0.6251570768483597
+VCAP,Rank 1,shuffled_x,0.6390746416544646
+VCAP,Rank 1,target_training_mean,1.0
+VCAP,Rank 1,training_reference_weighted,0.5739669547163528
+VCAP,Rank 2,reference,0.7570204412185053
+VCAP,Rank 2,shuffled_x,0.7727373483548028
+VCAP,Rank 2,target_training_mean,1.0
+VCAP,Rank 2,training_reference_weighted,0.7324055544234339
+VCAP,Rank 3,reference,0.7993661367428531
+VCAP,Rank 3,shuffled_x,0.8358420100381527
+VCAP,Rank 3,target_training_mean,1.0
+VCAP,Rank 3,training_reference_weighted,0.7968491864016429
+VCAP,Rank 4,reference,0.8974590651843896
+VCAP,Rank 4,shuffled_x,0.9265240454606618
+VCAP,Rank 4,target_training_mean,1.0
+VCAP,Rank 4,training_reference_weighted,0.8812449728658989
+YAPC,Overlap,reference,0.7671727413977582
+YAPC,Overlap,shuffled_x,0.8091873115983423
+YAPC,Overlap,target_training_mean,1.0
+YAPC,Overlap,training_reference_weighted,0.7180302271081311
+YAPC,Random,reference,1.010994045417382
+YAPC,Random,shuffled_x,1.1678017398612692
+YAPC,Random,target_training_mean,1.0
+YAPC,Random,training_reference_weighted,1.004383509406715
+YAPC,Rank 1,reference,0.7688228334803807
+YAPC,Rank 1,shuffled_x,0.8004146889518922
+YAPC,Rank 1,target_training_mean,1.0
+YAPC,Rank 1,training_reference_weighted,0.7189873287607093
+YAPC,Rank 2,reference,0.8774085147697346
+YAPC,Rank 2,shuffled_x,0.9319712808555677
+YAPC,Rank 2,target_training_mean,1.0
+YAPC,Rank 2,training_reference_weighted,0.8603821432895007
+YAPC,Rank 3,reference,0.9421522640387382
+YAPC,Rank 3,shuffled_x,0.9982350514660684
+YAPC,Rank 3,target_training_mean,1.0
+YAPC,Rank 3,training_reference_weighted,0.9242664915438393
+YAPC,Rank 4,reference,0.9680975314365196
+YAPC,Rank 4,shuffled_x,1.0649279282724735
+YAPC,Rank 4,target_training_mean,1.0
+YAPC,Rank 4,training_reference_weighted,0.9462683299421475

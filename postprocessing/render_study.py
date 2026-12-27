@@ -5,9 +5,38 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
+
+
+def render_current(out, group):
+    """Overlay the final study panels only for the distributed inputs."""
+    with tempfile.TemporaryDirectory() as tmp:
+        work = Path(tmp) / "analysis"
+        shutil.copytree(ROOT / "benchmarks/manuscript_analysis", work,
+                        ignore=shutil.ignore_patterns("outputs", "results", "__pycache__"))
+        generated = work / "outputs"
+        generated.mkdir()
+        if group != "supplement":
+            subprocess.run([os.environ.get("RSCRIPT", "Rscript"), "figure3/plot_figure3.R",
+                            "figure3", "outputs"], cwd=work, check=True)
+        tasks = ["artwork.py"]
+        if group != "main":
+            tasks.extend(["reference_banks.py", "sensitivity.py"])
+        for task in tasks:
+            subprocess.run([sys.executable, task], cwd=work, check=True)
+        for path in generated.iterdir():
+            stem = path.stem
+            if stem in ("S31", "S32"):
+                stem = "Figure_" + stem
+            if not stem.startswith("Figure_") or not stem[-1].isdigit():
+                continue
+            supplement = stem.startswith("Figure_S")
+            if group == "main" and supplement or group == "supplement" and not supplement:
+                continue
+            shutil.copyfile(path, out / (stem + path.suffix))
 
 
 def main():
@@ -31,6 +60,8 @@ def main():
     if args.group in {"all", "supplement"}:
         from assemble_supplement import assemble
         assemble(ROOT, out, data)
+    if data == (ROOT / "results/source_data").resolve():
+        render_current(out, args.group)
 
 
 if __name__ == "__main__":

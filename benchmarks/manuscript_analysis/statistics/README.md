@@ -1,0 +1,2 @@
+# FlowTransOP statistical checks
+Run python reproduce.py to regenerate results from data using NumPy, pandas and SciPy. These checks use the calibrated native-order ARCHS4 evaluation, the paired guidance orders and the original separate intervention ensemble. The target species labels in species_training_mean.csv refer to the output species. The two ARCHS4 gene orders are descriptive sensitivity checks. Matched strain intervals use 10000 bootstrap samples with seed 20261202. Sign flips use seed 20261217. The supplied numerical inputs are the starting point for this script.

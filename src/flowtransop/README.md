@@ -146,7 +146,7 @@ archs4/models/full_ensemble_9_normal.pt
 Average predictions across the 10 pretrained ensemble members:
 
 ```bash
-flowtransop predict-archs4-ensemble \
+flowtransop predict-archs4-ensemble --variant original \
   --archs4-dir archs4 \
   --ensemble-ids 0-9 \
   --direction h2m \
@@ -157,7 +157,7 @@ flowtransop predict-archs4-ensemble \
 Optionally save each member prediction as a separate array:
 
 ```bash
-flowtransop predict-archs4-ensemble \
+flowtransop predict-archs4-ensemble --variant original \
   --archs4-dir archs4 \
   --ensemble-ids 0-9 \
   --direction m2h \
@@ -171,7 +171,7 @@ Python API:
 ```python
 from flowtransop import load_archs4_ensemble
 
-ensemble = load_archs4_ensemble(archs4_dir="archs4", ensemble_ids="0-9")
+ensemble = load_archs4_ensemble(variant="original", archs4_dir="archs4", ensemble_ids="0-9")
 translated = ensemble.translate(mouse_expression, direction="m2h")
 ```
 

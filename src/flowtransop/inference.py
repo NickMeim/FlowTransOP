@@ -154,9 +154,16 @@ def load_archs4_translator(
     normal_checkpoint: str | Path,
     m2h_checkpoint: str | Path | None = None,
     device: str | torch.device | None = None,
+    *,
+    calibrated_states: list[dict] | None = None,
+    expected_fold: int | None = None,
 ) -> FlowTransOPTranslator:
     device = torch.device(device or ("cuda" if torch.cuda.is_available() else "cpu"))
-    ckpt = _load_checkpoint(normal_checkpoint, device)
+    ckpt = _load_checkpoint(normal_checkpoint, "cpu")
+    if calibrated_states is not None:
+        if expected_fold is None or _args(ckpt).get("fold") != expected_fold:
+            raise ValueError("Wrong autoencoder fold for calibrated flows")
+        ckpt["flow_h2m"], ckpt["flow_m2h"] = calibrated_states
     enc_h, enc_m, dec_h, dec_m, flow_h2m, flow_m2h, args = _build_components(ckpt, device)
     if m2h_checkpoint is not None and "flow_m2h" not in ckpt:
         m2h = _load_checkpoint(m2h_checkpoint, device)

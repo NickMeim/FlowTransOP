@@ -3,7 +3,7 @@
 [![bioRxiv](https://img.shields.io/badge/bioRxiv-10.64898%2F2026.05.27.728305-B31B1B.svg)](https://doi.org/10.64898/2026.05.27.728305)
 
 
-[![ARCHS4 ensemble models DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20434738.svg)](https://doi.org/10.5281/zenodo.20434738)
+[![Original ARCHS4 ensemble models DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20434738.svg)](https://doi.org/10.5281/zenodo.20434738)
 
 GitHub repository accompanying the manuscript:
 
@@ -22,7 +22,13 @@ GitHub repository accompanying the manuscript:
 >
 > Manuscript: [https://doi.org/10.64898/2026.05.27.728305](https://doi.org/10.64898/2026.05.27.728305)
 >
-> ARCHS4 ensemble models: [https://doi.org/10.5281/zenodo.20434738](https://doi.org/10.5281/zenodo.20434738)
+> Original ARCHS4 ensemble models: [https://doi.org/10.5281/zenodo.20434738](https://doi.org/10.5281/zenodo.20434738)
+
+## Start here
+
+- [Use the package](docs/benchmarking.md) for your own profiles or benchmarks.
+- [Reproduce the figures and statistics](docs/reproduction.md) from the included tables without downloading weights.
+- [Run ARCHS4 inference or refit the calibrated flows](docs/archs4.md). Version 0.2.0 defaults to calibrated native-order folds. The new weight record is pending publication. The original DOI above supports the intervention ensemble.
 
 ## Abstract
 
@@ -185,9 +191,8 @@ flowtransop run-l1000 --repo-root . --method hybrid-flowtransop --hybrid-aggrega
 flowtransop run-l1000 --repo-root . --method hybrid-flowtransop --hybrid-aggregation sum
 ```
 
-Use the pretrained full ARCHS4 ensemble weights from a local, gitignored
-`archs4/` folder. The ARCHS4 ensemble model files are deposited on Zenodo:
-[![ARCHS4 ensemble models DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20434738.svg)](https://doi.org/10.5281/zenodo.20434738)
+For calibrated inference, follow the [ARCHS4 setup](docs/archs4.md).
+For the original full-data weights from [Zenodo](https://doi.org/10.5281/zenodo.20434738), add `--variant original` to this command.
 
 ```bash
 flowtransop predict-archs4-ensemble \
@@ -198,16 +203,11 @@ flowtransop predict-archs4-ensemble \
   --output-npy archs4/evaluation/example_ensemble_m2h_prediction.npy
 ```
 
-This expects local checkpoints such as:
-
-```text
-archs4/models/full_ensemble_0_normal.pt
-...
-archs4/models/full_ensemble_9_normal.pt
-```
+The default reads `archs4/models/calibrated.zip` and `fold_{id}_normal.pt`.
+The original variant reads `full_ensemble_{id}_normal.pt` and its reverse checkpoint if separate.
 
 The package also exposes a fine-tuning entry point for users who have the
-preprocessed ARCHS4 matrices and want to continue from one pretrained ensemble
+preprocessed ARCHS4 matrices and want to continue from one original full-data ensemble
 member:
 
 ```bash
@@ -286,7 +286,9 @@ flowtransop predict \
 
 ## Manuscript figures and source data
 
-From the repository root, render all five main figures and S1–S28 with the following command after installing the Python and R dependencies in the [reproduction guide](docs/reproduction.md).
+For the updated benchmark figures and the calibrated ARCHS4 analysis, use the [revised figure and statistics instructions](benchmarks/manuscript_analysis/README.md). These replace the earlier versions of Figures 3 and 5, S7 to S9, S21, S23, S25, S26 and S28 and add S29 to S32 and Table S5.
+
+From the repository root, render the earlier five main figures and S1–S28 with the following command after installing the Python and R dependencies in the [reproduction guide](docs/reproduction.md).
 
 ```bash
 flowtransop plot-study --repo-root . --group all --out figures/rendered

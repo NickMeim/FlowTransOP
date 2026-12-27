@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import importlib
+import io
+from zipfile import ZipFile
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -98,19 +100,41 @@ def load_archs4_ensemble(
     model_dir: str | Path | None = None,
     device: str | torch.device | None = None,
     require_all: bool = True,
+    variant: str = "calibrated",
 ) -> ARCHS4EnsembleTranslator:
     archs4_dir = Path(archs4_dir)
     model_dir = Path(model_dir) if model_dir is not None else archs4_dir / "models"
+    if variant not in ("calibrated", "original"):
+        raise ValueError("Expected calibrated or original")
     ids = parse_ensemble_ids(ensemble_ids)
+    if not ids or len(set(ids)) != len(ids) or (variant == "calibrated" and not set(ids) <= set(range(10))):
+        raise ValueError("Select distinct member IDs (calibrated folds 0-9)")
     translators: list[FlowTransOPTranslator] = []
     missing: list[Path] = []
 
+    loaded = []
     for ensemble_id in ids:
+        if variant == "calibrated":
+            normal = model_dir / f"fold_{ensemble_id}_normal.pt"
+            if not normal.is_file():
+                missing.append(normal)
+                continue
+            loaded.append(ensemble_id)
+            with ZipFile(model_dir / "calibrated.zip") as archive:
+                states = [
+                    torch.load(io.BytesIO(archive.read(f"{2 * ensemble_id + offset}.pt")),
+                               map_location="cpu", weights_only=True)
+                    for offset in (0, 1)
+                ]
+            translators.append(load_archs4_translator(
+                normal, device=device, calibrated_states=states, expected_fold=ensemble_id))
+            continue
         normal = model_dir / f"full_ensemble_{ensemble_id}_normal.pt"
         m2h = model_dir / f"full_ensemble_{ensemble_id}_normal_m2h.pt"
         if not normal.exists():
             missing.append(normal)
             continue
+        loaded.append(ensemble_id)
         translators.append(
             load_archs4_translator(
                 normal,
@@ -125,7 +149,7 @@ def load_archs4_ensemble(
     if not translators:
         raise FileNotFoundError(f"No ARCHS4 ensemble checkpoints found in {model_dir}")
 
-    return ARCHS4EnsembleTranslator(translators=translators, ensemble_ids=ids, archs4_dir=archs4_dir)
+    return ARCHS4EnsembleTranslator(translators=translators, ensemble_ids=loaded, archs4_dir=archs4_dir)
 
 
 def translate_archs4_ensemble_array(
@@ -139,8 +163,10 @@ def translate_archs4_ensemble_array(
     batch_size: int = 256,
     n_steps: int = 10,
     members_output_npy: str | Path | None = None,
+    variant: str = "calibrated",
 ) -> Path:
     ensemble = load_archs4_ensemble(
+        variant=variant,
         archs4_dir=archs4_dir,
         ensemble_ids=ensemble_ids,
         model_dir=model_dir,

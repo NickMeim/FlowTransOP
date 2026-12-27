@@ -99,8 +99,9 @@ def main(argv: list[str] | None = None) -> int:
 
     predict_ensemble = sub.add_parser(
         "predict-archs4-ensemble",
-        help="Translate a preprocessed matrix with the pretrained full ARCHS4 ensemble.",
+        help="Translate a preprocessed matrix with calibrated ARCHS4 folds or the original full ensemble.",
     )
+    predict_ensemble.add_argument("--variant", choices=["calibrated", "original"], default="calibrated")
     predict_ensemble.add_argument("--archs4-dir", default="archs4", help="Local ARCHS4 folder containing models/ and preprocessed/.")
     predict_ensemble.add_argument("--model-dir", default=None, help="Optional model directory. Defaults to ARCHS4_DIR/models.")
     predict_ensemble.add_argument("--ensemble-ids", default="0-9", help="Comma/range spec, e.g. 0-9 or 0,2,4.")
@@ -245,6 +246,7 @@ def main(argv: list[str] | None = None) -> int:
         from .archs4 import translate_archs4_ensemble_array
 
         out = translate_archs4_ensemble_array(
+            variant=args.variant,
             input_npy=args.input_npy,
             output_npy=args.output_npy,
             direction=args.direction,

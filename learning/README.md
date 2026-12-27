@@ -382,7 +382,7 @@ The package can also load and average the 10 pretrained full ARCHS4 ensemble
 members if the local gitignored `../archs4/` folder is present:
 
 ```bash
-flowtransop predict-archs4-ensemble \
+flowtransop predict-archs4-ensemble --variant original \
   --archs4-dir archs4 \
   --ensemble-ids 0-9 \
   --direction m2h \
@@ -403,7 +403,7 @@ For Python use:
 ```python
 from flowtransop import load_archs4_ensemble
 
-ensemble = load_archs4_ensemble(archs4_dir="archs4", ensemble_ids="0-9")
+ensemble = load_archs4_ensemble(variant="original", archs4_dir="archs4", ensemble_ids="0-9")
 translated = ensemble.translate(mouse_expression, direction="m2h")
 ```
 

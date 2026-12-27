@@ -65,3 +65,9 @@ archs4/**
 /results/TRANSACT_random_baselines/
 /learning/logs/
 /learning/Rplots.pdf
+/benchmarks/manuscript_analysis/outputs/
+/benchmarks/manuscript_analysis/statistics/results/
+/learning/archs4_calibrated/runs/
+/ARCHS4_calibrated.sha256
+/zenodo_upload_*.out
+/zenodo_upload_*.err
