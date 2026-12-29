@@ -53,6 +53,43 @@ class Release(unittest.TestCase):
             with self.assertRaises(FileNotFoundError):
                 load_archs4_ensemble(model_dir=root, ensemble_ids="1")
 
+    def test_download(self):
+        import hashlib
+        from unittest.mock import patch
+        from flowtransop.cli import main
+        from flowtransop import download_archs4
+
+        with tempfile.TemporaryDirectory() as tmp:
+            for variant, record, manifest, prefix in [
+                ("calibrated", "25690288", "ARCHS4_calibrated.sha256", "fold"),
+                ("original", "20434738", "FlowTransOP_archs4_full_ensemble_models.sha256", "full_ensemble"),
+            ]:
+                names = [f"{prefix}_0_normal.pt", f"{prefix}_0_normal_m2h.pt"]
+                if variant == "calibrated":
+                    names += ["calibrated.zip", "target_training_means.zip", "human_genes.npy",
+                              "mouse_genes.npy", "human_quantile_ref.npy", "mouse_quantile_ref.npy"]
+                payload = {name: name.encode() for name in names}
+                payload[manifest] = "".join(
+                    f"{hashlib.sha256(data).hexdigest()}  {name}\n"
+                    for name, data in payload.items()).encode()
+
+                def respond(url, timeout):
+                    self.assertTrue(url.startswith(f"https://zenodo.org/records/{record}/files/"))
+                    return io.BytesIO(payload[url.split("/")[-1].split("?")[0]])
+
+                with patch("flowtransop.download.urlopen", side_effect=respond) as remote:
+                    cmd = ["download-archs4", "--archs4-dir", tmp, "--ensemble-ids", "0"]
+                    if variant == "original":
+                        cmd += ["--variant", variant]
+                    self.assertEqual(main(cmd), 0)
+                    remote.reset_mock()
+                    files = download_archs4(tmp, "0", variant)
+                    self.assertEqual(remote.call_count, 1)
+                    self.assertEqual(set(names), {p.name for p in files})
+                    files[0].write_bytes(b"invalid")
+                    with self.assertRaises(FileExistsError):
+                        download_archs4(tmp, "0", variant)
+
     def test_draft(self):
         class Session:
             files = []

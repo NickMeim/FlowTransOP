@@ -47,14 +47,14 @@ matrix. For the ARCHS4 models this means human inputs for `h2m` must follow
 `archs4/preprocessed/mouse_genes.npy`.
 
 ```bash
-flowtransop predict \
-  --normal-checkpoint archs4/models/full_ensemble_0_normal.pt \
+flowtransop download-archs4 --ensemble-ids 0
+flowtransop predict-archs4-ensemble --ensemble-ids 0 \
   --direction h2m \
   --input-npy path/to/preprocessed_human_samples.npy \
   --output-npy translated_mouse_expression.npy
 ```
 
-For CV checkpoints, mouse-to-human translation usually stores the reverse flow
+For original, uncalibrated CV checkpoints, mouse-to-human translation usually stores the reverse flow
 in a separate file:
 
 ```bash
@@ -134,46 +134,21 @@ The CLI prints this note every time `--method autotransop` or
 
 ## Use the pretrained ARCHS4 ensemble
 
-The 10 full ARCHS4 ensemble checkpoints are too large for GitHub and are
-expected to live in the local, gitignored `archs4/` folder:
-
-```text
-archs4/models/full_ensemble_0_normal.pt
-...
-archs4/models/full_ensemble_9_normal.pt
-```
-
-Average predictions across the 10 pretrained ensemble members:
+Use the [calibrated ARCHS4 weights](https://doi.org/10.5281/zenodo.25690288) by default. From the repository root, with a normalized mouse matrix in training gene order, run
 
 ```bash
-flowtransop predict-archs4-ensemble --variant original \
-  --archs4-dir archs4 \
-  --ensemble-ids 0-9 \
-  --direction h2m \
-  --input-npy archs4/preprocessed/human_test_X.npy \
-  --output-npy archs4/evaluation/example_ensemble_h2m_prediction.npy
+flowtransop download-archs4 --ensemble-ids 0
+flowtransop predict-archs4-ensemble --ensemble-ids 0 --direction m2h --input-npy mouse.npy --output-npy human.npy
 ```
-
-Optionally save each member prediction as a separate array:
-
-```bash
-flowtransop predict-archs4-ensemble --variant original \
-  --archs4-dir archs4 \
-  --ensemble-ids 0-9 \
-  --direction m2h \
-  --input-npy archs4/preprocessed/mouse_test_X.npy \
-  --output-npy archs4/evaluation/example_ensemble_m2h_prediction.npy \
-  --members-output-npy archs4/evaluation/example_ensemble_m2h_members.npy
-```
-
-Python API:
 
 ```python
 from flowtransop import load_archs4_ensemble
 
-ensemble = load_archs4_ensemble(variant="original", archs4_dir="archs4", ensemble_ids="0-9")
+ensemble = load_archs4_ensemble(ensemble_ids="0")
 translated = ensemble.translate(mouse_expression, direction="m2h")
 ```
+
+Pass `--variant original` to both commands for the [original uncalibrated full-data ensemble](https://doi.org/10.5281/zenodo.20434738). Fine-tuning below uses this original ensemble.
 
 Fine-tune one pretrained ensemble member when the full preprocessed ARCHS4 data
 are available locally:

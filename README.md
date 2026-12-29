@@ -3,7 +3,7 @@
 [![bioRxiv](https://img.shields.io/badge/bioRxiv-10.64898%2F2026.05.27.728305-B31B1B.svg)](https://doi.org/10.64898/2026.05.27.728305)
 
 
-[![Original ARCHS4 ensemble models DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20434738.svg)](https://doi.org/10.5281/zenodo.20434738)
+[![Default calibrated ARCHS4 weights](https://zenodo.org/badge/DOI/10.5281/zenodo.25690288.svg)](https://doi.org/10.5281/zenodo.25690288)
 
 GitHub repository accompanying the manuscript:
 
@@ -22,13 +22,13 @@ GitHub repository accompanying the manuscript:
 >
 > Manuscript: [https://doi.org/10.64898/2026.05.27.728305](https://doi.org/10.64898/2026.05.27.728305)
 >
-> Original ARCHS4 ensemble models: [https://doi.org/10.5281/zenodo.20434738](https://doi.org/10.5281/zenodo.20434738)
+> Default calibrated ARCHS4 weights: [https://doi.org/10.5281/zenodo.25690288](https://doi.org/10.5281/zenodo.25690288)
 
 ## Start here
 
 - [Use the package](docs/benchmarking.md) for your own profiles or benchmarks.
 - [Reproduce the figures and statistics](docs/reproduction.md) from the included tables without downloading weights.
-- [Run ARCHS4 inference or refit the calibrated flows](docs/archs4.md). Version 0.2.0 defaults to calibrated native-order folds. The new weight record is pending publication. The original DOI above supports the intervention ensemble.
+- [Run ARCHS4 inference or refit the calibrated flows](docs/archs4.md). Version 0.2.0 defaults to calibrated native-order folds. See [original weights](#original-uncalibrated-weights) for the intervention ensemble.
 
 ## Abstract
 
@@ -191,20 +191,27 @@ flowtransop run-l1000 --repo-root . --method hybrid-flowtransop --hybrid-aggrega
 flowtransop run-l1000 --repo-root . --method hybrid-flowtransop --hybrid-aggregation sum
 ```
 
-For calibrated inference, follow the [ARCHS4 setup](docs/archs4.md).
-For the original full-data weights from [Zenodo](https://doi.org/10.5281/zenodo.20434738), add `--variant original` to this command.
+## Calibrated ARCHS4 inference
+
+[Download the calibrated weights from Zenodo](https://doi.org/10.5281/zenodo.25690288) or use the package below. A single fold requires about 3.5 GB. Both commands default to the calibrated model. See [input preparation](docs/archs4.md#predict) for gene ordering and normalization.
 
 ```bash
-flowtransop predict-archs4-ensemble \
-  --archs4-dir archs4 \
-  --ensemble-ids 0-9 \
-  --direction m2h \
-  --input-npy archs4/preprocessed/mouse_test_X.npy \
-  --output-npy archs4/evaluation/example_ensemble_m2h_prediction.npy
+flowtransop download-archs4 --ensemble-ids 0
+flowtransop predict-archs4-ensemble --ensemble-ids 0 --direction m2h --input-npy mouse.npy --output-npy human.npy
 ```
 
-The default reads `archs4/models/calibrated.zip` and `fold_{id}_normal.pt`.
-The original variant reads `full_ensemble_{id}_normal.pt` and its reverse checkpoint if separate.
+Omit `--ensemble-ids 0` from both commands to average all ten folds (about 35 GB of weights). For held-out evaluation select the assigned fold.
+
+## Original uncalibrated weights
+
+[![Original ARCHS4 ensemble models DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20434738.svg)](https://doi.org/10.5281/zenodo.20434738)
+
+The [original full-data ensemble](https://doi.org/10.5281/zenodo.20434738) was used for Figure 5E-H and the MASH intervention analysis. To reproduce that analysis, download the original weights and select them explicitly.
+
+```bash
+flowtransop download-archs4 --variant original
+flowtransop predict-archs4-ensemble --variant original --direction m2h --input-npy mouse.npy --output-npy human_original.npy
+```
 
 The package also exposes a fine-tuning entry point for users who have the
 preprocessed ARCHS4 matrices and want to continue from one original full-data ensemble
@@ -240,20 +247,22 @@ transact = load_transact_backend(repo_root=".", backends=backends)
 Z_source, Z_target, tau, model = transact.align(X_source, X_target)
 ```
 
-Python users can also load the pretrained ARCHS4 ensemble directly:
+Python users can download and load a calibrated fold directly:
 
 ```python
-from flowtransop import load_archs4_ensemble
+from flowtransop import download_archs4, load_archs4_ensemble
 
-ensemble = load_archs4_ensemble(archs4_dir="archs4", ensemble_ids="0-9")
+download_archs4(ensemble_ids="0")
+ensemble = load_archs4_ensemble(ensemble_ids="0")
 translated = ensemble.translate(mouse_expression, direction="m2h")
 ```
 
-Translate a preprocessed matrix with a saved checkpoint:
+For an explicitly selected original checkpoint, use the low-level command:
 
 ```bash
 flowtransop predict \
   --normal-checkpoint archs4/models/full_ensemble_0_normal.pt \
+  --m2h-checkpoint archs4/models/full_ensemble_0_normal_m2h.pt \
   --direction h2m \
   --input-npy path/to/preprocessed_human_samples.npy \
   --output-npy translated_mouse_expression.npy
@@ -262,7 +271,7 @@ flowtransop predict \
 Inputs must already be normalized and feature-ordered like the matrices used
 for training.
 
-## Minimal End-to-End Package Example
+## Original fold training and evaluation
 
 From the repository root:
 

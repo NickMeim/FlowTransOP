@@ -378,34 +378,21 @@ approximate similarity matrix are combined by taking the elementwise maximum.
 Use `--hybrid-aggregation mean` or `--hybrid-aggregation sum` to test the other
 aggregation rules.
 
-The package can also load and average the 10 pretrained full ARCHS4 ensemble
-members if the local gitignored `../archs4/` folder is present:
+Use the [calibrated ARCHS4 weights](https://doi.org/10.5281/zenodo.25690288) by default. From the repository root, with a normalized mouse matrix in training gene order, run
 
 ```bash
-flowtransop predict-archs4-ensemble --variant original \
-  --archs4-dir archs4 \
-  --ensemble-ids 0-9 \
-  --direction m2h \
-  --input-npy archs4/preprocessed/mouse_test_X.npy \
-  --output-npy archs4/evaluation/example_ensemble_m2h_prediction.npy
+flowtransop download-archs4 --ensemble-ids 0
+flowtransop predict-archs4-ensemble --ensemble-ids 0 --direction m2h --input-npy mouse.npy --output-npy human.npy
 ```
-
-Expected checkpoint names are:
-
-```text
-archs4/models/full_ensemble_0_normal.pt
-...
-archs4/models/full_ensemble_9_normal.pt
-```
-
-For Python use:
 
 ```python
 from flowtransop import load_archs4_ensemble
 
-ensemble = load_archs4_ensemble(variant="original", archs4_dir="archs4", ensemble_ids="0-9")
+ensemble = load_archs4_ensemble(ensemble_ids="0")
 translated = ensemble.translate(mouse_expression, direction="m2h")
 ```
+
+Pass `--variant original` to both commands for the [original uncalibrated full-data ensemble](https://doi.org/10.5281/zenodo.20434738). Fine-tuning below uses this original ensemble.
 
 To continue training one pretrained ensemble member:
 

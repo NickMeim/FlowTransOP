@@ -4,11 +4,11 @@
 
 | Purpose | Model | Required weights |
 |---|---|---|
-| Figure 5A–D and calibrated validation | One native-order calibrated model per held-out fold | Matching fold autoencoders and both calibrated flows |
-| New profiles | Calibrated by default. Select one fold or average across folds | Same as above |
+| Figure 5A–D and calibrated validation | One native-order calibrated model per held-out fold | [Fold autoencoders and calibrated flows](https://doi.org/10.5281/zenodo.25690288) |
+| New profiles | Calibrated by default. Select one fold or average across folds | [Calibrated archive](https://doi.org/10.5281/zenodo.25690288) |
 | Figure 5E–H and MASH intervention scoring | Original full-data ensemble, explicit `--variant original` | [Original archive](https://doi.org/10.5281/zenodo.20434738) |
 
-**Calibrated archive pending publication.** The original DOI contains the full-data ensemble. It cannot supply the fold autoencoders. The [figure inputs](../benchmarks/manuscript_analysis/) work independently of the weights. Use only trusted checkpoints because the study checkpoint loader uses Python deserialization.
+The [calibrated record](https://doi.org/10.5281/zenodo.25690288) supplies the default models and preprocessing references. The original DOI contains the full-data ensemble. It cannot supply the fold autoencoders. The [figure inputs](../benchmarks/manuscript_analysis/) work independently of the weights. Use only trusted checkpoints because the study checkpoint loader uses Python deserialization.
 
 The [fold results](../learning/archs4_calibrated/comparison.csv) give the following medians of fold-level centered correlations. Labels identify the source species. These correlations compare translated and source profiles over matched genes. They do not measure prediction of paired target specimens.
 
@@ -20,7 +20,17 @@ The [fold results](../learning/archs4_calibrated/comparison.csv) give the follow
 
 This comparison supports the calibrated default for these readouts. The average across ten folds is an inference convenience. For held-out evaluation use only the designated fold. Training sets overlap across folds.
 
-## Install downloaded files
+## Download through the package
+
+```bash
+flowtransop download-archs4 --ensemble-ids 0
+```
+
+This installs fold 0 and the shared references under `archs4/`. Use the same member IDs and directory for prediction. Omit the IDs to install all ten members (about 35 GB). The downloader checks SHA-256 values, skips verified files and stops on conflicting files. In Python use `from flowtransop import download_archs4` followed by `download_archs4(ensemble_ids="0")`. Inference reads local files and never starts a download on its own.
+
+To use the original uncalibrated ensemble, pass `--variant original` to both download and prediction. Its archive only contains the original models and checksum manifest. The gene lists and normalization references are in the calibrated record.
+
+## Manual installation of the calibrated files
 
 From the repository root, set `DOWNLOAD` to the directory holding the flat record and run the following in Bash.
 
@@ -80,14 +90,3 @@ python evaluate.py collect
 ```
 
 The remaining revised panels and statistical tests start from [distributed numerical tables](../benchmarks/manuscript_analysis/README.md). The repository does not contain every intermediate prediction, raw atlas, training return or third-party data file. The two study ZIPs listed in [study_data.sha256](study_data.sha256) are separate from the calibrated record.
-
-## Maintainer instructions for Engaging
-
-Submit from the directory containing scripts/ with Python requests available in the nikos environment. The first command checks all inputs and prints total bytes without a token or network access. Check the draft quota and the log before running the second command. Use a new empty draft, with your token stored privately in ~/.config/zenodo/token.
-
-```bash
-sbatch scripts/upload_archs4.slurm
-sbatch scripts/upload_archs4.slurm --upload NEW_DRAFT_ID
-```
-
-Override `--root`, `--flows` and `--means` if the directories differ on your cluster. The latter two must contain calibrated.zip from A4_figures_v2 and target_training_means.zip from A4_gamma_extension. The uploader verifies their release hashes, streams 26 files individually, then adds a SHA-256 manifest. Repeating the same command skips identical remote files and stops on conflicts. Review all 27 entries before manually publishing and updating this page with the new DOI.

@@ -5,7 +5,10 @@ from .metrics import evaluate_predictions
 from .backends import RuntimeBackends
 from .transact import TransactBackend, load_transact_backend
 
+from .download import download_archs4
+
 __all__ = [
+    "download_archs4",
     "evaluate_predictions",
     "FrozenReferenceAlignment",
     "mean_predictor",

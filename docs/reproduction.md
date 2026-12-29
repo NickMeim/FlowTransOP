@@ -137,7 +137,7 @@ Repeat-level scores, directional sample-matching statistics and reference-bank s
 
 ## Recompute ARCHS4 and the MASH case study
 
-Use the [ARCHS4 preparation, model training and original evaluation commands](historical_workflows.md) to create the training matrices, fold indices, external liver matrices and the two normal directional checkpoints per fold. Preserve native gene and sample order. The public Zenodo deposit supplies the full-data ensemble used for animal scoring. The ten CV fits used for Figure 5A–D and S23 are distinct model files. Exact historical replay also depends on the archived ARCHS4 snapshot and split membership.
+Use the [ARCHS4 preparation, model training and original evaluation commands](historical_workflows.md) to create the training matrices, fold indices, external liver matrices and the two normal directional checkpoints per fold. Preserve native gene and sample order. Use the [calibrated record](https://doi.org/10.5281/zenodo.25690288) for fold-specific inference and the [original record](https://doi.org/10.5281/zenodo.20434738) for full-data animal scoring. The ten CV fits used for Figure 5A–D and S23 are distinct model files. Exact historical replay also depends on the archived ARCHS4 snapshot and split membership.
 
 Set `ARCH` to an absolute path containing `models/`, `preprocessed/`, `splits/` and `evaluation/`. The following Bash commands show dependencies in execution order. Each fold and each order fit can run as an independent array task after preparation.
 

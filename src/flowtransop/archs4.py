@@ -109,6 +109,9 @@ def load_archs4_ensemble(
     ids = parse_ensemble_ids(ensemble_ids)
     if not ids or len(set(ids)) != len(ids) or (variant == "calibrated" and not set(ids) <= set(range(10))):
         raise ValueError("Select distinct member IDs (calibrated folds 0-9)")
+    hint = f"Run flowtransop download-archs4 --variant {variant} --ensemble-ids {','.join(map(str, ids))}"
+    if variant == "calibrated" and not (model_dir / "calibrated.zip").is_file():
+        raise FileNotFoundError(f"Missing {model_dir / 'calibrated.zip'}. {hint}")
     translators: list[FlowTransOPTranslator] = []
     missing: list[Path] = []
 
@@ -145,7 +148,7 @@ def load_archs4_ensemble(
 
     if missing and require_all:
         missing_text = "\n".join(str(path) for path in missing)
-        raise FileNotFoundError(f"Missing ARCHS4 ensemble checkpoints:\n{missing_text}")
+        raise FileNotFoundError(f"Missing ARCHS4 ensemble checkpoints:\n{missing_text}\n{hint}")
     if not translators:
         raise FileNotFoundError(f"No ARCHS4 ensemble checkpoints found in {model_dir}")
 

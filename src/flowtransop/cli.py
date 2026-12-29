@@ -87,6 +87,12 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="flowtransop")
     sub = parser.add_subparsers(dest="command", required=True)
 
+    download = sub.add_parser("download-archs4", help="Download and verify ARCHS4 weights from Zenodo.")
+    download.add_argument("--archs4-dir", default="archs4")
+    download.add_argument("--ensemble-ids", default="0-9", help="Default: all ten members (~35 GB). Use 0 for one.")
+    download.add_argument("--variant", choices=["calibrated", "original"], default="calibrated",
+                          help="Default: calibrated (25690288). Original full ensemble: 20434738.")
+
     predict = sub.add_parser("predict", help="Translate a preprocessed numpy matrix with a saved checkpoint.")
     predict.add_argument("--normal-checkpoint", required=True)
     predict.add_argument("--m2h-checkpoint", default=None)
@@ -222,6 +228,13 @@ def main(argv: list[str] | None = None) -> int:
         if args.source_data:
             command.extend(["--source-data", str(args.source_data.resolve())])
         return subprocess.call(command)
+    if args.command == "download-archs4":
+        if extra:
+            parser.error(f"Unexpected arguments: {' '.join(extra)}")
+        from .download import download_archs4
+
+        download_archs4(args.archs4_dir, args.ensemble_ids, args.variant)
+        return 0
     if args.command == "predict":
         if extra:
             parser.error(f"predict does not accept extra arguments: {' '.join(extra)}")
